@@ -114,22 +114,22 @@ export default function RetreatsGermany() {
   return (
     <section
       id="germany"
-      className="relative isolate overflow-hidden bg-[#f5f0e7] text-[#263A2B]"
+      className="relative isolate overflow-hidden bg-[#F5F0E7] text-[#46331F]"
     >
       {/* Dekorativer Hintergrund */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 top-20 h-96 w-96 rounded-full border border-[#2F5D39]/10"
+        className="pointer-events-none absolute -right-32 top-20 h-96 w-96 rounded-full border border-[#76551F]/10"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-16 top-36 h-64 w-64 rounded-full border border-dashed border-[#DFC24D]/25"
+        className="pointer-events-none absolute -right-16 top-36 h-64 w-64 rounded-full border border-dashed border-[#D8BC83]/35"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-32 top-[500px] h-96 w-96 rounded-full bg-[#EFE9C5]/60 blur-3xl"
+        className="pointer-events-none absolute -left-32 top-[500px] h-96 w-96 rounded-full bg-[#EDE3D2]/70 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
@@ -137,26 +137,26 @@ export default function RetreatsGermany() {
         {/* Einführung in den Bereich */}
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-16">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#2F5D39]/20 bg-[#F8F5E8]/75 px-4 py-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C14C38]" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#76551F]/20 bg-[#FAF7F0]/75 px-4 py-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
 
-              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#2F5D39]">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#76551F]">
                 01 · Retreats in Deutschland
               </span>
             </div>
 
-            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.24em] text-[#9A8050]">
+            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.24em] text-[#76551F]">
               Entdecken Sie Ihr Retreat
             </p>
 
-            <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-[1.12] tracking-tight text-[#21452B] sm:text-5xl lg:text-6xl">
+            <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-[1.12] tracking-tight text-[#46331F] sm:text-5xl lg:text-6xl">
               Ayurveda-Retreats
-              <span className="mt-1 block italic text-[#9A8050]">
+              <span className="mt-1 block italic text-[#76551F]">
                 ganz in Ihrer Nähe.
               </span>
             </h2>
 
-            <p className="mt-6 max-w-2xl text-sm leading-8 text-[#6B705C] sm:text-base">
+            <p className="mt-6 max-w-2xl text-sm leading-8 text-[#76664F] sm:text-base">
               Von privaten Mini-Retreats im Chalet Resort Steinberg am See bis
               hin zu Gruppen-Retreats an ausgewählten, wunderschönen Orten in
               ganz Deutschland. Jedes Retreat verbindet individuell abgestimmte
@@ -167,29 +167,29 @@ export default function RetreatsGermany() {
           </div>
 
           {/* Besonderer Akzent zur Einführung */}
-          <div className="relative overflow-hidden rounded-[28px] border border-[#D8D0A9] bg-[#EFE9C5]/55 p-6 sm:p-8">
+          <div className="relative overflow-hidden rounded-[28px] border border-[#D8BC83]/50 bg-[#EDE3D2]/65 p-6 sm:p-8">
             <div
               aria-hidden="true"
-              className="absolute -right-8 -top-8 h-36 w-36 rounded-full border border-[#2F5D39]/10"
+              className="absolute -right-8 -top-8 h-36 w-36 rounded-full border border-[#76551F]/10"
             />
 
             <div
               aria-hidden="true"
-              className="absolute -right-4 -top-4 h-24 w-24 rounded-full border border-dashed border-[#DFC24D]/40"
+              className="absolute -right-4 -top-4 h-24 w-24 rounded-full border border-dashed border-[#D8BC83]/50"
             />
 
             <div className="relative">
               <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#21452B] text-xl text-[#DFC24D]">
-                  ✳
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#76551F]/25 bg-[#46331F] text-[#D8BC83]">
+                  <span className="h-2 w-2 rounded-full bg-[#D8BC83]" />
                 </div>
 
                 <div>
-                  <p className="font-serif text-xl text-[#21452B] sm:text-2xl">
+                  <p className="font-serif text-xl text-[#46331F] sm:text-2xl">
                     Finden Sie Ihre Balance
                   </p>
 
-                  <p className="mt-2 text-sm leading-6 text-[#6B705C]">
+                  <p className="mt-2 text-sm leading-6 text-[#76664F]">
                     Zeit für traditionelles Ayurveda, achtsame Bewegung und
                     wohltuende Momente in einer wunderschönen Umgebung.
                   </p>
@@ -200,7 +200,7 @@ export default function RetreatsGermany() {
                 {retreatTypes.map((type) => (
                   <span
                     key={type}
-                    className="rounded-full border border-[#2F5D39]/15 bg-[#F8F5E8] px-3.5 py-2 text-xs font-medium text-[#2F5D39]"
+                    className="rounded-full border border-[#76551F]/20 bg-[#FAF7F0] px-3.5 py-2 text-xs font-medium text-[#665033]"
                   >
                     {type}
                   </span>
@@ -212,19 +212,18 @@ export default function RetreatsGermany() {
 
         {/* Private Mini-Retreats */}
         <div className="mt-20 sm:mt-24">
-
           <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#C14C38]">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#76551F]">
                 Ihre private Auszeit
               </p>
 
-              <h3 className="mt-3 font-serif text-3xl text-[#21452B] sm:text-4xl">
+              <h3 className="mt-3 font-serif text-3xl text-[#46331F] sm:text-4xl">
                 Mini-Retreats im Chalet Resort
               </h3>
             </div>
 
-            <p className="max-w-sm text-sm leading-6 text-[#6B705C]">
+            <p className="max-w-sm text-sm leading-6 text-[#76664F]">
               Wählen Sie die Aufenthaltsdauer, die zu Ihrer Zeit und Ihren
               Bedürfnissen passt.
             </p>
@@ -235,7 +234,7 @@ export default function RetreatsGermany() {
             {miniRetreats.map((retreat) => (
               <article
                 key={retreat.number}
-                className="group relative isolate flex min-h-[540px] flex-col justify-between overflow-hidden rounded-[28px] bg-[#21452B] shadow-[0_15px_50px_rgba(38,58,43,0.10)] transition duration-500 hover:-translate-y-1 hover:shadow-[0_25px_65px_rgba(38,58,43,0.18)]"
+                className="group relative isolate flex min-h-[540px] flex-col justify-between overflow-hidden rounded-[28px] bg-[#46331F] shadow-[0_15px_50px_rgba(70,51,31,0.12)] transition duration-500 hover:-translate-y-1 hover:shadow-[0_25px_65px_rgba(70,51,31,0.22)]"
               >
                 {/* Hintergrundbild */}
                 <div
@@ -246,48 +245,48 @@ export default function RetreatsGermany() {
                   }}
                 />
 
-                {/* Dunkelgrüner Farbverlauf */}
+                {/* Dunkelbrauner Farbverlauf */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-t from-[#162E20] via-[#21452B]/75 to-[#21452B]/20"
+                  className="absolute inset-0 -z-10 bg-gradient-to-t from-[#302216] via-[#46331F]/75 to-[#46331F]/20"
                 />
 
                 {/* Dezente Bildüberlagerung */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-[#263A2B]/10 mix-blend-multiply"
+                  className="absolute inset-0 -z-10 bg-[#46331F]/10 mix-blend-multiply"
                 />
 
                 {/* Oberer Kartenbereich */}
                 <div className="relative flex items-start justify-between gap-4 p-6 sm:p-8">
-                  <div className="rounded-full border border-white/25 bg-[#F8F5E8]/10 px-4 py-2 backdrop-blur-md">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F8F5E8]">
+                  <div className="rounded-full border border-white/25 bg-[#F5F0E7]/10 px-4 py-2 backdrop-blur-md">
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F5F0E7]">
                       {retreat.tag}
                     </span>
                   </div>
 
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#DFC24D]/60 bg-[#21452B]/20 font-serif text-sm text-[#DFC24D] backdrop-blur-sm">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#D8BC83]/60 bg-[#46331F]/30 font-serif text-sm text-[#D8BC83] backdrop-blur-sm">
                     {retreat.number}
                   </span>
                 </div>
 
                 {/* Karteninhalt */}
                 <div className="relative mt-auto p-6 sm:p-8">
-                  <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#DFC24D]">
+                  <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D8BC83]">
                     {retreat.duration}
                   </p>
 
-                  <h4 className="max-w-md font-serif text-3xl leading-tight text-[#F8F5E8] sm:text-4xl">
+                  <h4 className="max-w-md font-serif text-3xl leading-tight text-[#F5F0E7] sm:text-4xl">
                     {retreat.title}
                   </h4>
 
-                  <p className="mt-2 text-sm text-[#F8F5E8]/80">
+                  <p className="mt-2 text-sm text-[#F5F0E7]/80">
                     {retreat.subtitle}
                   </p>
 
                   {/* Tagesablauf */}
-                  <div className="mt-7 border-t border-[#F8F5E8]/20 pt-6">
-                    <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#DFC24D]">
+                  <div className="mt-7 border-t border-[#F5F0E7]/20 pt-6">
+                    <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D8BC83]">
                       Ihr Retreat-Ablauf
                     </p>
 
@@ -303,14 +302,14 @@ export default function RetreatsGermany() {
                         >
                           <div className="relative flex justify-center">
                             {dayIndex !== retreat.days.length - 1 && (
-                              <span className="absolute top-8 h-full w-px bg-[#F8F5E8]/25" />
+                              <span className="absolute top-8 h-full w-px bg-[#F5F0E7]/25" />
                             )}
 
                             <span
                               className={`relative z-10 flex h-8 w-12 items-center justify-center rounded-full text-[9px] font-bold tracking-wide sm:w-14 ${
                                 dayIndex === 0
-                                  ? "bg-[#DFC24D] text-[#21452B]"
-                                  : "border border-[#F8F5E8]/30 bg-[#F8F5E8]/10 text-[#F8F5E8]"
+                                  ? "bg-[#D8BC83] text-[#46331F]"
+                                  : "border border-[#F5F0E7]/30 bg-[#F5F0E7]/10 text-[#F5F0E7]"
                               }`}
                             >
                               {day.label}
@@ -318,11 +317,11 @@ export default function RetreatsGermany() {
                           </div>
 
                           <div className="pt-1">
-                            <h5 className="text-sm font-semibold text-[#F8F5E8]">
+                            <h5 className="text-sm font-semibold text-[#F5F0E7]">
                               {day.title}
                             </h5>
 
-                            <p className="mt-2 text-sm leading-6 text-[#F8F5E8]/75">
+                            <p className="mt-2 text-sm leading-6 text-[#F5F0E7]/75">
                               {day.description}
                             </p>
                           </div>
@@ -332,15 +331,15 @@ export default function RetreatsGermany() {
                   </div>
 
                   {/* Anfrage */}
-                  <div className="my-7 h-px bg-[#F8F5E8]/20" />
+                  <div className="my-7 h-px bg-[#F5F0E7]/20" />
 
                   <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                     <div>
-                      <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F8F5E8]/60">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F5F0E7]/60">
                         Ihr persönliches Retreat
                       </p>
 
-                      <p className="mt-1 font-serif text-xl text-[#DFC24D]">
+                      <p className="mt-1 font-serif text-xl text-[#D8BC83]">
                         {retreat.duration}
                       </p>
                     </div>
@@ -349,7 +348,7 @@ export default function RetreatsGermany() {
                       href={`/contact?package=${encodeURIComponent(
                         `${retreat.title} – ${retreat.duration}`
                       )}`}
-                      className="group/button inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#DFC24D] px-6 py-3 text-sm font-semibold text-[#21452B] transition duration-300 hover:bg-[#F8F5E8]"
+                      className="group/button inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#D8BC83] px-6 py-3 text-sm font-semibold text-[#46331F] transition duration-300 hover:bg-[#F5F0E7]"
                     >
                       Aufenthalt anfragen
 
@@ -367,14 +366,14 @@ export default function RetreatsGermany() {
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <a
               href="/chalets"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#21452B]/25 bg-[#F8F5E8]/60 px-6 py-3 text-sm font-semibold text-[#21452B] transition hover:border-[#21452B] hover:bg-[#EFE9C5]"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#76551F]/30 bg-[#FAF7F0]/70 px-6 py-3 text-sm font-semibold text-[#46331F] transition hover:border-[#76551F] hover:bg-[#EDE3D2]"
             >
               Informationen zum Chalet Resort
               <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <p className="mt-5 text-xs leading-5 text-[#85816F]">
+          <p className="mt-5 text-xs leading-5 text-[#8A7658]">
             Bitte informieren Sie sich vor Beginn der Buchung über die
             bestätigten Retreat-Preise, enthaltenen Unterkunftsleistungen,
             Verfügbarkeiten und optionalen Aktivitäten.
@@ -383,7 +382,7 @@ export default function RetreatsGermany() {
       </div>
 
       {/* Unterer Markenakzent */}
-      <div className="relative h-1 bg-gradient-to-r from-[#533E23] via-[#DFC24D] to-[#C14C38]" />
+      <div className="relative h-1 bg-gradient-to-r from-[#46331F] via-[#D8BC83] to-[#76551F]" />
     </section>
   );
 }

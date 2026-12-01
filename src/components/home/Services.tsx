@@ -1,3 +1,4 @@
+
 import styles from "./Services.module.css";
 
 const services = [
@@ -53,7 +54,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#EFE9C5] py-24 md:py-28">
+    <section className="relative isolate overflow-hidden bg-[#F5F0E7] py-24 md:py-28">
 
       {/* Full section background image */}
       <div
@@ -71,7 +72,7 @@ export default function Services() {
         className="absolute inset-0 -z-20"
         style={{
           background:
-            "linear-gradient(180deg, rgba(239,233,197,0.88) 0%, rgba(239,233,197,0.91) 30%, rgba(239,233,197,0.94) 65%, rgba(239,233,197,0.97) 100%)",
+            "linear-gradient(180deg, rgba(245,240,231,0.88) 0%, rgba(245,240,231,0.91) 30%, rgba(245,240,231,0.94) 65%, rgba(245,240,231,0.97) 100%)",
         }}
       />
 
@@ -81,19 +82,19 @@ export default function Services() {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(ellipse at 50% 35%, rgba(255,250,226,0.35) 0%, transparent 70%)",
+            "radial-gradient(ellipse at 50% 35%, rgba(255,250,240,0.35) 0%, transparent 70%)",
         }}
       />
 
       {/* Background decorations */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full border border-[#DFC24D]/30"
+        className="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full border border-[#76551F]/20"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-32 bottom-0 h-96 w-96 rounded-full border border-[#DFC24D]/30"
+        className="pointer-events-none absolute -left-32 bottom-0 h-96 w-96 rounded-full border border-[#76551F]/20"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
@@ -103,32 +104,32 @@ export default function Services() {
 
           <div>
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-px w-10 bg-[#C14C38]" />
+              <span className="h-px w-10 bg-[#76551F]" />
 
-              <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#C14C38] sm:text-xs">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#76551F] sm:text-xs">
                 Ayurveda an einem Ort entdecken
               </p>
             </div>
 
-            <h2 className="max-w-3xl font-serif text-4xl leading-tight tracking-tight text-[#533E23] sm:text-5xl md:text-6xl">
+            <h2 className="max-w-3xl font-serif text-4xl leading-tight tracking-tight text-[#46331F] sm:text-5xl md:text-6xl">
               Ein wenig mehr Balance,
-              <span className="mt-2 block italic text-[#A47B25]">
+              <span className="mt-2 block italic text-[#76551F]">
                 in jedem Lebensbereich.
               </span>
             </h2>
           </div>
 
           <div className="relative pb-2 lg:pl-8">
-            <div className="absolute left-0 top-0 hidden h-full w-px bg-gradient-to-b from-[#DFC24D] to-transparent lg:block" />
+            <div className="absolute left-0 top-0 hidden h-full w-px bg-gradient-to-b from-[#76551F] to-transparent lg:block" />
 
-            <p className="max-w-md text-sm leading-8 text-[#6B705C] sm:text-base">
+            <p className="max-w-md text-sm leading-8 text-[#46331F]/75 sm:text-base">
               Finden Sie Ihren persönlichen Weg zu mehr Wohlbefinden – mit
               achtsamer Betreuung, traditionellem Wissen und Angeboten, die
               ganz auf Sie abgestimmt sind.
             </p>
 
-            <div className="mt-5 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A8050]">
-              <span className="h-px w-8 bg-[#C14C38]" />
+            <div className="mt-5 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#76551F]">
+              <span className="h-px w-8 bg-[#76551F]" />
               Entdecken Sie unsere Angebote
             </div>
           </div>
@@ -139,10 +140,10 @@ export default function Services() {
       <div className="relative">
 
         {/* Left fade */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#EFE9C5] to-transparent sm:w-24 lg:w-36" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#F5F0E7] to-transparent sm:w-24 lg:w-36" />
 
         {/* Right fade */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#EFE9C5] to-transparent sm:w-24 lg:w-36" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#F5F0E7] to-transparent sm:w-24 lg:w-36" />
 
         <div className={`${styles.marquee} overflow-hidden`}>
 
@@ -153,8 +154,9 @@ export default function Services() {
               <a
                 href={service.href}
                 key={service.number}
-                className={`${styles.card} group relative isolate flex h-[400px] w-[285px] flex-col justify-between overflow-hidden rounded-2xl border border-[#533E23]/15 bg-[#533E23] p-7 shadow-md transition-all duration-500 hover:shadow-2xl sm:h-[430px] sm:w-[340px] sm:p-8`}
+                className={`${styles.card} group relative isolate flex h-[400px] w-[285px] flex-col justify-between overflow-hidden rounded-2xl border border-[#F5F0E7]/15 bg-[#46331F] p-7 shadow-md transition-all duration-500 hover:shadow-2xl sm:h-[430px] sm:w-[340px] sm:p-8`}
               >
+
                 {/* Background image */}
                 <div
                   aria-hidden="true"
@@ -167,43 +169,45 @@ export default function Services() {
                 {/* Image overlay */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-b from-[#533E23]/25 via-[#533E23]/50 to-[#533E23]/95"
+                  className="absolute inset-0 -z-10 bg-gradient-to-b from-[#46331F]/25 via-[#46331F]/50 to-[#2D2115]/95"
                 />
 
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-br from-[#DFC24D]/15 via-transparent to-[#533E23]/30"
+                  className="absolute inset-0 -z-10 bg-gradient-to-br from-[#76551F]/15 via-transparent to-[#46331F]/30"
                 />
 
                 {/* Top content */}
                 <div className="flex items-center justify-between">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#DFC24D]/60 bg-[#DFC24D]/20 font-serif text-xl italic text-[#DFC24D] backdrop-blur-sm transition duration-500 group-hover:rotate-12 group-hover:bg-[#DFC24D]/30">
-                    ✳
+
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#76551F]/70 bg-[#76551F]/30 font-serif text-xl italic text-[#F5F0E7] backdrop-blur-sm transition duration-500 group-hover:rotate-12 group-hover:bg-[#76551F]/50">
+                    {service.number}
                   </span>
 
-                  <span className="font-serif text-3xl italic text-[#EFE9C5]/70">
+                  <span className="font-serif text-3xl italic text-[#F5F0E7]/70">
                     {service.number}
                   </span>
                 </div>
 
                 {/* Bottom content */}
                 <div>
-                  <div className="mb-5 h-px w-10 bg-[#DFC24D] transition-all duration-500 group-hover:w-20" />
+                  <div className="mb-5 h-px w-10 bg-[#76551F] transition-all duration-500 group-hover:w-20" />
 
-                  <h3 className="max-w-xs font-serif text-3xl leading-tight text-[#EFE9C5]">
+                  <h3 className="max-w-xs font-serif text-3xl leading-tight text-[#F5F0E7]">
                     {service.title}
                   </h3>
 
-                  <p className="mt-4 text-sm leading-7 text-[#EFE9C5]/80">
+                  <p className="mt-4 text-sm leading-7 text-[#F5F0E7]/80">
                     {service.text}
                   </p>
 
-                  <div className="mt-7 flex items-center justify-between border-t border-[#EFE9C5]/25 pt-5">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#DFC24D]">
+                  <div className="mt-7 flex items-center justify-between border-t border-[#F5F0E7]/25 pt-5">
+
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F5F0E7]">
                       Angebot entdecken
                     </span>
 
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DFC24D]/60 text-lg text-[#DFC24D] transition-all duration-300 group-hover:border-[#DFC24D] group-hover:bg-[#DFC24D] group-hover:text-[#533E23]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#76551F]/70 text-lg text-[#F5F0E7] transition-all duration-300 group-hover:border-[#76551F] group-hover:bg-[#76551F] group-hover:text-white">
                       ↗
                     </span>
                   </div>
@@ -218,8 +222,10 @@ export default function Services() {
                 key={`duplicate-${service.number}`}
                 aria-hidden="true"
                 tabIndex={-1}
-                className={`${styles.card} group relative isolate flex h-[400px] w-[285px] flex-col justify-between overflow-hidden rounded-2xl border border-[#533E23]/15 bg-[#533E23] p-7 shadow-md transition-all duration-500 hover:shadow-2xl sm:h-[430px] sm:w-[340px] sm:p-8`}
+                className={`${styles.card} group relative isolate flex h-[400px] w-[285px] flex-col justify-between overflow-hidden rounded-2xl border border-[#F5F0E7]/15 bg-[#46331F] p-7 shadow-md transition-all duration-500 hover:shadow-2xl sm:h-[430px] sm:w-[340px] sm:p-8`}
               >
+
+                {/* Background image */}
                 <div
                   aria-hidden="true"
                   className="absolute inset-0 -z-20 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
@@ -228,43 +234,48 @@ export default function Services() {
                   }}
                 />
 
+                {/* Image overlay */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-b from-[#533E23]/25 via-[#533E23]/50 to-[#533E23]/95"
+                  className="absolute inset-0 -z-10 bg-gradient-to-b from-[#46331F]/25 via-[#46331F]/50 to-[#2D2115]/95"
                 />
 
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-br from-[#DFC24D]/15 via-transparent to-[#533E23]/30"
+                  className="absolute inset-0 -z-10 bg-gradient-to-br from-[#76551F]/15 via-transparent to-[#46331F]/30"
                 />
 
+                {/* Top content */}
                 <div className="flex items-center justify-between">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#DFC24D]/60 bg-[#DFC24D]/20 font-serif text-xl italic text-[#DFC24D]">
-                    ✳
+
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#76551F]/70 bg-[#76551F]/30 font-serif text-xl italic text-[#F5F0E7]">
+                    {service.number}
                   </span>
 
-                  <span className="font-serif text-3xl italic text-[#EFE9C5]/70">
+                  <span className="font-serif text-3xl italic text-[#F5F0E7]/70">
                     {service.number}
                   </span>
                 </div>
 
+                {/* Bottom content */}
                 <div>
-                  <div className="mb-5 h-px w-10 bg-[#DFC24D]" />
+                  <div className="mb-5 h-px w-10 bg-[#76551F]" />
 
-                  <h3 className="max-w-xs font-serif text-3xl leading-tight text-[#EFE9C5]">
+                  <h3 className="max-w-xs font-serif text-3xl leading-tight text-[#F5F0E7]">
                     {service.title}
                   </h3>
 
-                  <p className="mt-4 text-sm leading-7 text-[#EFE9C5]/80">
+                  <p className="mt-4 text-sm leading-7 text-[#F5F0E7]/80">
                     {service.text}
                   </p>
 
-                  <div className="mt-7 flex items-center justify-between border-t border-[#EFE9C5]/25 pt-5">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#DFC24D]">
+                  <div className="mt-7 flex items-center justify-between border-t border-[#F5F0E7]/25 pt-5">
+
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F5F0E7]">
                       Angebot entdecken
                     </span>
 
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DFC24D]/60 text-lg text-[#DFC24D]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#76551F]/70 text-lg text-[#F5F0E7]">
                       ↗
                     </span>
                   </div>
@@ -280,19 +291,19 @@ export default function Services() {
       <div className="relative mx-auto mt-12 flex max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
 
         <div className="flex items-center gap-3">
-          <span className="h-px w-8 bg-[#C14C38]" />
-          <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#6B705C] sm:text-[10px]">
+          <span className="h-px w-8 bg-[#76551F]" />
+          <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#46331F]/70 sm:text-[10px]">
             Unsere Angebote
           </span>
         </div>
 
-        <span className="font-serif text-lg italic text-[#9A8050]">
+        <span className="font-serif text-lg italic text-[#76551F]">
           Tradition · Natur · Balance
         </span>
 
         <div className="flex items-center gap-2">
-          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#C14C38]" />
-          <span className="text-[9px] uppercase tracking-[0.18em] text-[#6B705C]">
+          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#76551F]" />
+          <span className="text-[9px] uppercase tracking-[0.18em] text-[#46331F]/70">
             Entdecken
           </span>
         </div>

@@ -3,27 +3,27 @@ import Image from "next/image";
 
 export default function FeatureCards() {
   return (
-    <section className="relative overflow-hidden bg-[#f5f0e7] px-5 py-16 sm:py-20">
+    <section className="relative overflow-hidden bg-[#F5F0E7] px-5 py-16 sm:py-20">
       <div className="mx-auto max-w-7xl">
         {/* Heading */}
         <div className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <div className="mb-4 flex items-center gap-3">
-              <span className="h-px w-9 bg-[#C14C38]" />
-              <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#C14C38] sm:text-xs">
+              <span className="h-px w-9 bg-[#76551F]" />
+              <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#76551F] sm:text-xs">
                 Besondere Wege, Ayurveda zu erleben
               </p>
             </div>
 
-            <h2 className="max-w-2xl font-serif text-3xl leading-tight text-[#21452B] sm:text-4xl lg:text-5xl">
+            <h2 className="max-w-2xl font-serif text-3xl leading-tight text-[#46331F] sm:text-4xl lg:text-5xl">
               Etwas ganz Besonderes,
-              <span className="block italic text-[#9A8050]">
+              <span className="block italic text-[#76551F]">
                 für Sie oder einen lieben Menschen.
               </span>
             </h2>
           </div>
 
-          <span className="hidden font-serif text-4xl italic text-[#533E23]/30 sm:block">
+          <span className="hidden font-serif text-4xl italic text-[#46331F]/30 sm:block">
             Purana
           </span>
         </div>
@@ -33,7 +33,7 @@ export default function FeatureCards() {
           {/* Gift vouchers */}
           <article
             id="vouchers"
-            className="group relative isolate flex min-h-[480px] overflow-hidden rounded-[28px] bg-[#21452B] sm:min-h-[540px]"
+            className="group relative isolate flex min-h-[480px] overflow-hidden rounded-[28px] bg-[#46331F] sm:min-h-[540px]"
           >
             <Image
               src="https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/img2.jfif"
@@ -44,23 +44,24 @@ export default function FeatureCards() {
             />
 
             {/* Image fades */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#172F20] via-[#21452B]/65 to-[#21452B]/10" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#21452B]/35 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#2D2115] via-[#46331F]/65 to-[#46331F]/10" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#46331F]/35 via-transparent to-transparent" />
 
             {/* Decorative details */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full border border-white/20 transition-transform duration-700 group-hover:scale-110"
             />
+
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-4 -top-4 h-44 w-44 rounded-full border border-dashed border-[#DFC24D]/40"
+              className="pointer-events-none absolute -right-4 -top-4 h-44 w-44 rounded-full border border-dashed border-[#76551F]/60"
             />
 
             <div className="relative z-10 flex w-full flex-col items-start p-7 sm:p-10 lg:p-12">
               <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-[#DFC24D]" />
-                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#DFC24D] sm:text-xs">
+                <span className="h-px w-8 bg-[#76551F]" />
+                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#F5F0E7] sm:text-xs">
                   Geschenkgutscheine
                 </p>
               </div>
@@ -72,7 +73,7 @@ export default function FeatureCards() {
 
                 <h3 className="font-serif text-4xl leading-[1.08] text-white sm:text-5xl lg:text-6xl">
                   Schenken Sie
-                  <span className="block italic text-[#DFC24D]">
+                  <span className="block italic text-[#F5F0E7]">
                     innere Balance.
                   </span>
                 </h3>
@@ -86,7 +87,7 @@ export default function FeatureCards() {
 
                 <a
                   href="https://www-2561o.bookeo.com/bookeo/b_purana-ayurveda_start.html?buyvoucher=true&ctlsrc2=qxehGSIu%2FChOxA1M%2FdT7V6cGbtaVFCju8k017ND4JV8%3D&src=03b&buyvoucher=true&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadG50njVIBBgKYvozuLhyCd1lQLWrkw4g1o5JoZUK0vbN8bXdBxvIrmSecQkQ_aem_t-s9mezMrdZnOF_t6VziTQ"
-                  className="group/link mt-8 inline-flex min-h-12 items-center gap-5 rounded-full bg-[#DFC24D] px-6 py-3 text-sm font-semibold text-[#21452B] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EFE9C5]"
+                  className="group/link mt-8 inline-flex min-h-12 items-center gap-5 rounded-full bg-[#76551F] px-6 py-3 text-sm font-semibold text-[#F5F0E7] transition-all duration-300 hover:-translate-y-1 hover:bg-[#46331F]"
                 >
                   Geschenkgutscheine entdecken
                   <span className="transition-transform duration-300 group-hover/link:translate-x-1">

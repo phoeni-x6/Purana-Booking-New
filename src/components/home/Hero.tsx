@@ -8,7 +8,7 @@ export default function Hero() {
         className="absolute inset-0 -z-30 bg-cover bg-center transition-transform duration-[12000ms] ease-out group-hover:scale-[1.025]"
         style={{
           backgroundImage:
-            "url('https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/Holistic%20Massage%20in%20Penrith_%20A%20Path%20to%20Total%20Wellness.jfif')",
+            "url('https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/heroimg.jfif')",
         }}
       />
 

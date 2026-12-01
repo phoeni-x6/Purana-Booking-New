@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -28,38 +29,75 @@ export default function ComingSoon({
           align-items: center;
           justify-content: center;
           padding: 90px 24px;
-          background: var(--surface, #F8F5E8);
-          color: var(--forest-dark, #21452B);
-        }
-
-        .coming-soon-page::before,
-        .coming-soon-page::after {
-          content: "";
-          position: absolute;
-          border-radius: 50%;
-          pointer-events: none;
+          background: #F5F0E7;
+          color: #46331F;
+          isolation: isolate;
         }
 
         .coming-soon-page::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          z-index: -2;
+          background-image:
+            linear-gradient(
+              135deg,
+              rgba(245, 240, 231, .94) 0%,
+              rgba(245, 240, 231, .88) 45%,
+              rgba(245, 240, 231, .78) 100%
+            ),
+            url("https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/footer-bg.jpeg");
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+
+        .coming-soon-page::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          z-index: -1;
+          pointer-events: none;
+          background:
+            radial-gradient(
+              circle at 85% 15%,
+              rgba(118, 85, 31, .10),
+              transparent 35%
+            ),
+            linear-gradient(
+              180deg,
+              rgba(245, 240, 231, .15),
+              rgba(245, 240, 231, .55)
+            );
+        }
+
+        .coming-soon-decoration {
+          position: absolute;
+          border-radius: 50%;
+          pointer-events: none;
+          z-index: -1;
+        }
+
+        .coming-soon-decoration.top {
           width: 430px;
           height: 430px;
           top: -210px;
           right: -100px;
-          border: 1px solid rgba(47, 93, 57, .13);
+          border: 1px solid rgba(118, 85, 31, .16);
           box-shadow:
-            0 0 0 35px rgba(47, 93, 57, .025),
-            0 0 0 75px rgba(47, 93, 57, .02);
+            0 0 0 35px rgba(118, 85, 31, .025),
+            0 0 0 75px rgba(118, 85, 31, .02);
         }
 
-        .coming-soon-page::after {
+        .coming-soon-decoration.bottom {
           width: 350px;
           height: 350px;
           bottom: -190px;
           left: -100px;
-          border: 1px solid rgba(193, 76, 56, .15);
+          border: 1px solid rgba(118, 85, 31, .16);
           box-shadow:
-            0 0 0 35px rgba(193, 76, 56, .025),
-            0 0 0 75px rgba(193, 76, 56, .02);
+            0 0 0 35px rgba(118, 85, 31, .025),
+            0 0 0 75px rgba(118, 85, 31, .02);
         }
 
         .coming-soon-content {
@@ -77,10 +115,12 @@ export default function ComingSoon({
           display: flex;
           align-items: center;
           justify-content: center;
-          border: 1px solid rgba(223, 194, 77, .7);
+          border: 1px solid rgba(118, 85, 31, .35);
           border-radius: 50%;
-          background: rgba(223, 194, 77, .15);
-          color: var(--forest, #2F5D39);
+          background: rgba(245, 240, 231, .8);
+          color: #76551F;
+          box-shadow: 0 8px 25px rgba(70, 51, 31, .08);
+          backdrop-filter: blur(8px);
         }
 
         .coming-soon-icon svg {
@@ -90,7 +130,7 @@ export default function ComingSoon({
 
         .coming-soon-eyebrow {
           margin-bottom: 18px;
-          color: var(--terracotta, #C14C38);
+          color: #76551F;
           font-size: 11px;
           font-weight: 700;
           letter-spacing: .22em;
@@ -99,7 +139,7 @@ export default function ComingSoon({
 
         .coming-soon-title {
           margin: 0;
-          color: var(--forest-dark, #21452B);
+          color: #46331F;
           font-family: "Lora", Georgia, serif;
           font-size: clamp(42px, 7vw, 76px);
           font-weight: 500;
@@ -109,14 +149,14 @@ export default function ComingSoon({
 
         .coming-soon-highlight {
           display: block;
-          color: var(--terracotta, #C14C38);
+          color: #76551F;
           font-style: italic;
         }
 
         .coming-soon-description {
           max-width: 590px;
           margin: 24px auto 0;
-          color: var(--text-muted, #6B705C);
+          color: #76664F;
           font-size: 16px;
           line-height: 1.9;
         }
@@ -125,7 +165,7 @@ export default function ComingSoon({
           width: 75px;
           height: 2px;
           margin: 32px auto;
-          background: var(--gold, #DFC24D);
+          background: #D8BC83;
         }
 
         .coming-soon-features {
@@ -140,11 +180,19 @@ export default function ComingSoon({
 
         .coming-soon-features li {
           padding: 10px 16px;
-          border: 1px solid var(--border, #D8D0A9);
+          border: 1px solid rgba(118, 85, 31, .25);
           border-radius: 999px;
-          background: rgba(255, 255, 255, .5);
-          color: var(--forest-dark, #21452B);
+          background: rgba(250, 247, 240, .8);
+          color: #46331F;
           font-size: 12px;
+          backdrop-filter: blur(6px);
+          transition: all .25s ease;
+        }
+
+        .coming-soon-features li:hover {
+          border-color: #D8BC83;
+          background: #FAF7F0;
+          transform: translateY(-2px);
         }
 
         .coming-soon-button {
@@ -154,10 +202,10 @@ export default function ComingSoon({
           gap: 12px;
           min-height: 52px;
           padding: 14px 26px;
-          border: 1px solid var(--forest-dark, #21452B);
+          border: 1px solid #46331F;
           border-radius: 999px;
-          background: var(--forest-dark, #21452B);
-          color: #fff;
+          background: #46331F;
+          color: #FAF7F0;
           font-size: 13px;
           font-weight: 600;
           text-decoration: none;
@@ -166,13 +214,14 @@ export default function ComingSoon({
 
         .coming-soon-button:hover {
           transform: translateY(-3px);
-          border-color: var(--terracotta, #C14C38);
-          background: var(--terracotta, #C14C38);
+          border-color: #76551F;
+          background: #76551F;
+          box-shadow: 0 8px 22px rgba(70, 51, 31, .15);
         }
 
         .coming-soon-note {
           margin-top: 22px;
-          color: var(--text-muted, #6B705C);
+          color: #8A7658;
           font-size: 11px;
           letter-spacing: .04em;
         }
@@ -201,6 +250,16 @@ export default function ComingSoon({
           }
         }
       `}</style>
+
+      <div
+        aria-hidden="true"
+        className="coming-soon-decoration top"
+      />
+
+      <div
+        aria-hidden="true"
+        className="coming-soon-decoration bottom"
+      />
 
       <div className="coming-soon-content">
         <div className="coming-soon-icon">

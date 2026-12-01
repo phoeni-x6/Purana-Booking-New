@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import {
   ArrowDown,
@@ -22,35 +23,35 @@ const elements = [
     sanskrit: "Akasha",
     description: "Raum, Offenheit und die Grundlage aller Existenz.",
     icon: Sparkles,
-    color: "#dfc24d",
+    color: "#D8BC83",
   },
   {
     name: "Luft",
     sanskrit: "Vayu",
     description: "Bewegung, Leichtigkeit und Kommunikation.",
     icon: Wind,
-    color: "#c14c38",
+    color: "#B99A68",
   },
   {
     name: "Feuer",
     sanskrit: "Agni",
     description: "Transformation, Energie und Verdauung.",
     icon: Flame,
-    color: "#dfc24d",
+    color: "#D8BC83",
   },
   {
     name: "Wasser",
     sanskrit: "Jala",
     description: "Nährung, Verbindung und Anpassungsfähigkeit.",
     icon: Droplets,
-    color: "#c14c38",
+    color: "#B99A68",
   },
   {
     name: "Erde",
     sanskrit: "Prithvi",
     description: "Stabilität, Struktur und Beständigkeit.",
     icon: Mountain,
-    color: "#dfc24d",
+    color: "#D8BC83",
   },
 ];
 
@@ -61,7 +62,7 @@ const doshas = [
     description:
       "Vata verbindet die Elemente Äther und Luft. Es steht für Bewegung, Nervensystem, Kreativität und die Dynamik des Lebens.",
     qualities: ["Bewegung", "Kreativität", "Nervensystem"],
-    color: "#c14c38",
+    color: "#A88B5D",
     number: "01",
   },
   {
@@ -70,7 +71,7 @@ const doshas = [
     description:
       "Pitta verbindet Feuer und Wasser. Es steht für Stoffwechsel, Verdauung, Energie und geistige Erkenntnis.",
     qualities: ["Verdauung", "Stoffwechsel", "Klarheit"],
-    color: "#b18b20",
+    color: "#76551F",
     number: "02",
   },
   {
@@ -79,7 +80,7 @@ const doshas = [
     description:
       "Kapha verbindet Erde und Wasser. Es steht für Stabilität, Immunität, Ausdauer und Regeneration.",
     qualities: ["Stabilität", "Kraft", "Regeneration"],
-    color: "#2f5d39",
+    color: "#8A7658",
     number: "03",
   },
 ];
@@ -131,9 +132,9 @@ const heritageFigures = [
 
 export default function AboutAyurveda() {
   return (
-    <main className="overflow-hidden bg-[#efe9c5] text-[#533e23]">
+    <main className="overflow-hidden bg-[#F5F0E7] text-[#46331F]">
       {/* HERO */}
-      <section className="relative flex min-h-[85vh] items-center overflow-hidden bg-[#2f5d39]">
+      <section className="relative flex min-h-[85vh] items-center overflow-hidden bg-[#46331F]">
         <Image
           src="https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/booknowcard-bg.jpg"
           alt="Ruhige Ayurveda-Wellness-Atmosphäre"
@@ -142,26 +143,26 @@ export default function AboutAyurveda() {
           className="object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#172e20]/95 via-[#203d2a]/80 to-[#203d2a]/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#302216]/95 via-[#46331F]/80 to-[#46331F]/25" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-12">
           <div className="max-w-3xl">
-            <div className="mb-7 flex items-center gap-3 text-sm uppercase tracking-[0.3em] text-[#f2d76b]">
-              <span className="h-px w-10 bg-[#f2d76b]" />
+            <div className="mb-7 flex items-center gap-3 text-sm uppercase tracking-[0.3em] text-[#D8BC83]">
+              <span className="h-px w-10 bg-[#D8BC83]" />
               Über Ayurveda
             </div>
 
-            <h1 className="font-serif text-5xl leading-[1.1] text-[#fff8df] md:text-7xl lg:text-8xl">
+            <h1 className="font-serif text-5xl leading-[1.1] text-[#FAF7F0] md:text-7xl lg:text-8xl">
               Die uralte
               <br />
-              <span className="italic text-[#f2d76b]">
+              <span className="italic text-[#D8BC83]">
                 Wissenschaft
               </span>
               <br />
               des Lebens
             </h1>
 
-            <p className="mt-8 max-w-xl text-base leading-8 text-[#fff8df] md:text-lg">
+            <p className="mt-8 max-w-xl text-base leading-8 text-[#FAF7F0]/90 md:text-lg">
               Eine jahrtausendealte Heiltradition, die den Menschen als
               Einheit von Körper, Geist, Seele und Natur versteht.
               Entdecken Sie die Wurzeln des Ayurveda und Sri Lankas
@@ -170,7 +171,7 @@ export default function AboutAyurveda() {
 
             <a
               href="#ursprung"
-              className="mt-10 inline-flex items-center gap-4 border border-[#f2d76b] px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#fff8df] transition hover:bg-[#dfc24d] hover:text-[#352719]"
+              className="mt-10 inline-flex items-center gap-4 border border-[#D8BC83] px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#FAF7F0] transition hover:bg-[#D8BC83] hover:text-[#46331F]"
             >
               Die Geschichte entdecken
               <ArrowDown size={16} />
@@ -178,7 +179,7 @@ export default function AboutAyurveda() {
           </div>
         </div>
 
-        <div className="absolute bottom-8 right-8 hidden text-xs font-medium uppercase tracking-[0.3em] text-[#fff8df] md:block">
+        <div className="absolute bottom-8 right-8 hidden text-xs font-medium uppercase tracking-[0.3em] text-[#FAF7F0]/90 md:block">
           Wissen · Natur · Harmonie
         </div>
       </section>
@@ -187,19 +188,19 @@ export default function AboutAyurveda() {
       <section id="ursprung" className="px-6 py-24 md:px-12 md:py-36">
         <div className="mx-auto grid max-w-7xl gap-16 md:grid-cols-2 md:items-center">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
               01 — Ursprung & Philosophie
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
               Mehr als Medizin.
               <br />
-              <span className="italic text-[#2f5d39]">
+              <span className="italic text-[#8A7658]">
                 Eine Lebensphilosophie.
               </span>
             </h2>
 
-            <div className="mt-8 space-y-5 text-base leading-8 text-[#533e23]">
+            <div className="mt-8 space-y-5 text-base leading-8 text-[#76664F]">
               <p>
                 Ayurveda, bekannt als „Die Wissenschaft des Lebens“,
                 ist eines der ältesten ganzheitlichen Gesundheitssysteme
@@ -211,7 +212,7 @@ export default function AboutAyurveda() {
                 entwickelte sich Sri Lanka über Jahrtausende hinweg
                 zu einem eigenständigen Zentrum ayurvedischer Heilkunst.
                 Hier entstand und bewahrte sich die Tradition des
-                <strong className="text-[#2f5d39]"> Hela Wedakama.</strong>
+                <strong className="text-[#76551F]"> Hela Wedakama.</strong>
               </p>
 
               <p>
@@ -233,10 +234,10 @@ export default function AboutAyurveda() {
               />
             </div>
 
-            <div className="absolute -bottom-7 -left-5 flex h-36 w-36 flex-col items-center justify-center rounded-full bg-[#21452b] text-center text-[#fff8df] shadow-xl">
-              <Leaf size={25} className="mb-2 text-[#f2d76b]" />
+            <div className="absolute -bottom-7 -left-5 flex h-36 w-36 flex-col items-center justify-center rounded-full bg-[#46331F] text-center text-[#FAF7F0] shadow-xl">
+              <Leaf size={25} className="mb-2 text-[#D8BC83]" />
               <span className="font-serif text-xl italic">Ayurveda</span>
-              <span className="mt-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#fff8df]">
+              <span className="mt-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#FAF7F0]/80">
                 Wissen des Lebens
               </span>
             </div>
@@ -246,28 +247,28 @@ export default function AboutAyurveda() {
 
       {/* FIVE ELEMENTS */}
       <section
-        className="relative isolate overflow-hidden bg-[#2f5d39] px-6 py-24 text-[#fff8df] md:px-12 md:py-32"
+        className="relative isolate overflow-hidden bg-[#46331F] px-6 py-24 text-[#FAF7F0] md:px-12 md:py-32"
         style={{
-          backgroundImage: `linear-gradient(rgba(31, 77, 46, 0.91), rgba(23, 60, 39, 0.94)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(54, 38, 25, 0.93), rgba(54, 38, 25, 0.96)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#f2d76b]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#D8BC83]">
               02 — Pancha Mahabhuta
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#fff8df] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#FAF7F0] md:text-6xl">
               Die fünf Elemente
               <br />
-              <span className="italic text-[#f2d76b]">
+              <span className="italic text-[#D8BC83]">
                 des Ayurveda
               </span>
             </h2>
 
-            <p className="mt-6 text-base leading-8 text-[#fff8df]">
+            <p className="mt-6 text-base leading-8 text-[#FAF7F0]/85">
               Ayurveda lehrt, dass alles Leben aus fünf universellen
               Elementen besteht. Ihre individuelle Verbindung bildet
               die Grundlage unserer körperlichen und geistigen Konstitution.
@@ -281,9 +282,9 @@ export default function AboutAyurveda() {
               return (
                 <div
                   key={element.name}
-                  className="group border border-[#fff8df]/30 bg-[#173c27]/90 p-7 transition duration-300 hover:-translate-y-2 hover:bg-[#21452b]"
+                  className="group border border-[#D8BC83]/30 bg-[#302216]/85 p-7 transition duration-300 hover:-translate-y-2 hover:bg-[#46331F]"
                 >
-                  <span className="text-xs font-semibold tracking-[0.2em] text-[#f2d76b]">
+                  <span className="text-xs font-semibold tracking-[0.2em] text-[#D8BC83]">
                     0{index + 1}
                   </span>
 
@@ -294,15 +295,15 @@ export default function AboutAyurveda() {
                     style={{ color: element.color }}
                   />
 
-                  <h3 className="font-serif text-3xl text-[#fff8df]">
+                  <h3 className="font-serif text-3xl text-[#FAF7F0]">
                     {element.name}
                   </h3>
 
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#f2d76b]">
+                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D8BC83]">
                     {element.sanskrit}
                   </p>
 
-                  <p className="mt-5 text-sm leading-7 text-[#fff8df]">
+                  <p className="mt-5 text-sm leading-7 text-[#FAF7F0]/80">
                     {element.description}
                   </p>
                 </div>
@@ -316,7 +317,7 @@ export default function AboutAyurveda() {
       <section
         className="relative isolate overflow-hidden px-6 py-24 md:px-12 md:py-32"
         style={{
-          backgroundImage: `linear-gradient(rgba(239, 233, 197, 0.94), rgba(239, 233, 197, 0.96)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(245, 240, 231, 0.95), rgba(245, 240, 231, 0.97)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -324,20 +325,20 @@ export default function AboutAyurveda() {
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="grid gap-12 md:grid-cols-2 md:items-end">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
                 03 — Tridosha
               </span>
 
-              <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+              <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
                 Die drei Doshas
                 <br />
-                <span className="italic text-[#2f5d39]">
+                <span className="italic text-[#8A7658]">
                   Lebensenergien
                 </span>
               </h2>
             </div>
 
-            <p className="max-w-lg text-base leading-8 text-[#533e23]">
+            <p className="max-w-lg text-base leading-8 text-[#76664F]">
               Aus den fünf Elementen entstehen drei grundlegende
               Funktionsprinzipien. Vata, Pitta und Kapha beeinflussen
               unterschiedliche körperliche und geistige Prozesse.
@@ -350,7 +351,7 @@ export default function AboutAyurveda() {
             {doshas.map((dosha) => (
               <div
                 key={dosha.name}
-                className="relative overflow-hidden border border-[#533e23]/20 bg-[#f8f3dc]/95 p-8 md:p-10"
+                className="relative overflow-hidden border border-[#46331F]/15 bg-[#FAF7F0]/95 p-8 md:p-10"
               >
                 <span
                   className="absolute right-6 top-4 font-serif text-7xl opacity-15"
@@ -364,15 +365,15 @@ export default function AboutAyurveda() {
                   style={{ backgroundColor: dosha.color }}
                 />
 
-                <h3 className="font-serif text-5xl text-[#533e23]">
+                <h3 className="font-serif text-5xl text-[#46331F]">
                   {dosha.name}
                 </h3>
 
-                <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#a83c2d]">
+                <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#76551F]">
                   {dosha.subtitle}
                 </p>
 
-                <p className="mt-7 text-sm leading-8 text-[#533e23]">
+                <p className="mt-7 text-sm leading-8 text-[#76664F]">
                   {dosha.description}
                 </p>
 
@@ -380,7 +381,7 @@ export default function AboutAyurveda() {
                   {dosha.qualities.map((quality) => (
                     <span
                       key={quality}
-                      className="border border-[#533e23]/30 bg-[#efe9c5] px-3 py-2 text-[10px] font-semibold uppercase tracking-wider text-[#533e23]"
+                      className="border border-[#D8BC83] bg-[#F5F0E7] px-3 py-2 text-[10px] font-semibold uppercase tracking-wider text-[#665033]"
                     >
                       {quality}
                     </span>
@@ -390,13 +391,13 @@ export default function AboutAyurveda() {
             ))}
           </div>
 
-          <div className="mt-10 grid gap-8 border-t border-[#533e23]/25 pt-10 md:grid-cols-2">
+          <div className="mt-10 grid gap-8 border-t border-[#46331F]/20 pt-10 md:grid-cols-2">
             <div>
-              <h3 className="font-serif text-2xl text-[#2f5d39]">
+              <h3 className="font-serif text-2xl text-[#76551F]">
                 Prakriti & Vikriti
               </h3>
 
-              <p className="mt-4 text-sm leading-8 text-[#533e23]">
+              <p className="mt-4 text-sm leading-8 text-[#76664F]">
                 Prakriti beschreibt die angeborene individuelle
                 Konstitution eines Menschen. Vikriti hingegen zeigt
                 den aktuellen Zustand und mögliche Abweichungen
@@ -405,11 +406,11 @@ export default function AboutAyurveda() {
             </div>
 
             <div className="flex items-center gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#2f5d39] text-[#f2d76b]">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#46331F] text-[#D8BC83]">
                 <Heart size={29} />
               </div>
 
-              <p className="font-serif text-xl italic leading-relaxed text-[#2f5d39]">
+              <p className="font-serif text-xl italic leading-relaxed text-[#76551F]">
                 Das Ziel ist es, das natürliche Gleichgewicht zu
                 unterstützen und den Menschen in Einklang mit seiner
                 individuellen Konstitution zu bringen.
@@ -420,7 +421,7 @@ export default function AboutAyurveda() {
       </section>
 
       {/* SRI LANKA HERITAGE */}
-      <section className="relative bg-[#533e23] text-[#fff8df]">
+      <section className="relative bg-[#46331F] text-[#FAF7F0]">
         <div className="grid md:grid-cols-2">
           <div className="relative min-h-[450px] md:min-h-[700px]">
             <Image
@@ -433,7 +434,7 @@ export default function AboutAyurveda() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#24180f]/80 via-transparent to-transparent" />
 
             <div className="absolute bottom-10 left-8 md:left-12">
-              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[#f2d76b]">
+              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D8BC83]">
                 Das Erbe einer Insel
               </span>
               <p className="mt-3 font-serif text-3xl text-white md:text-4xl">
@@ -443,19 +444,19 @@ export default function AboutAyurveda() {
           </div>
 
           <div className="flex flex-col justify-center px-8 py-20 md:px-16 lg:px-24">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#f2d76b]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#D8BC83]">
               04 — Medizinisches Erbe
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#fff8df] md:text-5xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#FAF7F0] md:text-5xl">
               Sri Lanka –
               <br />
-              <span className="italic text-[#f2d76b]">
+              <span className="italic text-[#D8BC83]">
                 Ein Zentrum alten Wissens
               </span>
             </h2>
 
-            <p className="mt-8 text-sm leading-8 text-[#fff8df]">
+            <p className="mt-8 text-sm leading-8 text-[#FAF7F0]/85">
               Sri Lankas medizinisches Erbe wird durch bedeutende
               archäologische Funde dokumentiert. Dazu gehören die
               historischen Krankenhausanlagen von Mihintale, die zu
@@ -463,22 +464,22 @@ export default function AboutAyurveda() {
               der Welt zählen.
             </p>
 
-            <p className="mt-5 text-sm leading-8 text-[#fff8df]">
+            <p className="mt-5 text-sm leading-8 text-[#FAF7F0]/85">
               Die Anlagen geben Einblicke in ein organisiertes
               Gesundheitssystem mit spezialisierten Behandlungsräumen,
               medizinischen Instrumenten, pflanzlichen Heilmitteln
               und präventiver Versorgung.
             </p>
 
-            <p className="mt-5 text-sm leading-8 text-[#fff8df]">
+            <p className="mt-5 text-sm leading-8 text-[#FAF7F0]/85">
               Sie spiegeln eine Kultur wider, in der Medizin,
               Ethik, Spiritualität und Mitgefühl eng miteinander
               verbunden waren.
             </p>
 
-            <div className="mt-10 flex items-center gap-4 border-t border-[#fff8df]/30 pt-7">
-              <BookOpen className="shrink-0 text-[#f2d76b]" size={27} />
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#fff8df]">
+            <div className="mt-10 flex items-center gap-4 border-t border-[#FAF7F0]/20 pt-7">
+              <BookOpen className="shrink-0 text-[#D8BC83]" size={27} />
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FAF7F0]">
                 Jahrtausende medizinischer Überlieferung
               </span>
             </div>
@@ -490,7 +491,7 @@ export default function AboutAyurveda() {
       <section
         className="relative isolate overflow-hidden px-6 py-24 md:px-12 md:py-32"
         style={{
-          backgroundImage: `linear-gradient(rgba(239, 233, 197, 0.93), rgba(239, 233, 197, 0.96)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(245, 240, 231, 0.94), rgba(245, 240, 231, 0.97)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -498,19 +499,19 @@ export default function AboutAyurveda() {
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="grid gap-14 md:grid-cols-2 md:items-center">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
                 05 — Die indigene Heiltradition
               </span>
 
-              <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+              <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
                 Hela
                 <br />
-                <span className="italic text-[#2f5d39]">
+                <span className="italic text-[#8A7658]">
                   Wedakama
                 </span>
               </h2>
 
-              <p className="mt-8 text-base leading-8 text-[#533e23]">
+              <p className="mt-8 text-base leading-8 text-[#76664F]">
                 In der sri-lankischen Überlieferung gilt Hela
                 Wedakama als eine Heiltradition mit sehr alten
                 Ursprüngen, die teilweise auf mehr als 10.000 Jahre
@@ -519,7 +520,7 @@ export default function AboutAyurveda() {
                 neben dem Ayurveda.
               </p>
 
-              <p className="mt-5 text-base leading-8 text-[#533e23]">
+              <p className="mt-5 text-base leading-8 text-[#76664F]">
                 Sein Wissen verbindet die Natur, den menschlichen
                 Körper und traditionelle Heilmethoden zu einem
                 ganzheitlichen Verständnis von Gesundheit.
@@ -533,30 +534,30 @@ export default function AboutAyurveda() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-[#173c27]/10" />
+              <div className="absolute inset-0 bg-[#46331F]/10" />
             </div>
           </div>
 
           <div className="mt-20">
-            <h3 className="font-serif text-3xl text-[#533e23] md:text-4xl">
+            <h3 className="font-serif text-3xl text-[#46331F] md:text-4xl">
               Die Säulen des Hela Wedakama
             </h3>
 
-            <div className="mt-10 grid gap-px bg-[#533e23]/20 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-10 grid gap-px bg-[#46331F]/20 sm:grid-cols-2 lg:grid-cols-5">
               {traditions.map((item) => (
                 <div
                   key={item.number}
-                  className="bg-[#f8f3dc]/95 p-7 transition hover:bg-white"
+                  className="bg-[#FAF7F0] p-7 transition hover:bg-white"
                 >
-                  <span className="text-sm font-semibold text-[#a83c2d]">
+                  <span className="text-sm font-semibold text-[#76551F]">
                     {item.number}
                   </span>
 
-                  <h4 className="mt-8 font-serif text-xl text-[#2f5d39]">
+                  <h4 className="mt-8 font-serif text-xl text-[#76551F]">
                     {item.title}
                   </h4>
 
-                  <p className="mt-4 text-sm leading-7 text-[#533e23]">
+                  <p className="mt-4 text-sm leading-7 text-[#76664F]">
                     {item.text}
                   </p>
                 </div>
@@ -568,28 +569,28 @@ export default function AboutAyurveda() {
 
       {/* ANCIENT KNOWLEDGE LINEAGE */}
       <section
-        className="relative isolate overflow-hidden bg-[#efe2b5] px-6 py-24 md:px-12 md:py-32"
+        className="relative isolate overflow-hidden bg-[#EDE3D2] px-6 py-24 md:px-12 md:py-32"
         style={{
-          backgroundImage: `linear-gradient(rgba(239, 226, 181, 0.91), rgba(239, 226, 181, 0.95)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(237, 227, 210, 0.93), rgba(237, 227, 210, 0.96)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
               06 — Die heilige Wissenslinie
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
               Von Pulastya Rishi
               <br />
-              <span className="italic text-[#2f5d39]">
+              <span className="italic text-[#8A7658]">
                 zu König Ravana
               </span>
             </h2>
 
-            <p className="mt-6 text-base leading-8 text-[#533e23]">
+            <p className="mt-6 text-base leading-8 text-[#76664F]">
               Nach sri-lankischer Überlieferung wurde das Wissen
               traditioneller Heilkunst über Generationen hinweg
               weitergegeben und von bedeutenden Persönlichkeiten
@@ -601,7 +602,7 @@ export default function AboutAyurveda() {
             {heritageFigures.map((figure) => (
               <div
                 key={figure.name}
-                className="group overflow-hidden bg-[#fff8df]"
+                className="group overflow-hidden bg-[#FAF7F0]"
               >
                 <div className="relative h-[390px] overflow-hidden">
                   <Image
@@ -614,7 +615,7 @@ export default function AboutAyurveda() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#24180f]/90 via-[#24180f]/20 to-transparent" />
 
                   <div className="absolute bottom-7 left-8">
-                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f2d76b]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D8BC83]">
                       {figure.title}
                     </p>
                     <h3 className="mt-2 font-serif text-4xl text-white">
@@ -624,7 +625,7 @@ export default function AboutAyurveda() {
                 </div>
 
                 <div className="p-8 md:p-10">
-                  <p className="text-sm leading-8 text-[#533e23]">
+                  <p className="text-sm leading-8 text-[#76664F]">
                     {figure.text}
                   </p>
                 </div>
@@ -632,8 +633,8 @@ export default function AboutAyurveda() {
             ))}
           </div>
 
-          <div className="mt-12 border-t border-[#533e23]/25 pt-10 text-center">
-            <p className="mx-auto max-w-3xl font-serif text-xl italic leading-relaxed text-[#2f5d39] md:text-2xl">
+          <div className="mt-12 border-t border-[#46331F]/20 pt-10 text-center">
+            <p className="mx-auto max-w-3xl font-serif text-xl italic leading-relaxed text-[#76551F] md:text-2xl">
               Eine Wissenslinie, die in den Erzählungen Sri Lankas
               die Verbindung zwischen kosmischem Wissen,
               Naturheilkunde und menschlichem Wohlbefinden verkörpert.
@@ -643,7 +644,14 @@ export default function AboutAyurveda() {
       </section>
 
       {/* KING RAVANA */}
-      <section className="bg-[#2f5d39] px-6 py-24 text-[#fff8df] md:px-12 md:py-32">
+      <section
+        className="relative isolate overflow-hidden bg-[#46331F] px-6 py-24 text-[#FAF7F0] md:px-12 md:py-32"
+        style={{
+          backgroundImage: `linear-gradient(rgba(54, 38, 25, 0.94), rgba(54, 38, 25, 0.94)), url('${backgroundImage}')`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
         <div className="mx-auto grid max-w-7xl gap-14 md:grid-cols-2 md:items-center">
           <div className="relative order-2 h-[450px] overflow-hidden md:order-1">
             <Image
@@ -652,23 +660,23 @@ export default function AboutAyurveda() {
               fill
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#172e20]/35 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#24180f]/40 to-transparent" />
           </div>
 
           <div className="order-1 md:order-2">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#f2d76b]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#D8BC83]">
               Traditionelle Überlieferung
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#fff8df] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#FAF7F0] md:text-6xl">
               König Ravana
               <br />
-              <span className="italic text-[#f2d76b]">
+              <span className="italic text-[#D8BC83]">
                 und die Heilkunst
               </span>
             </h2>
 
-            <p className="mt-8 text-sm leading-8 text-[#fff8df]">
+            <p className="mt-8 text-sm leading-8 text-[#FAF7F0]/85">
               In der ursprünglichen Heiltradition Sri Lankas,
               bekannt als Hela Wedakama, wird König Ravana
               außergewöhnliche medizinische Meisterschaft
@@ -686,23 +694,23 @@ export default function AboutAyurveda() {
               ].map((item, index) => (
                 <div
                   key={item}
-                  className="flex items-center gap-4 border-b border-[#fff8df]/30 pb-4"
+                  className="flex items-center gap-4 border-b border-[#FAF7F0]/20 pb-4"
                 >
-                  <span className="text-xs font-semibold text-[#f2d76b]">
+                  <span className="text-xs font-semibold text-[#D8BC83]">
                     0{index + 1}
                   </span>
-                  <p className="text-sm font-medium tracking-wide text-[#fff8df]">
+                  <p className="text-sm font-medium tracking-wide text-[#FAF7F0]">
                     {item}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="mt-9 border-l-2 border-[#f2d76b] pl-6">
-              <h3 className="font-serif text-2xl italic text-[#f2d76b]">
+            <div className="mt-9 border-l-2 border-[#D8BC83] pl-6">
+              <h3 className="font-serif text-2xl italic text-[#D8BC83]">
                 Nadi Pariksha
               </h3>
-              <p className="mt-3 text-sm leading-7 text-[#fff8df]">
+              <p className="mt-3 text-sm leading-7 text-[#FAF7F0]/85">
                 Die traditionelle Pulsuntersuchung spielt in
                 bestimmten ayurvedischen Diagnoseansätzen eine
                 wichtige Rolle. Sie dient der Einschätzung des
@@ -714,22 +722,22 @@ export default function AboutAyurveda() {
       </section>
 
       {/* KING BUDDHADASA */}
-      <section className="px-6 py-24 md:px-12 md:py-32">
+      <section className="bg-[#F5F0E7] px-6 py-24 md:px-12 md:py-32">
         <div className="mx-auto grid max-w-7xl gap-14 md:grid-cols-2 md:items-center">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
               07 — Königliche Ärzte
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
               König
               <br />
-              <span className="italic text-[#2f5d39]">
+              <span className="italic text-[#8A7658]">
                 Buddhadasa
               </span>
             </h2>
 
-            <p className="mt-8 text-base leading-8 text-[#533e23]">
+            <p className="mt-8 text-base leading-8 text-[#76664F]">
               Eine weitere bedeutende Persönlichkeit der
               traditionellen Medizin Sri Lankas war König
               Buddhadasa, der im 4. Jahrhundert n. Chr. lebte.
@@ -737,7 +745,7 @@ export default function AboutAyurveda() {
               und als Förderer der einheimischen Heiltradition.
             </p>
 
-            <p className="mt-5 text-base leading-8 text-[#533e23]">
+            <p className="mt-5 text-base leading-8 text-[#76664F]">
               Ihm wird das medizinische Werk „Sarartha Sangrahaya“
               zugeschrieben, das in historischen Chroniken erwähnt
               wird. Es beschreibt medizinisches Wissen und
@@ -745,15 +753,15 @@ export default function AboutAyurveda() {
               Entwicklung der traditionellen Medizin Sri Lankas.
             </p>
 
-            <p className="mt-5 text-base leading-8 text-[#533e23]">
+            <p className="mt-5 text-base leading-8 text-[#76664F]">
               Überlieferungen berichten zudem von einer
               medizinischen Versorgung, die während seiner
               Regentschaft auch der Bevölkerung zugänglich war.
             </p>
 
-            <div className="mt-10 flex items-center gap-4 border-t border-[#533e23]/25 pt-7">
-              <BookOpen size={30} className="shrink-0 text-[#a83c2d]" />
-              <p className="text-sm font-medium italic text-[#2f5d39]">
+            <div className="mt-10 flex items-center gap-4 border-t border-[#46331F]/20 pt-7">
+              <BookOpen size={30} className="shrink-0 text-[#76551F]" />
+              <p className="text-sm font-medium italic text-[#8A7658]">
                 Wissen bewahren. Heilen. Generationen verbinden.
               </p>
             </div>
@@ -772,32 +780,32 @@ export default function AboutAyurveda() {
 
       {/* LIVING TRADITION */}
       <section
-        className="relative isolate overflow-hidden bg-[#533e23] px-6 py-28 text-center text-[#fff8df] md:px-12 md:py-36"
+        className="relative isolate overflow-hidden bg-[#46331F] px-6 py-28 text-center text-[#FAF7F0] md:px-12 md:py-36"
         style={{
-          backgroundImage: `linear-gradient(rgba(62, 43, 27, 0.91), rgba(62, 43, 27, 0.94)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(54, 38, 25, 0.92), rgba(54, 38, 25, 0.95)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
-        <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full border border-[#f2d76b]/25" />
-        <div className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full border border-[#f2d76b]/25" />
+        <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full border border-[#D8BC83]/25" />
+        <div className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full border border-[#D8BC83]/25" />
 
         <div className="relative z-10 mx-auto max-w-4xl">
-          <Flower2 size={42} strokeWidth={1} className="mx-auto text-[#f2d76b]" />
+          <Flower2 size={42} strokeWidth={1} className="mx-auto text-[#D8BC83]" />
 
-          <span className="mt-7 block text-xs font-semibold uppercase tracking-[0.3em] text-[#f2d76b]">
+          <span className="mt-7 block text-xs font-semibold uppercase tracking-[0.3em] text-[#D8BC83]">
             08 — Eine lebendige Tradition
           </span>
 
-          <h2 className="mt-7 font-serif text-4xl leading-tight text-[#fff8df] md:text-6xl">
+          <h2 className="mt-7 font-serif text-4xl leading-tight text-[#FAF7F0] md:text-6xl">
             Ayurveda –
             <br />
-            <span className="italic text-[#f2d76b]">
+            <span className="italic text-[#D8BC83]">
               Wissen für Generationen
             </span>
           </h2>
 
-          <p className="mx-auto mt-8 max-w-2xl text-base leading-8 text-[#fff8df]">
+          <p className="mx-auto mt-8 max-w-2xl text-base leading-8 text-[#FAF7F0]/85">
             Ayurveda ist eine lebendige Tradition, deren
             Grundprinzipien Menschen bis heute begleiten.
             Das Verständnis der individuellen Konstitution,
@@ -819,9 +827,9 @@ export default function AboutAyurveda() {
                   <Icon
                     size={29}
                     strokeWidth={1.2}
-                    className="mx-auto mb-4 text-[#f2d76b]"
+                    className="mx-auto mb-4 text-[#D8BC83]"
                   />
-                  <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#fff8df]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#FAF7F0]">
                     {item.label}
                   </p>
                 </div>
@@ -835,41 +843,41 @@ export default function AboutAyurveda() {
       <section
         className="relative isolate overflow-hidden px-6 py-28 md:px-12 md:py-36"
         style={{
-          backgroundImage: `linear-gradient(rgba(239, 233, 197, 0.92), rgba(239, 233, 197, 0.95)), url('${backgroundImage}')`,
+          backgroundImage: `linear-gradient(rgba(245, 240, 231, 0.94), rgba(245, 240, 231, 0.96)), url('${backgroundImage}')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
         <div className="relative z-10 mx-auto grid max-w-7xl gap-14 md:grid-cols-2 md:items-center">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a83c2d]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#76551F]">
               Purana Ayurveda
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#533e23] md:text-6xl">
+            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#46331F] md:text-6xl">
               Eine Brücke
               <br />
               zwischen uralter
               <br />
-              <span className="italic text-[#2f5d39]">
+              <span className="italic text-[#8A7658]">
                 Weisheit und Gegenwart.
               </span>
             </h2>
 
-            <p className="mt-8 text-base leading-8 text-[#533e23]">
+            <p className="mt-8 text-base leading-8 text-[#76664F]">
               Bei Purana Ayurveda wird diese Weisheit achtsam
               bewahrt und verantwortungsvoll in die Gegenwart
               übertragen.
             </p>
 
-            <p className="mt-5 text-base leading-8 text-[#533e23]">
+            <p className="mt-5 text-base leading-8 text-[#76664F]">
               Durch die Bewahrung und Weitergabe der ayurvedischen
               und Hela-Wedakama-Traditionen Sri Lankas möchten wir
               einen Raum schaffen, in dem jahrtausendealtes Wissen
               und moderne Lebensrealität zusammenfinden.
             </p>
 
-            <p className="mt-5 text-base leading-8 text-[#533e23]">
+            <p className="mt-5 text-base leading-8 text-[#76664F]">
               Ayurveda bedeutet nicht nur, Krankheit zu behandeln.
               Es bedeutet, die Zusammenhänge des Lebens zu verstehen
               und bewusst im Einklang mit sich selbst und der Natur
@@ -887,7 +895,7 @@ export default function AboutAyurveda() {
               />
             </div>
 
-            <div className="absolute -bottom-6 -right-4 bg-[#dfc24d] px-8 py-7 text-center text-[#352719] shadow-lg">
+            <div className="absolute -bottom-6 -right-4 bg-[#D8BC83] px-8 py-7 text-center text-[#46331F] shadow-lg">
               <p className="font-serif text-3xl italic">
                 Purana
               </p>

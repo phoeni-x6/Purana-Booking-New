@@ -61,40 +61,40 @@ export default function HowItWorks() {
   return (
     <section
       id="how-it-works"
-      className="relative overflow-hidden bg-[#EFE9C5] text-[#263A2B]"
+      className="relative overflow-hidden bg-[#F5F0E7] text-[#46331F]"
     >
       {/* Dekorativer Hintergrund */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-28 top-10 h-72 w-72 rounded-full border border-[#21452B]/10"
+        className="pointer-events-none absolute -right-28 top-10 h-72 w-72 rounded-full border border-[#76551F]/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-12 top-24 h-48 w-48 rounded-full border border-[#21452B]/10"
+        className="pointer-events-none absolute -right-12 top-24 h-48 w-48 rounded-full border border-[#76551F]/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-0 h-64 w-64 rounded-full bg-white/30 blur-3xl"
+        className="pointer-events-none absolute -left-24 bottom-0 h-64 w-64 rounded-full bg-white/50 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-6xl px-5 py-16 sm:py-20 lg:px-8 lg:py-24">
         {/* Überschrift */}
         <div className="mx-auto max-w-2xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#D8D0A9] bg-white/50 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-[#C14C38]" />
-            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#533E23] sm:text-xs">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#D8BC83]/50 bg-white/60 px-4 py-2">
+            <span className="h-2 w-2 rounded-full bg-[#76551F]" />
+            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#76551F] sm:text-xs">
               Ihre Reise mit Purana
             </span>
           </div>
 
-          <h2 className="mt-5 font-serif text-3xl leading-tight text-[#21452B] sm:text-4xl lg:text-5xl">
+          <h2 className="mt-5 font-serif text-3xl leading-tight text-[#46331F] sm:text-4xl lg:text-5xl">
             Einfache Schritte.
-            <span className="block italic text-[#9A7821]">
+            <span className="block italic text-[#76551F]">
               Bewusster leben.
             </span>
           </h2>
 
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#6B705C] sm:text-base">
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#76664F] sm:text-base">
             Ihr Weg zum Ayurveda muss nicht kompliziert sein.
             Wir begleiten Sie Schritt für Schritt – von Ihrer ersten
             Buchung bis zur Integration Ihres Programms in den Alltag.
@@ -106,53 +106,74 @@ export default function HowItWorks() {
           {/* Verbindungslinie auf Desktop-Geräten */}
           <div
             aria-hidden="true"
-            className="absolute left-[12.5%] right-[12.5%] top-9 hidden border-t border-dashed border-[#9A7821]/50 lg:block"
+            className="absolute left-[12.5%] right-[12.5%] top-9 hidden border-t border-dashed border-[#D8BC83]/70 lg:block"
           />
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, index) => (
               <article
                 key={step.number}
-                className="group relative rounded-[24px] border border-[#D8D0A9] bg-[#F8F5E8] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#2F5D39]/40 hover:shadow-xl hover:shadow-[#21452B]/10 sm:p-7"
+                className="group relative overflow-hidden rounded-[24px] border border-[#76551F]/20 bg-[#46331F] p-6 text-[#FAF7F0] shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D8BC83]/60 hover:shadow-xl hover:shadow-[#46331F]/15 sm:p-7"
               >
-                {/* Nummer und Icon */}
-                <div className="relative flex items-center justify-between">
-                  <span className="relative z-10 flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-[#D8D0A9] bg-[#EFE9C5] text-[#21452B] transition duration-300 group-hover:border-[#DFC24D] group-hover:bg-[#DFC24D]/30">
-                    {step.icon}
-                  </span>
+                {/* Banner-Hintergrund mit braunem Fade */}
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                  style={{
+                    backgroundImage:
+                      "url('https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/footer-bg.jpeg')",
+                  }}
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-b from-[#46331F]/75 via-[#46331F]/90 to-[#2D2015]/95"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-tr from-[#76551F]/20 via-transparent to-transparent"
+                />
 
-                  <span className="font-serif text-3xl text-[#D8D0A9] transition-colors group-hover:text-[#DFC24D]">
-                    {step.number}
-                  </span>
-                </div>
+                {/* Karteninhalt */}
+                <div className="relative z-10">
+                  {/* Nummer und Icon */}
+                  <div className="relative flex items-center justify-between">
+                    <span className="relative z-10 flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-[#D8BC83]/40 bg-[#F5F0E7]/10 text-[#E8D4A8] backdrop-blur-sm transition duration-300 group-hover:border-[#D8BC83] group-hover:bg-[#D8BC83]/20">
+                      {step.icon}
+                    </span>
 
-                {/* Inhalt des Schritts */}
-                <div className="mt-6">
-                  <span className="text-[9px] font-bold uppercase tracking-[0.17em] text-[#9A7821]">
-                    {step.label}
-                  </span>
+                    <span className="font-serif text-3xl text-[#D8BC83]/70 transition-colors group-hover:text-[#D8BC83]">
+                      {step.number}
+                    </span>
+                  </div>
 
-                  <h3 className="mt-2 font-serif text-xl text-[#21452B] sm:text-2xl">
-                    {step.title}
-                  </h3>
+                  {/* Inhalt des Schritts */}
+                  <div className="mt-6">
+                    <span className="text-[9px] font-bold uppercase tracking-[0.17em] text-[#D8BC83]">
+                      {step.label}
+                    </span>
 
-                  <p className="mt-3 text-sm leading-6 text-[#6B705C]">
-                    {step.description}
-                  </p>
-                </div>
+                    <h3 className="mt-2 font-serif text-xl text-[#FAF7F0] sm:text-2xl">
+                      {step.title}
+                    </h3>
 
-                {/* Dekorativer Akzent am unteren Rand */}
-                <div className="mt-6 flex items-center gap-2">
-                  <span className="h-1 w-8 rounded-full bg-[#2F5D39] transition-all duration-300 group-hover:w-12" />
-                  <span className="h-1 w-1 rounded-full bg-[#DFC24D]" />
-                  <span className="h-1 w-1 rounded-full bg-[#D8D0A9]" />
+                    <p className="mt-3 text-sm leading-6 text-[#FAF7F0]/75">
+                      {step.description}
+                    </p>
+                  </div>
+
+                  {/* Dekorativer Akzent am unteren Rand */}
+                  <div className="mt-6 flex items-center gap-2">
+                    <span className="h-1 w-8 rounded-full bg-[#D8BC83] transition-all duration-300 group-hover:w-12" />
+                    <span className="h-1 w-1 rounded-full bg-[#D8BC83]/70" />
+                    <span className="h-1 w-1 rounded-full bg-[#FAF7F0]/40" />
+                  </div>
                 </div>
 
                 {/* Verbindungslinie für Mobilgeräte und Tablets */}
                 {index < steps.length - 1 && (
                   <div
                     aria-hidden="true"
-                    className="absolute -bottom-5 left-1/2 hidden h-5 border-l border-dashed border-[#9A7821]/40 sm:block lg:hidden"
+                    className="absolute -bottom-5 left-1/2 hidden h-5 border-l border-dashed border-[#76551F]/40 sm:block lg:hidden"
                   />
                 )}
               </article>
@@ -161,9 +182,14 @@ export default function HowItWorks() {
         </div>
 
         {/* Abschließender Bereich */}
-        <div className="mt-8 flex flex-col gap-5 rounded-[24px] bg-[#21452B] p-6 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
-          <div className="flex items-start gap-4">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#DFC24D]/15 text-[#DFC24D]">
+        <div className="relative mt-8 overflow-hidden rounded-[24px] bg-[#46331F] p-6 text-[#FAF7F0] sm:flex sm:items-center sm:justify-between sm:gap-5 sm:p-8">
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-[#46331F] via-[#46331F]/95 to-[#76551F]/70"
+          />
+
+          <div className="relative z-10 flex items-start gap-4">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#D8BC83]/30 bg-[#D8BC83]/15 text-[#D8BC83]">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -180,7 +206,7 @@ export default function HowItWorks() {
               <h3 className="font-serif text-xl sm:text-2xl">
                 Bereit, Ihre Reise zu beginnen?
               </h3>
-              <p className="mt-2 max-w-xl text-sm leading-6 text-white/70">
+              <p className="mt-2 max-w-xl text-sm leading-6 text-[#FAF7F0]/75">
                 Wählen Sie die Beratung oder das Programm, das sich für Sie
                 richtig anfühlt, und machen Sie den ersten Schritt zu einer
                 bewussteren Alltagsroutine.
@@ -190,7 +216,7 @@ export default function HowItWorks() {
 
           <a
             href="/contact"
-            className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#DFC24D] px-6 py-3.5 text-sm font-semibold text-[#21452B] transition hover:bg-[#E9D477]"
+            className="group relative z-10 mt-5 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#D8BC83] px-6 py-3.5 text-sm font-semibold text-[#46331F] transition hover:bg-[#E9D9B5] sm:mt-0"
           >
             Beratungen entdecken
             <svg
@@ -207,7 +233,7 @@ export default function HowItWorks() {
       </div>
 
       {/* Markenakzent */}
-      <div className="h-1.5 bg-gradient-to-r from-[#21452B] via-[#DFC24D] to-[#C14C38]" />
+      <div className="h-1.5 bg-gradient-to-r from-[#46331F] via-[#D8BC83] to-[#76551F]" />
     </section>
   );
 }

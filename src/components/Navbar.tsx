@@ -68,7 +68,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const router = useRouter();
 
-  // Authentifizierungsstatus
+  // Authentication status
   const [userName, setUserName] = useState<string | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
   const [signingOut, setSigningOut] = useState(false);
@@ -79,7 +79,7 @@ export default function Navbar() {
     setMobileOpen(false);
   }
 
-  // Vorname des Kunden aus der Tabelle „profiles“ abrufen
+  // Fetch customer's first name from profiles table
   useEffect(() => {
     const supabase = createClient();
     let active = true;
@@ -116,7 +116,7 @@ export default function Navbar() {
         return;
       }
 
-      // Profilabfrage bis nach dem Auth-Callback zurückstellen.
+      // Defer profile query until after the auth callback
       setTimeout(() => {
         if (active) {
           loadUserName(userId);
@@ -148,7 +148,7 @@ export default function Navbar() {
     };
   }, []);
 
-  // Abmelden
+  // Sign out
   async function handleSignOut() {
     if (signingOut) return;
 
@@ -182,9 +182,10 @@ export default function Navbar() {
           width: 100%;
         }
 
+        /* Utility bar */
         .purana-utility-bar {
-          background: var(--forest-dark);
-          color: var(--cream);
+          background: #46331F;
+          color: #F5F0E7;
         }
 
         .purana-utility-inner {
@@ -218,16 +219,17 @@ export default function Navbar() {
         }
 
         .purana-utility-links a:hover {
-          color: var(--gold);
+          color: #D8BC83;
         }
 
+        /* Main navigation */
         .purana-nav-shell {
           position: relative;
           width: 100%;
-          background: var(--surface);
-          color: var(--forest-dark);
-          border-bottom: 1px solid var(--border);
-          box-shadow: 0 3px 12px rgba(33,69,43,.05);
+          background: #F5F0E7;
+          color: #46331F;
+          border-bottom: 1px solid rgba(118, 85, 31, .18);
+          box-shadow: 0 3px 12px rgba(70, 51, 31, .05);
         }
 
         .purana-nav-inner {
@@ -242,6 +244,7 @@ export default function Navbar() {
           gap: 18px;
         }
 
+        /* Logo */
         .purana-logo {
           width: 140px;
           height: 48px;
@@ -259,20 +262,28 @@ export default function Navbar() {
           object-position: left center;
         }
 
+        /* Mobile menu toggle */
         .purana-menu-toggle {
           display: none;
           align-items: center;
           justify-content: center;
           width: 42px;
           height: 42px;
-          border: 1px solid var(--border);
+          border: 1px solid rgba(118, 85, 31, .25);
           border-radius: 50%;
           background: transparent;
-          color: var(--forest-dark);
+          color: #46331F;
           font-size: 21px;
           cursor: pointer;
+          transition: background .2s, color .2s;
         }
 
+        .purana-menu-toggle:hover {
+          background: #EDE3D2;
+          color: #76551F;
+        }
+
+        /* Navigation links */
         .purana-navigation {
           display: flex;
           flex: 1 1 auto;
@@ -292,7 +303,7 @@ export default function Navbar() {
           border: 0;
           border-radius: 999px;
           background: transparent;
-          color: var(--forest-dark);
+          color: #46331F;
           font-family: inherit;
           font-size: 13px;
           line-height: 1.4;
@@ -305,10 +316,11 @@ export default function Navbar() {
         .purana-nav-link:hover,
         .purana-dropdown-trigger:hover,
         .purana-dropdown-trigger.is-open {
-          background: var(--cream);
-          color: var(--terracotta);
+          background: #EDE3D2;
+          color: #76551F;
         }
 
+        /* Dropdown */
         .purana-dropdown {
           position: relative;
           flex: 0 0 auto;
@@ -321,15 +333,15 @@ export default function Navbar() {
           z-index: 1100;
           width: 310px;
           padding: 12px;
-          border: 1px solid var(--border);
+          border: 1px solid rgba(118, 85, 31, .2);
           border-radius: 16px;
-          background: white;
-          box-shadow: 0 18px 40px rgba(33,69,43,.14);
+          background: #FAF7F0;
+          box-shadow: 0 18px 40px rgba(70, 51, 31, .14);
         }
 
         .purana-dropdown-heading {
           padding: 8px 10px 10px;
-          color: var(--terracotta);
+          color: #76551F;
           font-size: 10px;
           font-weight: 700;
           letter-spacing: .16em;
@@ -345,12 +357,12 @@ export default function Navbar() {
         }
 
         .purana-dropdown-item:hover {
-          background: var(--surface);
+          background: #EDE3D2;
         }
 
         .purana-dropdown-item strong {
           display: block;
-          color: var(--forest-dark);
+          color: #46331F;
           font-size: 13px;
           font-weight: 600;
         }
@@ -358,11 +370,12 @@ export default function Navbar() {
         .purana-dropdown-item span {
           display: block;
           margin-top: 4px;
-          color: var(--text-muted);
+          color: #76664F;
           font-size: 11px;
           line-height: 1.6;
         }
 
+        /* Language selector */
         .purana-language {
           display: flex;
           align-items: center;
@@ -370,17 +383,20 @@ export default function Navbar() {
           padding: 0 8px;
           font-size: 11px;
           white-space: nowrap;
+          color: #46331F;
         }
 
         .purana-language a {
-          color: var(--text-muted);
+          color: #76664F;
           text-decoration: none;
+          transition: color .2s;
         }
 
         .purana-language a:hover {
-          color: var(--terracotta);
+          color: #76551F;
         }
 
+        /* Authentication */
         .purana-auth-links {
           display: flex;
           align-items: center;
@@ -398,7 +414,7 @@ export default function Navbar() {
           border: 1px solid transparent;
           border-radius: 999px;
           background: transparent;
-          color: var(--forest-dark);
+          color: #46331F;
           font-size: 13px;
           font-weight: 600;
           text-decoration: none;
@@ -407,9 +423,9 @@ export default function Navbar() {
         }
 
         .purana-login-button:hover {
-          border-color: var(--border);
-          background: var(--cream);
-          color: var(--terracotta);
+          border-color: rgba(118, 85, 31, .25);
+          background: #EDE3D2;
+          color: #76551F;
         }
 
         .purana-signup-button {
@@ -419,10 +435,10 @@ export default function Navbar() {
           gap: 7px;
           min-height: 44px;
           padding: 11px 20px;
-          border: 1px solid var(--gold);
+          border: 1px solid #76551F;
           border-radius: 999px;
-          background: var(--gold);
-          color: var(--forest-dark);
+          background: #76551F;
+          color: #F5F0E7;
           font-family: inherit;
           font-size: 13px;
           font-weight: 700;
@@ -433,9 +449,9 @@ export default function Navbar() {
         }
 
         .purana-signup-button:hover {
-          border-color: var(--terracotta);
-          background: var(--terracotta);
-          color: white;
+          border-color: #46331F;
+          background: #46331F;
+          color: #F5F0E7;
           transform: translateY(-1px);
         }
 
@@ -447,18 +463,25 @@ export default function Navbar() {
           transform: translateX(3px);
         }
 
+        .purana-signup-button:disabled {
+          cursor: wait;
+          opacity: .65;
+          transform: none;
+        }
+
+        /* Authentication error */
         .purana-auth-error {
           position: absolute;
           right: 20px;
           top: calc(100% + 8px);
           z-index: 1200;
           padding: 10px 14px;
-          border: 1px solid var(--terracotta);
+          border: 1px solid #76551F;
           border-radius: 10px;
-          background: var(--surface);
-          color: var(--terracotta);
+          background: #FAF7F0;
+          color: #76551F;
           font-size: 12px;
-          box-shadow: 0 5px 15px rgba(0,0,0,.08);
+          box-shadow: 0 5px 15px rgba(70, 51, 31, .08);
         }
 
         @media (min-width: 768px) {
@@ -471,6 +494,7 @@ export default function Navbar() {
           }
         }
 
+        /* Tablet */
         @media (max-width: 1100px) and (min-width: 768px) {
           .purana-nav-inner {
             gap: 7px;
@@ -511,6 +535,7 @@ export default function Navbar() {
           }
         }
 
+        /* Mobile */
         @media (max-width: 767px) {
           .purana-nav-inner {
             min-height: 68px;
@@ -541,9 +566,9 @@ export default function Navbar() {
             justify-content: flex-start;
             gap: 3px;
             padding: 14px 18px 20px;
-            border-top: 1px solid var(--border);
-            background: var(--surface);
-            box-shadow: 0 15px 25px rgba(33,69,43,.12);
+            border-top: 1px solid rgba(118, 85, 31, .2);
+            background: #F5F0E7;
+            box-shadow: 0 15px 25px rgba(70, 51, 31, .12);
           }
 
           .purana-navigation.is-mobile-open {
@@ -582,7 +607,7 @@ export default function Navbar() {
             gap: 10px;
             margin: 8px 0 0;
             padding-top: 14px;
-            border-top: 1px solid var(--border);
+            border-top: 1px solid rgba(118, 85, 31, .2);
           }
 
           .purana-login-button,
@@ -604,6 +629,11 @@ export default function Navbar() {
           .purana-utility-links {
             gap: 9px;
           }
+
+          .purana-auth-error {
+            position: static;
+            margin-top: 10px;
+          }
         }
 
         @media (max-width: 390px) {
@@ -623,13 +653,21 @@ export default function Navbar() {
       `}</style>
 
       <div className="purana-sticky-wrapper">
-        {/* Obere Leiste */}
+        {/* Utility bar */}
         <div className="purana-utility-bar">
           <div className="purana-utility-inner">
             <p>
-              <span style={{ color: "var(--gold)", marginRight: 8 }}>
-                ✳
-              </span>
+              <span
+                aria-hidden="true"
+                style={{
+                  display: "inline-block",
+                  width: 18,
+                  height: 1,
+                  background: "#D8BC83",
+                  verticalAlign: "middle",
+                  marginRight: 8,
+                }}
+              />
               Traditionelles Wissen. Persönliches Wohlbefinden.
             </p>
 
@@ -637,13 +675,13 @@ export default function Navbar() {
               <Link href="https://bookeo.com/purana-ayurveda/buyvoucher">
                 Geschenkgutscheine
               </Link>
-              <Link href="/#shop">Nivartana-Shop</Link>
+              <Link href="https://nivartana.com/">Nivartana-Shop</Link>
               <a href="https://wa.me/+491759479619">WhatsApp ↗</a>
             </div>
           </div>
         </div>
 
-        {/* Hauptnavigation */}
+        {/* Main navigation */}
         <header className="purana-nav-shell">
           <div className="purana-nav-inner">
             {/* Logo */}
@@ -659,7 +697,7 @@ export default function Navbar() {
               />
             </Link>
 
-            {/* Mobile-Menü-Schaltfläche */}
+            {/* Mobile menu button */}
             <button
               type="button"
               className="purana-menu-toggle"
@@ -690,7 +728,7 @@ export default function Navbar() {
                 Startseite
               </Link>
 
-              {/* Dropdown-Menüs */}
+              {/* Dropdown menus */}
               {(Object.keys(menus) as MenuName[]).map((name) => (
                 <div className="purana-dropdown" key={name}>
                   <button
@@ -701,7 +739,7 @@ export default function Navbar() {
                     aria-expanded={openMenu === name}
                     onClick={() =>
                       setOpenMenu((current) =>
-                        current === name ? null : name,
+                        current === name ? null : name
                       )
                     }
                   >
@@ -733,7 +771,7 @@ export default function Navbar() {
                 </div>
               ))}
 
-              {/* Über uns */}
+              {/* About Us */}
               <Link
                 href="/about"
                 className="purana-nav-link"
@@ -742,7 +780,7 @@ export default function Navbar() {
                 Über uns
               </Link>
 
-              {/* Über Ayurveda */}
+              {/* About Ayurveda */}
               <Link
                 href="/about-ayurveda"
                 className="purana-nav-link"
@@ -751,16 +789,16 @@ export default function Navbar() {
                 Über Ayurveda
               </Link>
 
-              {/* Sprachauswahl */}
+              {/* Language selector 
               <div className="purana-language">
                 <strong>EN</strong>
-                <span style={{ color: "var(--border)" }}>|</span>
+                <span style={{ color: "rgba(118, 85, 31, .35)" }}>|</span>
                 <Link href="/de" onClick={closeMenus}>
                   DE
                 </Link>
-              </div>
+              </div> */}
 
-              {/* Authentifizierung */}
+              {/* Authentication */}
               <div className="purana-auth-links">
                 {authLoading ? (
                   <span className="purana-login-button">

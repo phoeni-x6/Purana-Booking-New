@@ -44,13 +44,16 @@ const deepResetOptions = [
 
 const seasons = ["Frühling", "Sommer", "Herbst", "Winter"];
 
+const cardBackground =
+  "https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/footer-bg.jpeg";
+
 function CheckIcon({ featured }: { featured: boolean }) {
   return (
     <span
       className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
         featured
-          ? "bg-[#DFC24D]/20 text-[#DFC24D]"
-          : "bg-[#EFE9C5] text-[#2F5D39]"
+          ? "bg-[#D8BC83]/20 text-[#D8BC83]"
+          : "bg-[#D8BC83]/25 text-[#D8BC83]"
       }`}
     >
       <svg
@@ -99,41 +102,41 @@ export default function DetoxProgrammes() {
   return (
     <section
       id="programmes"
-      className="relative isolate overflow-hidden bg-[#f5f0e7] text-[#263A2B]"
+      className="relative isolate overflow-hidden bg-[#F5F0E7] text-[#46331F]"
     >
       {/* Dekorative Hintergrundelemente */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-48 top-16 h-[520px] w-[520px] rounded-full border border-[#D8D0A9]/50"
+        className="pointer-events-none absolute -right-48 top-16 h-[520px] w-[520px] rounded-full border border-[#76551F]/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 top-32 h-[360px] w-[360px] rounded-full border border-[#D8D0A9]/40"
+        className="pointer-events-none absolute -right-32 top-32 h-[360px] w-[360px] rounded-full border border-[#D8BC83]/30"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-40 bottom-20 h-[420px] w-[420px] rounded-full bg-[#DFC24D]/10 blur-3xl"
+        className="pointer-events-none absolute -left-40 bottom-20 h-[420px] w-[420px] rounded-full bg-[#D8BC83]/10 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
         {/* Einführender Abschnitt */}
         <div className="grid gap-8 lg:grid-cols-[1fr_0.65fr] lg:items-end">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-[#D8D0A9] bg-[#EFE9C5]/50 px-4 py-2">
-              <span className="h-2 w-2 rounded-full bg-[#C14C38]" />
-              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#533E23] sm:text-xs">
+            <div className="inline-flex items-center gap-2.5 rounded-full border border-[#D8BC83]/60 bg-[#FAF7F0]/80 px-4 py-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
+              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#76551F] sm:text-xs">
                 Ayurveda-Neustart für zu Hause
               </span>
             </div>
 
-            <h2 className="mt-7 font-serif text-4xl leading-[1.12] tracking-tight text-[#21452B] sm:text-5xl lg:text-6xl">
+            <h2 className="mt-7 font-serif text-4xl leading-[1.12] tracking-tight text-[#46331F] sm:text-5xl lg:text-6xl">
               Finden Sie Ihren Rhythmus.
-              <span className="mt-2 block italic text-[#9A7821]">
+              <span className="mt-2 block italic text-[#76551F]">
                 Starten Sie neu mit Ayurveda.
               </span>
             </h2>
 
-            <p className="mt-6 max-w-2xl text-sm leading-7 text-[#6B705C] sm:text-base">
+            <p className="mt-6 max-w-2xl text-sm leading-7 text-[#76664F] sm:text-base">
               Persönlich begleitet von Lakshani auf Deutsch oder Englisch.
               Entdecken Sie tägliche Rituale, nährende Ernährung und
               achtsame Selbstfürsorge mit strukturierten Programmen,
@@ -142,13 +145,13 @@ export default function DetoxProgrammes() {
           </div>
 
           {/* Ergänzende Einführung */}
-          <div className="relative max-w-md border-l-2 border-[#DFC24D] py-2 pl-6 lg:ml-auto lg:mb-2">
-            <span className="font-serif text-2xl italic text-[#533E23]">
+          <div className="relative max-w-md border-l-2 border-[#D8BC83] py-2 pl-6 lg:ml-auto lg:mb-2">
+            <span className="font-serif text-2xl italic text-[#76551F]">
               Kleine Schritte.
               <br />
               Nachhaltige Veränderungen.
             </span>
-            <p className="mt-3 text-xs leading-6 text-[#6B705C]">
+            <p className="mt-3 text-xs leading-6 text-[#76664F]">
               Ein praktischer Weg, Ayurveda in Ihren Alltag zu integrieren –
               ganz gleich, wo Sie sich gerade befinden.
             </p>
@@ -164,9 +167,9 @@ export default function DetoxProgrammes() {
           ].map((item) => (
             <span
               key={item}
-              className="rounded-full border border-[#D8D0A9] bg-white/55 px-4 py-2.5 text-xs font-medium text-[#405640]"
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#D8BC83]/60 bg-[#FAF7F0]/80 px-4 py-2.5 text-xs font-medium text-[#46331F]"
             >
-              <span className="mr-2 text-[#9A7821]">✦</span>
+              <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
               {item}
             </span>
           ))}
@@ -174,11 +177,11 @@ export default function DetoxProgrammes() {
 
         {/* Abschnittstrenner */}
         <div className="my-12 flex items-center gap-4 lg:my-16">
-          <span className="h-px flex-1 bg-[#D8D0A9]" />
-          <span className="font-serif text-sm italic text-[#9A7821]">
+          <span className="h-px flex-1 bg-[#D8BC83]/70" />
+          <span className="font-serif text-sm italic text-[#76551F]">
             Wählen Sie Ihren Neustart
           </span>
-          <span className="h-px flex-1 bg-[#D8D0A9]" />
+          <span className="h-px flex-1 bg-[#D8BC83]/70" />
         </div>
 
         {/* Programm-Karten */}
@@ -186,96 +189,73 @@ export default function DetoxProgrammes() {
           {programmes.map((programme, index) => (
             <article
               key={programme.title}
-              className={`group relative flex flex-col overflow-hidden rounded-[28px] border transition-all duration-500 hover:-translate-y-1.5 ${
+              className={`group relative isolate flex flex-col overflow-hidden rounded-[28px] border transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl ${
                 programme.featured
-                  ? "border-[#2F5D39] bg-[#2F5D39] shadow-xl shadow-[#21452B]/15"
-                  : "border-[#D8D0A9] bg-[#FBF9F1] shadow-sm hover:shadow-xl hover:shadow-[#533E23]/10"
+                  ? "border-[#76551F]/60 shadow-xl shadow-[#46331F]/15"
+                  : "border-[#D8BC83]/60 shadow-md shadow-[#46331F]/10"
               }`}
             >
+              {/* Hintergrundbild und brauner Fade */}
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 -z-20 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                style={{ backgroundImage: `url('${cardBackground}')` }}
+              />
+              <div
+                aria-hidden="true"
+                className={`absolute inset-0 -z-10 ${
+                  programme.featured
+                    ? "bg-gradient-to-br from-[#352719]/95 via-[#46331F]/90 to-[#76551F]/85"
+                    : "bg-gradient-to-br from-[#46331F]/90 via-[#533E23]/85 to-[#76551F]/80"
+                }`}
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2B2017]/50 via-transparent to-[#2B2017]/15"
+              />
+
               {/* Oberer Farbakzent */}
               <div
                 className={`h-1.5 ${
                   programme.featured
-                    ? "bg-gradient-to-r from-[#DFC24D] via-[#E9D88C] to-[#C14C38]"
-                    : "bg-gradient-to-r from-[#2F5D39] via-[#DFC24D] to-[#EFE9C5]"
+                    ? "bg-gradient-to-r from-[#D8BC83] via-[#E9DFCC] to-[#76551F]"
+                    : "bg-gradient-to-r from-[#76551F] via-[#D8BC83] to-[#E9DFCC]"
                 }`}
               />
 
               <div className="flex flex-1 flex-col p-6 sm:p-7 lg:p-8">
                 <div className="flex items-center justify-between gap-3">
-                  <span
-                    className={`text-[10px] font-bold uppercase tracking-[0.16em] ${
-                      programme.featured
-                        ? "text-[#E9D88C]"
-                        : "text-[#8A8062]"
-                    }`}
-                  >
+                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#E9DFCC]">
                     {programme.duration}
                   </span>
 
                   {programme.featured && (
-                    <span className="rounded-full bg-[#DFC24D] px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[#21452B]">
+                    <span className="rounded-full border border-[#D8BC83]/50 bg-[#D8BC83] px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[#46331F]">
                       Besonders beliebt
                     </span>
                   )}
                 </div>
 
                 <div className="mt-7 flex items-center gap-3">
-                  <span
-                    className={`flex h-11 w-11 items-center justify-center rounded-full ${
-                      programme.featured
-                        ? "bg-white/10 text-[#DFC24D]"
-                        : "bg-[#EFE9C5] text-[#2F5D39]"
-                    }`}
-                  >
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D8BC83]/40 bg-[#D8BC83]/15 text-[#D8BC83]">
                     <LeafIcon />
                   </span>
-                  <span
-                    className={`text-[10px] font-semibold uppercase tracking-[0.16em] ${
-                      programme.featured
-                        ? "text-white/55"
-                        : "text-[#8A8062]"
-                    }`}
-                  >
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#E9DFCC]/75">
                     {index === 0 ? "Sanft beginnen" : "Balance finden"}
                   </span>
                 </div>
 
-                <h3
-                  className={`mt-5 font-serif text-3xl sm:text-4xl ${
-                    programme.featured
-                      ? "text-[#FFFDF3]"
-                      : "text-[#21452B]"
-                  }`}
-                >
+                <h3 className="mt-5 font-serif text-3xl text-[#FAF7F0] sm:text-4xl">
                   {programme.title}
                 </h3>
 
-                <p
-                  className={`mt-4 min-h-[96px] text-sm leading-7 ${
-                    programme.featured
-                      ? "text-white/75"
-                      : "text-[#6B705C]"
-                  }`}
-                >
+                <p className="mt-4 min-h-[96px] text-sm leading-7 text-[#FAF7F0]/80">
                   {programme.description}
                 </p>
 
-                <div
-                  className={`my-7 h-px ${
-                    programme.featured
-                      ? "bg-white/20"
-                      : "bg-[#D8D0A9]"
-                  }`}
-                />
+                <div className="my-7 h-px bg-[#E9DFCC]/25" />
 
-                <p
-                  className={`text-[10px] font-bold uppercase tracking-[0.18em] ${
-                    programme.featured
-                      ? "text-[#E9D88C]"
-                      : "text-[#533E23]"
-                  }`}
-                >
+                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#D8BC83]">
                   Das ist enthalten
                 </p>
 
@@ -283,13 +263,7 @@ export default function DetoxProgrammes() {
                   {programme.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-3">
                       <CheckIcon featured={programme.featured} />
-                      <span
-                        className={`text-sm leading-6 ${
-                          programme.featured
-                            ? "text-white/90"
-                            : "text-[#405640]"
-                        }`}
-                      >
+                      <span className="text-sm leading-6 text-[#FAF7F0]/90">
                         {feature}
                       </span>
                     </li>
@@ -298,15 +272,15 @@ export default function DetoxProgrammes() {
 
                 {/* Auswahl der Jahreszeit */}
                 {programme.featured && (
-                  <div className="mt-7 rounded-2xl border border-white/15 bg-white/[0.06] p-4">
-                    <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#E9D88C]">
+                  <div className="mt-7 rounded-2xl border border-[#D8BC83]/30 bg-[#FAF7F0]/10 p-4 backdrop-blur-sm">
+                    <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#D8BC83]">
                       Wählen Sie Ihre Jahreszeit
                     </p>
                     <div className="flex flex-wrap gap-2">
                       {seasons.map((season) => (
                         <span
                           key={season}
-                          className="rounded-full border border-white/20 px-3 py-1.5 text-xs text-white/90 transition hover:border-[#DFC24D] hover:bg-white/10"
+                          className="rounded-full border border-[#E9DFCC]/40 bg-[#FAF7F0]/10 px-3 py-1.5 text-xs text-[#FAF7F0] transition hover:border-[#D8BC83] hover:bg-[#D8BC83]/20"
                         >
                           {season}
                         </span>
@@ -317,36 +291,18 @@ export default function DetoxProgrammes() {
 
                 {/* Preisgestaltung */}
                 <div className="mt-auto pt-8">
-                  <div
-                    className={`mb-5 h-px ${
-                      programme.featured
-                        ? "bg-white/20"
-                        : "bg-[#D8D0A9]"
-                    }`}
-                  />
+                  <div className="mb-5 h-px bg-[#E9DFCC]/25" />
 
-                  <p
-                    className={`text-[10px] font-semibold uppercase tracking-[0.16em] ${
-                      programme.featured
-                        ? "text-white/55"
-                        : "text-[#8A8062]"
-                    }`}
-                  >
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#E9DFCC]/70">
                     Preis des Programms
                   </p>
 
                   <div className="mt-1 flex items-baseline gap-2">
-                    <span
-                      className={`font-serif text-4xl ${
-                        programme.featured
-                          ? "text-[#FFFDF3]"
-                          : "text-[#21452B]"
-                      }`}
-                    >
+                    <span className="font-serif text-4xl text-[#FAF7F0]">
                       {programme.price}
                     </span>
                     {programme.featured && (
-                      <span className="text-xs text-white/65">
+                      <span className="text-xs text-[#E9DFCC]/75">
                         / Jahreszeit
                       </span>
                     )}
@@ -355,29 +311,21 @@ export default function DetoxProgrammes() {
                   {/* Action Buttons */}
                   <div className="mt-6 grid grid-cols-2 gap-3">
                     <a
-  href={
-    programme.title === "Sanfter Neustart"
-      ? "/online/gentle-reset"
-      : "/online/seasonal-reset"
-  }
-  className={`flex items-center justify-center rounded-full border px-3 py-3.5 text-xs font-semibold transition-all duration-300 ${
-    programme.featured
-      ? "border-white/40 text-white hover:bg-white/10"
-      : "border-[#2F5D39] text-[#21452B] hover:bg-[#EFE9C5]"
-  }`}
->
-  Mehr erfahren
-</a>
+                      href={
+                        programme.title === "Sanfter Neustart"
+                          ? "/online/gentle-reset"
+                          : "/online/seasonal-reset"
+                      }
+                      className="flex items-center justify-center rounded-full border border-[#E9DFCC]/60 bg-[#FAF7F0]/5 px-3 py-3.5 text-xs font-semibold text-[#FAF7F0] transition-all duration-300 hover:border-[#D8BC83] hover:bg-[#FAF7F0]/15"
+                    >
+                      Mehr erfahren
+                    </a>
 
                     <a
                       href={`/contact?package=${encodeURIComponent(
                         `${programme.title} – ${programme.price}`
                       )}`}
-                      className={`group flex items-center justify-center gap-2 rounded-full px-3 py-3.5 text-xs font-semibold transition-all duration-300 ${
-                        programme.featured
-                          ? "bg-[#DFC24D] text-[#21452B] hover:bg-[#E9D477]"
-                          : "bg-[#21452B] text-white hover:bg-[#2F5D39]"
-                      }`}
+                      className="group flex items-center justify-center gap-2 rounded-full bg-[#D8BC83] px-3 py-3.5 text-xs font-semibold text-[#46331F] transition-all duration-300 hover:bg-[#E9DFCC]"
                     >
                       Jetzt buchen
                       <ArrowIcon />
@@ -389,16 +337,31 @@ export default function DetoxProgrammes() {
           ))}
 
           {/* Deep Reset */}
-          <article className="group relative flex flex-col overflow-hidden rounded-[28px] border border-[#D8D0A9] bg-[#F0EBDD] transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-[#533E23]/10">
-            <div className="h-1.5 bg-gradient-to-r from-[#C14C38] via-[#DFC24D] to-[#2F5D39]" />
+          <article className="group relative isolate flex flex-col overflow-hidden rounded-[28px] border border-[#D8BC83]/60 shadow-md shadow-[#46331F]/10 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl">
+            {/* Hintergrundbild und brauner Fade */}
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 -z-20 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+              style={{ backgroundImage: `url('${cardBackground}')` }}
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 -z-10 bg-gradient-to-br from-[#46331F]/90 via-[#533E23]/85 to-[#76551F]/80"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2B2017]/50 via-transparent to-[#2B2017]/15"
+            />
+
+            <div className="h-1.5 bg-gradient-to-r from-[#76551F] via-[#D8BC83] to-[#E9DFCC]" />
 
             <div className="flex flex-1 flex-col p-6 sm:p-7 lg:p-8">
-              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8A8062]">
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#E9DFCC]">
                 PERSÖNLICHE EINZELBERATUNG · 2 OPTIONEN
               </span>
 
               <div className="mt-7 flex items-center gap-3">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#E5DEB7] text-[#533E23]">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D8BC83]/40 bg-[#D8BC83]/15 text-[#D8BC83]">
                   <svg
                     viewBox="0 0 24 24"
                     fill="none"
@@ -410,16 +373,16 @@ export default function DetoxProgrammes() {
                     <circle cx="12" cy="12" r="9" />
                   </svg>
                 </span>
-                <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A8062]">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#E9DFCC]/75">
                   Intensive persönliche Begleitung
                 </span>
               </div>
 
-              <h3 className="mt-5 font-serif text-3xl text-[#21452B] sm:text-4xl">
+              <h3 className="mt-5 font-serif text-3xl text-[#FAF7F0] sm:text-4xl">
                 Deep Reset
               </h3>
 
-              <p className="mt-4 min-h-[96px] text-sm leading-7 text-[#6B705C]">
+              <p className="mt-4 min-h-[96px] text-sm leading-7 text-[#FAF7F0]/80">
                 Gehen Sie mit zusätzlichen persönlichen Einzelberatungen
                 noch einen Schritt weiter. Wählen Sie den sanften oder
                 saisonalen Neustart und profitieren Sie während des
@@ -427,9 +390,9 @@ export default function DetoxProgrammes() {
                 durch Lakshani.
               </p>
 
-              <div className="my-7 h-px bg-[#D8D0A9]" />
+              <div className="my-7 h-px bg-[#E9DFCC]/25" />
 
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#533E23]">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#D8BC83]">
                 Wählen Sie Ihr Programm
               </p>
 
@@ -437,26 +400,26 @@ export default function DetoxProgrammes() {
                 {deepResetOptions.map((option, index) => (
                   <div
                     key={option.duration}
-                    className="rounded-2xl border border-[#D8D0A9] bg-[#FBF9F1] p-4 transition duration-300 hover:border-[#2F5D39]/60 hover:shadow-md"
+                    className="rounded-2xl border border-[#D8BC83]/40 bg-[#FAF7F0]/95 p-4 transition duration-300 hover:border-[#D8BC83] hover:shadow-md"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <span className="inline-flex rounded-full bg-[#EFE9C5] px-3 py-1 text-[10px] font-semibold text-[#21452B]">
+                        <span className="inline-flex rounded-full bg-[#EDE3D2] px-3 py-1 text-[10px] font-semibold text-[#76551F]">
                           {option.duration}
                         </span>
-                        <p className="mt-3 text-sm font-semibold text-[#21452B]">
+                        <p className="mt-3 text-sm font-semibold text-[#46331F]">
                           {index === 0
                             ? "Sanfter Deep Reset"
                             : "Saisonaler Deep Reset"}
                         </p>
                       </div>
 
-                      <span className="font-serif text-2xl text-[#21452B]">
+                      <span className="font-serif text-2xl text-[#46331F]">
                         {option.price}
                       </span>
                     </div>
 
-                    <p className="mt-2 text-xs leading-5 text-[#6B705C]">
+                    <p className="mt-2 text-xs leading-5 text-[#76664F]">
                       {option.description}
                     </p>
 
@@ -464,7 +427,7 @@ export default function DetoxProgrammes() {
                       href={`/contact?package=${encodeURIComponent(
                         `Deep Reset – ${option.duration} – ${option.price}`
                       )}`}
-                      className="group mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[#2F5D39] underline underline-offset-4 transition hover:text-[#C14C38]"
+                      className="group mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[#76551F] underline underline-offset-4 transition hover:text-[#46331F]"
                     >
                       Dieses Paket auswählen
                       <ArrowIcon />
@@ -474,17 +437,17 @@ export default function DetoxProgrammes() {
               </div>
 
               {/* Deep Reset Buttons */}
-              <div className="mt-auto pt-8 grid grid-cols-2 gap-3">
+              <div className="mt-auto grid grid-cols-2 gap-3 pt-8">
                 <a
-                  href={`/online`}
-                  className="flex items-center justify-center rounded-full border border-[#2F5D39] px-3 py-3.5 text-xs font-semibold text-[#21452B] transition hover:bg-[#EFE9C5]"
+                  href="/online"
+                  className="flex items-center justify-center rounded-full border border-[#E9DFCC]/60 bg-[#FAF7F0]/5 px-3 py-3.5 text-xs font-semibold text-[#FAF7F0] transition hover:bg-[#FAF7F0]/15"
                 >
                   Mehr erfahren
                 </a>
 
                 <a
                   href={`/contact?package=${encodeURIComponent("Deep Reset")}`}
-                  className="group flex items-center justify-center gap-2 rounded-full bg-[#21452B] px-3 py-3.5 text-xs font-semibold text-white transition hover:bg-[#2F5D39]"
+                  className="group flex items-center justify-center gap-2 rounded-full bg-[#D8BC83] px-3 py-3.5 text-xs font-semibold text-[#46331F] transition hover:bg-[#E9DFCC]"
                 >
                   Jetzt buchen
                   <ArrowIcon />
@@ -496,7 +459,7 @@ export default function DetoxProgrammes() {
       </div>
 
       {/* Markenakzent */}
-      <div className="h-1.5 bg-gradient-to-r from-[#21452B] via-[#DFC24D] to-[#C14C38]" />
+      <div className="h-1.5 bg-gradient-to-r from-[#46331F] via-[#D8BC83] to-[#76551F]" />
     </section>
   );
 }

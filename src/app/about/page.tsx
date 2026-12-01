@@ -1,6 +1,9 @@
 
 import Link from "next/link";
 
+const bannerImage =
+  "https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/footer-bg.jpeg";
+
 const team = [
   {
     name: "Sarojani Perera",
@@ -63,8 +66,8 @@ const values = [
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#8A8065]">
-      <span className="h-px w-8 bg-[#C19A35]" />
+    <div className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#8A7658]">
+      <span className="h-px w-8 bg-[#76551F]" />
       {children}
     </div>
   );
@@ -79,7 +82,7 @@ function TeamCard({
 }) {
   return (
     <article
-      className={`group grid overflow-hidden rounded-[28px] border border-[#D8D0A9]/80 bg-[#F8F5E8] shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#21452B]/10 ${
+      className={`group grid overflow-hidden rounded-[28px] border border-[#D8BC83]/40 bg-[#FAF7F0] shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#46331F]/10 ${
         index % 2 === 1
           ? "md:grid-cols-[0.85fr_1.15fr]"
           : "md:grid-cols-[1.15fr_0.85fr]"
@@ -94,10 +97,10 @@ function TeamCard({
           className="absolute inset-0 bg-cover bg-center transition duration-700 group-hover:scale-105"
           style={{ backgroundImage: `url('${person.image}')` }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#21452B]/50 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#46331F]/60 via-transparent to-transparent" />
 
         <div className="absolute bottom-6 left-6">
-          <span className="rounded-full border border-white/40 bg-[#F8F5E8]/90 px-4 py-2 text-xs font-medium text-[#21452B] backdrop-blur-sm">
+          <span className="rounded-full border border-white/40 bg-[#FAF7F0]/90 px-4 py-2 text-xs font-medium text-[#46331F] backdrop-blur-sm">
             {person.role}
           </span>
         </div>
@@ -106,25 +109,25 @@ function TeamCard({
       <div className="flex flex-col justify-center p-7 sm:p-9 lg:p-11">
         <SectionLabel>Unser Team</SectionLabel>
 
-        <h3 className="font-serif text-3xl leading-tight text-[#21452B] sm:text-4xl">
+        <h3 className="font-serif text-3xl leading-tight text-[#46331F] sm:text-4xl">
           {person.name}
         </h3>
 
-        <p className="mt-2 text-sm font-medium text-[#A47D32]">
+        <p className="mt-2 text-sm font-medium text-[#76551F]">
           {person.role}
         </p>
 
-        <div className="mt-6 h-px w-14 bg-[#DFC24D]" />
+        <div className="mt-6 h-px w-14 bg-[#D8BC83]" />
 
-        <p className="mt-6 text-sm leading-7 text-[#52665C]">
+        <p className="mt-6 text-sm leading-7 text-[#76664F]">
           {person.description}
         </p>
 
-        <p className="mt-4 text-sm leading-7 text-[#52665C]">
+        <p className="mt-4 text-sm leading-7 text-[#76664F]">
           {person.details}
         </p>
 
-        <p className="mt-4 text-sm leading-7 text-[#52665C]">
+        <p className="mt-4 text-sm leading-7 text-[#76664F]">
           {person.closing}
         </p>
       </div>
@@ -134,7 +137,7 @@ function TeamCard({
 
 export default function AboutPage() {
   return (
-    <main className="overflow-hidden bg-[#f5f0e7] text-[#263A2B]">
+    <main className="overflow-hidden bg-[#F5F0E7] text-[#46331F]">
       {/* HERO */}
       <section className="relative isolate min-h-[650px] overflow-hidden">
         <div
@@ -151,42 +154,42 @@ export default function AboutPage() {
           className="absolute inset-0 -z-10"
           style={{
             background:
-              "linear-gradient(90deg, #f5f0e7 0%, rgba(245,240,231,0.97) 25%, rgba(245,240,231,0.87) 45%, rgba(245,240,231,0.45) 68%, rgba(245,240,231,0.08) 100%)",
+              "linear-gradient(90deg, #F5F0E7 0%, rgba(245,240,231,0.97) 25%, rgba(245,240,231,0.87) 45%, rgba(245,240,231,0.45) 68%, rgba(245,240,231,0.08) 100%)",
           }}
         />
 
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#f5f0e7] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#F5F0E7] to-transparent" />
 
-        <div className="pointer-events-none absolute -right-24 -top-28 h-[420px] w-[420px] rounded-full border border-[#2F5D39]/15" />
-        <div className="pointer-events-none absolute -right-12 -top-16 h-[300px] w-[300px] rounded-full border border-[#DFC24D]/30" />
+        <div className="pointer-events-none absolute -right-24 -top-28 h-[420px] w-[420px] rounded-full border border-[#76551F]/15" />
+        <div className="pointer-events-none absolute -right-12 -top-16 h-[300px] w-[300px] rounded-full border border-[#D8BC83]/40" />
 
         <div className="relative mx-auto flex min-h-[650px] max-w-7xl items-center px-5 py-20 sm:px-8 lg:py-28">
           <div className="max-w-3xl">
-            <div className="mb-8 flex items-center gap-2 text-sm text-[#6B705C]">
-              <Link href="/" className="transition hover:text-[#2F5D39]">
+            <div className="mb-8 flex items-center gap-2 text-sm text-[#76664F]">
+              <Link href="/" className="transition hover:text-[#76551F]">
                 Startseite
               </Link>
-              <span className="text-[#C19A35]">/</span>
-              <span className="font-medium text-[#2F5D39]">
+              <span className="text-[#76551F]">/</span>
+              <span className="font-medium text-[#46331F]">
                 Über uns
               </span>
             </div>
 
-            <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-[#2F5D39]/15 bg-[#F8F5E8]/80 px-4 py-2.5 text-[10px] font-semibold tracking-[0.18em] text-[#2F5D39] shadow-sm backdrop-blur-sm sm:text-xs">
-              <span className="h-2 w-2 rounded-full bg-[#C19A35]" />
+            <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-[#76551F]/20 bg-[#FAF7F0]/85 px-4 py-2.5 text-[10px] font-semibold tracking-[0.18em] text-[#76551F] shadow-sm backdrop-blur-sm sm:text-xs">
+              <span className="h-2 w-2 rounded-full bg-[#76551F]" />
               UNSERE GESCHICHTE · UNSERE WURZELN
             </div>
 
-            <h1 className="font-serif text-5xl leading-[1.08] tracking-tight text-[#21452B] sm:text-6xl lg:text-7xl">
+            <h1 className="font-serif text-5xl leading-[1.08] tracking-tight text-[#46331F] sm:text-6xl lg:text-7xl">
               Zeitlose Weisheit.
-              <span className="mt-3 block font-normal italic text-[#A47D32]">
+              <span className="mt-3 block font-normal italic text-[#76551F]">
                 Neu interpretiert.
               </span>
             </h1>
 
-            <div className="mt-8 h-px w-20 bg-[#DFC24D]" />
+            <div className="mt-8 h-px w-20 bg-[#D8BC83]" />
 
-            <p className="mt-8 max-w-xl text-base leading-8 text-[#52665C] sm:text-lg">
+            <p className="mt-8 max-w-xl text-base leading-8 text-[#76664F] sm:text-lg">
               Entdecken Sie die Menschen, Traditionen und Überzeugungen
               hinter Purana Ayurveda. Verwurzelt in Sri Lanka, inspiriert von
               der Natur und geschaffen für einen bewussten modernen Lebensstil.
@@ -195,7 +198,7 @@ export default function AboutPage() {
             <div className="mt-10 flex flex-wrap gap-4">
               <a
                 href="#unsere-geschichte"
-                className="group inline-flex items-center gap-3 rounded-full bg-[#2F5D39] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-[#21452B]/10 transition hover:-translate-y-1 hover:bg-[#21452B]"
+                className="group inline-flex items-center gap-3 rounded-full bg-[#46331F] px-7 py-4 text-sm font-semibold text-[#FAF7F0] shadow-lg shadow-[#46331F]/10 transition hover:-translate-y-1 hover:bg-[#76551F]"
               >
                 Unsere Geschichte
                 <span className="transition-transform group-hover:translate-x-1">
@@ -205,19 +208,19 @@ export default function AboutPage() {
 
               <a
                 href="#unser-team"
-                className="inline-flex items-center gap-3 rounded-full border border-[#2F5D39]/25 bg-[#F8F5E8]/70 px-7 py-4 text-sm font-semibold text-[#21452B] backdrop-blur-sm transition hover:border-[#DFC24D] hover:bg-[#EFE9C5]"
+                className="inline-flex items-center gap-3 rounded-full border border-[#76551F]/30 bg-[#FAF7F0]/80 px-7 py-4 text-sm font-semibold text-[#46331F] backdrop-blur-sm transition hover:border-[#D8BC83] hover:bg-[#EDE3D2]"
               >
                 Lernen Sie unser Team kennen
               </a>
             </div>
 
-            <div className="mt-14 flex items-center gap-4 border-t border-[#2F5D39]/15 pt-6">
-              <span className="font-serif text-3xl text-[#A47D32]">2024</span>
+            <div className="mt-14 flex items-center gap-4 border-t border-[#76551F]/15 pt-6">
+              <span className="font-serif text-3xl text-[#76551F]">2024</span>
               <div>
-                <p className="font-serif text-base text-[#21452B]">
+                <p className="font-serif text-base text-[#46331F]">
                   Gegründet mit einer bedeutungsvollen Vision
                 </p>
-                <p className="mt-1 text-xs text-[#6B705C]">
+                <p className="mt-1 text-xs text-[#8A7658]">
                   Ayurvedische Traditionen Sri Lankas für das moderne Leben
                 </p>
               </div>
@@ -241,32 +244,32 @@ export default function AboutPage() {
                     "url('https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/Retreats/SriLanka/retreat_srilanka.jpg')",
                 }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#21452B]/35 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#46331F]/35 to-transparent" />
             </div>
 
-            <div className="absolute -bottom-7 -right-3 max-w-[230px] rounded-[22px] border border-[#DFC24D]/50 bg-[#F8F5E8] p-5 shadow-xl sm:-right-8">
-              <p className="font-serif text-3xl text-[#21452B]">Sri Lanka</p>
-              <p className="mt-2 text-xs leading-5 text-[#6B705C]">
+            <div className="absolute -bottom-7 -right-3 max-w-[230px] rounded-[22px] border border-[#D8BC83]/60 bg-[#FAF7F0] p-5 shadow-xl sm:-right-8">
+              <p className="font-serif text-3xl text-[#46331F]">Sri Lanka</p>
+              <p className="mt-2 text-xs leading-5 text-[#76664F]">
                 Unsere Heimat. Unsere Wurzeln. Unsere Inspiration.
               </p>
             </div>
 
-            <div className="pointer-events-none absolute -left-6 -top-6 h-28 w-28 rounded-full border border-[#DFC24D]/50" />
+            <div className="pointer-events-none absolute -left-6 -top-6 h-28 w-28 rounded-full border border-[#D8BC83]/60" />
           </div>
 
           <div className="pt-5 lg:pt-0">
             <SectionLabel>Über Purana Ayurveda</SectionLabel>
 
-            <h2 className="font-serif text-4xl leading-tight text-[#21452B] sm:text-5xl">
+            <h2 className="font-serif text-4xl leading-tight text-[#46331F] sm:text-5xl">
               Eine Verbindung zwischen
-              <span className="block font-normal italic text-[#A47D32]">
+              <span className="block font-normal italic text-[#76551F]">
                 Tradition und Moderne.
               </span>
             </h2>
 
-            <div className="mt-7 h-px w-16 bg-[#DFC24D]" />
+            <div className="mt-7 h-px w-16 bg-[#D8BC83]" />
 
-            <div className="mt-7 space-y-5 text-sm leading-8 text-[#52665C] sm:text-base">
+            <div className="mt-7 space-y-5 text-sm leading-8 text-[#76664F] sm:text-base">
               <p>
                 Purana Ayurveda wurde 2024 gegründet und verbindet
                 authentische ayurvedische Traditionen mit einem modernen,
@@ -297,7 +300,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <p className="mt-8 border-l-2 border-[#DFC24D] pl-5 font-serif text-xl italic leading-relaxed text-[#21452B] sm:text-2xl">
+            <p className="mt-8 border-l-2 border-[#D8BC83] pl-5 font-serif text-xl italic leading-relaxed text-[#46331F] sm:text-2xl">
               Purana Ayurveda – zeitlose Weisheit, neu interpretiert für das
               moderne Leben.
             </p>
@@ -307,7 +310,7 @@ export default function AboutPage() {
                 href="https://nivartana.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#2F5D39] underline decoration-[#DFC24D] underline-offset-4 transition hover:text-[#C14C38]"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#76551F] underline decoration-[#D8BC83] underline-offset-4 transition hover:text-[#46331F]"
               >
                 Nivartana entdecken
                 <span aria-hidden="true">↗</span>
@@ -318,11 +321,11 @@ export default function AboutPage() {
       </section>
 
       {/* VALUES STRIP */}
-      <section className="border-y border-[#D8D0A9]/70 bg-[#EFE9C5]/50 px-5 py-16 sm:px-8 lg:py-20">
+      <section className="border-y border-[#D8BC83]/40 bg-[#EDE3D2]/60 px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <SectionLabel>Was uns auszeichnet</SectionLabel>
-            <h2 className="font-serif text-3xl text-[#21452B] sm:text-4xl">
+            <h2 className="font-serif text-3xl text-[#46331F] sm:text-4xl">
               Ayurveda als Lebensweise.
             </h2>
           </div>
@@ -331,21 +334,21 @@ export default function AboutPage() {
             {values.map((value) => (
               <div
                 key={value.number}
-                className="rounded-[24px] border border-[#D8D0A9] bg-[#F8F5E8]/80 p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#21452B]/5 sm:p-9"
+                className="rounded-[24px] border border-[#D8BC83]/50 bg-[#FAF7F0]/90 p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#46331F]/5 sm:p-9"
               >
-                <span className="font-serif text-3xl italic text-[#C19A35]">
+                <span className="font-serif text-3xl italic text-[#76551F]">
                   {value.number}
                 </span>
 
-                <h3 className="mt-6 font-serif text-2xl text-[#21452B]">
+                <h3 className="mt-6 font-serif text-2xl text-[#46331F]">
                   {value.title}
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-[#6B705C]">
+                <p className="mt-4 text-sm leading-7 text-[#76664F]">
                   {value.description}
                 </p>
 
-                <div className="mt-7 h-px w-12 bg-[#DFC24D]" />
+                <div className="mt-7 h-px w-12 bg-[#D8BC83]" />
               </div>
             ))}
           </div>
@@ -359,21 +362,21 @@ export default function AboutPage() {
             <div>
               <SectionLabel>Unsere Gründerin</SectionLabel>
 
-              <h2 className="max-w-2xl font-serif text-4xl leading-tight text-[#21452B] sm:text-5xl">
+              <h2 className="max-w-2xl font-serif text-4xl leading-tight text-[#46331F] sm:text-5xl">
                 Eine persönliche Reise,
-                <span className="block font-normal italic text-[#A47D32]">
+                <span className="block font-normal italic text-[#76551F]">
                   ein Vermächtnis über Generationen.
                 </span>
               </h2>
             </div>
 
-            <p className="max-w-md text-sm leading-7 text-[#6B705C] lg:justify-self-end">
+            <p className="max-w-md text-sm leading-7 text-[#76664F] lg:justify-self-end">
               Lernen Sie Lakshani Perera kennen – die Frau hinter Purana
               Ayurveda und Nivartana, die unsere Philosophie mit Leben füllt.
             </p>
           </div>
 
-          <div className="grid overflow-hidden rounded-[30px] border border-[#D8D0A9] bg-[#F8F5E8] shadow-sm lg:grid-cols-[0.85fr_1.15fr]">
+          <div className="grid overflow-hidden rounded-[30px] border border-[#D8BC83]/50 bg-[#FAF7F0] shadow-sm lg:grid-cols-[0.85fr_1.15fr]">
             <div className="relative min-h-[430px] overflow-hidden lg:min-h-[650px]">
               <div
                 className="absolute inset-0 bg-cover bg-center"
@@ -382,7 +385,7 @@ export default function AboutPage() {
                     "url('https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/founder.webp')",
                 }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#21452B]/65 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#46331F]/75 via-[#46331F]/10 to-transparent" />
 
               <div className="absolute bottom-8 left-8 right-8">
                 <p className="font-serif text-3xl text-white">
@@ -397,20 +400,20 @@ export default function AboutPage() {
             <div className="p-7 sm:p-10 lg:p-14">
               <SectionLabel>Meine Geschichte</SectionLabel>
 
-              <h3 className="font-serif text-3xl text-[#21452B] sm:text-4xl">
+              <h3 className="font-serif text-3xl text-[#46331F] sm:text-4xl">
                 Lernen Sie unsere Gründerin kennen
               </h3>
 
               <div className="mt-6 flex flex-wrap gap-2">
-                <span className="rounded-full border border-[#2F5D39]/15 bg-[#EFE9C5]/60 px-3 py-2 text-xs text-[#52665C]">
+                <span className="rounded-full border border-[#D8BC83]/60 bg-[#EDE3D2]/60 px-3 py-2 text-xs text-[#76664F]">
                   Zertifizierte Ayurveda-Ernährungsberaterin
                 </span>
-                <span className="rounded-full border border-[#2F5D39]/15 bg-[#EFE9C5]/60 px-3 py-2 text-xs text-[#52665C]">
+                <span className="rounded-full border border-[#D8BC83]/60 bg-[#EDE3D2]/60 px-3 py-2 text-xs text-[#76664F]">
                   Ayurveda-Beraterin
                 </span>
               </div>
 
-              <div className="mt-7 space-y-5 text-sm leading-8 text-[#52665C] sm:text-base">
+              <div className="mt-7 space-y-5 text-sm leading-8 text-[#76664F] sm:text-base">
                 <p>
                   Ich bin in Sri Lanka aufgewachsen und kam schon früh mit
                   den traditionellen Heilpraktiken unserer Kultur in
@@ -447,23 +450,23 @@ export default function AboutPage() {
                 </p>
               </div>
 
-              <div className="mt-8 border-t border-[#D8D0A9] pt-7">
-                <p className="font-serif text-xl italic text-[#21452B]">
+              <div className="mt-8 border-t border-[#D8BC83]/50 pt-7">
+                <p className="font-serif text-xl italic text-[#46331F]">
                   „Wahre Balance beginnt, wenn Körper, Geist und Seele im
                   Einklang mit der Natur sind.“
                 </p>
 
                 <div className="mt-7 flex flex-wrap items-center justify-between gap-4">
                   <div>
-                    <p className="font-serif text-lg text-[#21452B]">
+                    <p className="font-serif text-lg text-[#46331F]">
                       Lakshani Perera
                     </p>
-                    <p className="mt-1 text-xs text-[#8A8065]">
+                    <p className="mt-1 text-xs text-[#8A7658]">
                       Gründerin von Purana Ayurveda
                     </p>
                   </div>
 
-                  <span className="rounded-full border border-[#D8D0A9] bg-[#EFE9C5]/60 px-4 py-2 text-xs text-[#52665C]">
+                  <span className="rounded-full border border-[#D8BC83]/50 bg-[#EDE3D2]/60 px-4 py-2 text-xs text-[#76664F]">
                     Deutsch &amp; Englisch
                   </span>
                 </div>
@@ -476,20 +479,20 @@ export default function AboutPage() {
       {/* TEAM 
       <section
         id="unser-team"
-        className="scroll-mt-24 border-y border-[#D8D0A9]/70 bg-[#EFE9C5]/35 px-5 py-20 sm:px-8 lg:py-28"
+        className="scroll-mt-24 border-y border-[#D8BC83]/40 bg-[#EDE3D2]/40 px-5 py-20 sm:px-8 lg:py-28"
       >
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-14 max-w-2xl text-center">
             <SectionLabel>Die Menschen hinter Purana</SectionLabel>
 
-            <h2 className="font-serif text-4xl leading-tight text-[#21452B] sm:text-5xl">
+            <h2 className="font-serif text-4xl leading-tight text-[#46331F] sm:text-5xl">
               Ein Team, verbunden
-              <span className="block font-normal italic text-[#A47D32]">
+              <span className="block font-normal italic text-[#76551F]">
                 durch Tradition.
               </span>
             </h2>
 
-            <p className="mt-6 text-sm leading-7 text-[#6B705C] sm:text-base">
+            <p className="mt-6 text-sm leading-7 text-[#76664F] sm:text-base">
               Hinter Purana Ayurveda steht eine Familie, die ihr Wissen,
               ihre Erfahrung und ihre Leidenschaft für ganzheitliches
               Wohlbefinden miteinander teilt.
@@ -508,32 +511,32 @@ export default function AboutPage() {
       <section className="relative isolate overflow-hidden px-5 py-20 sm:px-8 lg:py-28">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-32 top-0 -z-10 h-[400px] w-[400px] rounded-full bg-[#DFC24D]/10 blur-3xl"
+          className="pointer-events-none absolute -right-32 top-0 -z-10 h-[400px] w-[400px] rounded-full bg-[#D8BC83]/15 blur-3xl"
         />
 
         <div className="mx-auto max-w-7xl">
           <div className="mb-14 text-center">
             <SectionLabel>Wofür wir stehen</SectionLabel>
-            <h2 className="font-serif text-4xl text-[#21452B] sm:text-5xl">
+            <h2 className="font-serif text-4xl text-[#46331F] sm:text-5xl">
               Unsere Vision &amp; Mission
             </h2>
           </div>
 
           <div className="grid gap-6 lg:grid-cols-2">
-            <article className="relative overflow-hidden rounded-[28px] border border-[#D8D0A9] bg-[#F8F5E8] p-8 sm:p-11">
-              <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full border border-[#DFC24D]/40" />
+            <article className="relative overflow-hidden rounded-[28px] border border-[#D8BC83]/50 bg-[#FAF7F0] p-8 sm:p-11">
+              <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full border border-[#D8BC83]/50" />
 
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A47D32]">
+              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#76551F]">
                 01 · Unsere Vision
               </span>
 
-              <h3 className="mt-6 font-serif text-3xl text-[#21452B] sm:text-4xl">
+              <h3 className="mt-6 font-serif text-3xl text-[#46331F] sm:text-4xl">
                 Eine Welt im Gleichgewicht.
               </h3>
 
-              <div className="mt-6 h-px w-14 bg-[#DFC24D]" />
+              <div className="mt-6 h-px w-14 bg-[#D8BC83]" />
 
-              <p className="mt-7 text-sm leading-8 text-[#52665C] sm:text-base">
+              <p className="mt-7 text-sm leading-8 text-[#76664F] sm:text-base">
                 Wir stellen uns eine Welt vor, in der altes Wissen und modernes
                 Leben zusammenfinden, um Balance und Vitalität zu fördern.
                 Indem wir uns wieder mit der zeitlosen Heilkraft der Natur
@@ -542,27 +545,38 @@ export default function AboutPage() {
                 die Harmonie zwischen Mensch und Natur wiederhergestellt wird.
               </p>
 
-              <div className="mt-10 font-serif text-5xl italic text-[#DFC24D]">
+              <div className="mt-10 font-serif text-5xl italic text-[#D8BC83]">
                 Balance
               </div>
             </article>
 
-            <article className="relative overflow-hidden rounded-[28px] bg-[#21452B] p-8 text-[#F8F5E8] shadow-xl shadow-[#21452B]/10 sm:p-11">
-              <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full border border-[#DFC24D]/25" />
-              <div className="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full bg-[#2F5D39]/70 blur-2xl" />
+            <article className="relative isolate overflow-hidden rounded-[28px] bg-[#46331F] p-8 text-[#FAF7F0] shadow-xl shadow-[#46331F]/10 sm:p-11">
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 -z-20 bg-cover bg-center"
+                style={{ backgroundImage: `url('${bannerImage}')` }}
+              />
+
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 -z-10 bg-gradient-to-br from-[#46331F]/95 via-[#46331F]/90 to-[#76551F]/80"
+              />
+
+              <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full border border-[#D8BC83]/30" />
+              <div className="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full bg-[#76551F]/30 blur-2xl" />
 
               <div className="relative">
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#DFC24D]">
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D8BC83]">
                   02 · Unsere Mission
                 </span>
 
-                <h3 className="mt-6 font-serif text-3xl text-[#F8F5E8] sm:text-4xl">
+                <h3 className="mt-6 font-serif text-3xl text-[#FAF7F0] sm:text-4xl">
                   Wissen bewahren. Wohlbefinden fördern.
                 </h3>
 
-                <div className="mt-6 h-px w-14 bg-[#DFC24D]" />
+                <div className="mt-6 h-px w-14 bg-[#D8BC83]" />
 
-                <p className="mt-7 text-sm leading-8 text-[#F8F5E8]/80 sm:text-base">
+                <p className="mt-7 text-sm leading-8 text-[#FAF7F0]/85 sm:text-base">
                   Unsere Mission ist es, ganzheitliches Wohlbefinden zu
                   fördern, indem wir die zeitlose Weisheit des Ayurveda
                   bewahren und weitergeben. Verwurzelt in den alten Traditionen
@@ -571,14 +585,14 @@ export default function AboutPage() {
                   und Seele zu finden.
                 </p>
 
-                <p className="mt-5 text-sm leading-8 text-[#F8F5E8]/80 sm:text-base">
+                <p className="mt-5 text-sm leading-8 text-[#FAF7F0]/85 sm:text-base">
                   Mit authentischen Produkten, wertvollem Wissen und
                   achtsamen Erlebnissen schaffen wir eine tiefere Verbindung
                   zur Natur und begleiten Menschen auf ihrem Weg zu
                   langfristiger Gesundheit und Vitalität.
                 </p>
 
-                <div className="mt-8 font-serif text-5xl italic text-[#DFC24D]">
+                <div className="mt-8 font-serif text-5xl italic text-[#D8BC83]">
                   Natürlich leben
                 </div>
               </div>
@@ -586,9 +600,6 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
-    
-      
     </main>
   );
 }

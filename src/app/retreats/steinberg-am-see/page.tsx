@@ -1,3 +1,4 @@
+
 import type { ReactNode } from "react";
 import SteinbergHero from "@/components/retreats/steinberg/SteinbergHero";
 import SteinbergTreatments from "@/components/retreats/steinberg/SteinbergTreatments";
@@ -161,7 +162,7 @@ const onlineOffers = [
 
 function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#A66C4E]">
+    <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#76551F]">
       {children}
     </p>
   );
@@ -200,17 +201,17 @@ function SectionHeading({
   return (
     <div className="max-w-3xl">
       <div className="flex items-center gap-3">
-        <span className="h-px w-9 bg-[#C14C38]" />
+        <span className="h-px w-9 bg-[#76551F]" />
         <Eyebrow>{eyebrow}</Eyebrow>
       </div>
 
-      <h2 className="mt-5 font-serif text-4xl leading-[1.1] tracking-tight text-[#354B38] sm:text-5xl lg:text-6xl">
+      <h2 className="mt-5 font-serif text-4xl leading-[1.1] tracking-tight text-[#46331F] sm:text-5xl lg:text-6xl">
         {title}
-        <span className="mt-1 block italic text-[#A66C4E]">{accent}</span>
+        <span className="mt-1 block italic text-[#76551F]">{accent}</span>
       </h2>
 
       {description && (
-        <p className="mt-5 max-w-xl text-sm leading-7 text-[#6B705C] sm:text-base">
+        <p className="mt-5 max-w-xl text-sm leading-7 text-[#76664F] sm:text-base">
           {description}
         </p>
       )}
@@ -220,7 +221,7 @@ function SectionHeading({
 
 export default function SteinbergAmSeePage() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#F7F3EA] text-[#514C3D]">
+    <main className="min-h-screen overflow-hidden bg-[#F5F0E7] text-[#46331F]">
       <SteinbergHero />
 
       <SteinbergTreatments />
@@ -228,15 +229,15 @@ export default function SteinbergAmSeePage() {
       {/* AYURVEDA-BERATUNG */}
       <section
         id="consultation"
-        className="relative overflow-hidden bg-[#F7F3EA] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+        className="relative overflow-hidden bg-[#F5F0E7] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full border border-[#C9B88F]/30"
+          className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full border border-[#D8BC83]/30"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-10 top-28 h-56 w-56 rounded-full border border-[#C9B88F]/25"
+          className="pointer-events-none absolute -right-10 top-28 h-56 w-56 rounded-full border border-[#D8BC83]/25"
         />
 
         <div className="relative mx-auto max-w-7xl">
@@ -248,14 +249,14 @@ export default function SteinbergAmSeePage() {
             />
 
             <div>
-              <p className="text-sm leading-7 text-[#6B705C] sm:text-base">
+              <p className="text-sm leading-7 text-[#76664F] sm:text-base">
                 Im Ayurveda beginnt die richtige Behandlung immer damit,
                 den Menschen als Ganzes zu verstehen. Eine persönliche
                 Beratung bildet die Grundlage für die Auswahl Ihrer Öle,
                 Behandlungen, Ernährung und täglichen Routinen.
               </p>
 
-              <div className="mt-5 flex flex-wrap gap-4 text-xs font-medium text-[#68735D]">
+              <div className="mt-5 flex flex-wrap gap-4 text-xs font-medium text-[#76664F]">
                 <span>✳ Individuelle Beratung</span>
                 <span>✳ Konstitutionsbestimmung</span>
                 <span>✳ Persönliche Empfehlungen</span>
@@ -266,55 +267,55 @@ export default function SteinbergAmSeePage() {
           {/* Consultation packages */}
           <div className="mt-12 grid gap-6 lg:grid-cols-2 lg:gap-7">
             {/* Constitution Test */}
-            <article className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E3D9C6] bg-[#FBF9F2] p-6 shadow-[0_8px_30px_rgba(75,71,52,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#C7B58D] hover:shadow-xl sm:p-8 lg:p-9">
+            <article className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E2D5BF] bg-[#FAF7F0] p-6 shadow-[0_8px_30px_rgba(70,51,31,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#D8BC83] hover:shadow-xl sm:p-8 lg:p-9">
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#A66C4E]/[0.07]"
+                className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#76551F]/[0.07]"
               >
                 01
               </span>
 
               <div className="relative flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#A66C4E]">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#76551F]">
                     KONSTITUTIONSBESTIMMUNG
                   </p>
 
-                  <h3 className="mt-3 font-serif text-2xl text-[#354B38] sm:text-3xl">
+                  <h3 className="mt-3 font-serif text-2xl text-[#46331F] sm:text-3xl">
                     Konstitutionstest
                   </h3>
 
-                  <p className="mt-2 text-sm text-[#8A806C]">
+                  <p className="mt-2 text-sm text-[#8A7658]">
                     Entdecken Sie Ihren Dosha-Typ.
                   </p>
                 </div>
 
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8C9A7] bg-[#F2EBDD] font-serif text-lg text-[#A66C4E]">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8BC83] bg-[#EDE3D2] font-serif text-lg text-[#76551F]">
                   01
                 </span>
               </div>
 
-              <div className="relative mt-7 flex items-end justify-between border-y border-[#E8E0D1] py-5">
+              <div className="relative mt-7 flex items-end justify-between border-y border-[#E4D8C5] py-5">
                 <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A806C]">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A7658]">
                     Preis pro Beratung
                   </p>
-                  <p className="mt-1 font-serif text-4xl text-[#354B38]">
+                  <p className="mt-1 font-serif text-4xl text-[#46331F]">
                     €30
                   </p>
                 </div>
 
-                <span className="rounded-full border border-[#D8C9A7] bg-[#F2EBDD] px-4 py-2 text-xs font-semibold text-[#596B55]">
+                <span className="rounded-full border border-[#D8BC83] bg-[#EDE3D2] px-4 py-2 text-xs font-semibold text-[#665033]">
                   30 Minuten
                 </span>
               </div>
 
               <div className="relative mt-7">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   WAS SIE ERWARTET
                 </p>
 
-                <p className="mt-3 text-sm leading-7 text-[#6B705C]">
+                <p className="mt-3 text-sm leading-7 text-[#76664F]">
                   Eine persönliche Beratung zur Bestimmung Ihrer ayurvedischen
                   Konstitution – Ihres individuellen Gleichgewichts der drei
                   Doshas Vata, Pitta und Kapha.
@@ -322,11 +323,11 @@ export default function SteinbergAmSeePage() {
               </div>
 
               <div className="relative mt-6">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   SO LÄUFT DIE BERATUNG AB
                 </p>
 
-                <p className="mt-3 text-sm leading-7 text-[#6B705C]">
+                <p className="mt-3 text-sm leading-7 text-[#76664F]">
                   Wir sprechen über Ihren Körper, Ihre Verdauung, Ihren Schlaf,
                   Ihr Energielevel und Ihre täglichen Gewohnheiten. Gemeinsam
                   betrachten wir Ihre Konstitution. Anschließend erklären wir
@@ -334,8 +335,8 @@ export default function SteinbergAmSeePage() {
                 </p>
               </div>
 
-              <div className="relative mt-6 rounded-2xl border border-[#E6DDCB] bg-[#F1EBDD] p-5">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+              <div className="relative mt-6 rounded-2xl border border-[#E2D5BF] bg-[#EDE3D2] p-5">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   VORTEILE AUS AYURVEDISCHER SICHT
                 </p>
 
@@ -347,9 +348,9 @@ export default function SteinbergAmSeePage() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="flex gap-3 text-sm leading-6 text-[#596B55]"
+                      className="flex gap-3 text-sm leading-6 text-[#665033]"
                     >
-                      <span className="font-bold text-[#8A9A71]">✓</span>
+                      <span className="font-bold text-[#76551F]">✓</span>
                       {item}
                     </li>
                   ))}
@@ -357,11 +358,11 @@ export default function SteinbergAmSeePage() {
               </div>
 
               <div className="relative mt-5">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   GEEIGNET FÜR
                 </p>
 
-                <p className="mt-2 text-sm leading-6 text-[#6B705C]">
+                <p className="mt-2 text-sm leading-6 text-[#76664F]">
                   Ayurveda-Neulinge, neugierige Interessierte und alle, die
                   zukünftige Behandlungen gezielt planen möchten.
                 </p>
@@ -370,7 +371,7 @@ export default function SteinbergAmSeePage() {
               <div className="relative mt-auto pt-8">
                 <a
                   href="/contact?package=Konstitutionstest"
-                  className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#3F6048] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                  className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#46331F] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
                 >
                   Beratung anfragen
                   <ArrowIcon />
@@ -379,55 +380,55 @@ export default function SteinbergAmSeePage() {
             </article>
 
             {/* Ayurveda Special Package */}
-            <article className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#D8CFB9] bg-[#F3EEE3] p-6 shadow-[0_8px_30px_rgba(75,71,52,0.05)] transition-all duration-300 hover:-translate-y-1 hover:border-[#B8A77F] hover:shadow-xl sm:p-8 lg:p-9">
+            <article className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E2D5BF] bg-[#F0E8DA] p-6 shadow-[0_8px_30px_rgba(70,51,31,0.05)] transition-all duration-300 hover:-translate-y-1 hover:border-[#D8BC83] hover:shadow-xl sm:p-8 lg:p-9">
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#A66C4E]/[0.07]"
+                className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#76551F]/[0.07]"
               >
                 02
               </span>
 
               <div className="relative flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#A66C4E]">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#76551F]">
                     BERATUNG & BEHANDLUNGEN
                   </p>
 
-                  <h3 className="mt-3 font-serif text-2xl text-[#354B38] sm:text-3xl">
+                  <h3 className="mt-3 font-serif text-2xl text-[#46331F] sm:text-3xl">
                     Ayurveda-Spezialpaket
                   </h3>
 
-                  <p className="mt-2 text-sm text-[#8A806C]">
+                  <p className="mt-2 text-sm text-[#8A7658]">
                     Beratung und individuell abgestimmte Therapien.
                   </p>
                 </div>
 
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8C9A7] bg-[#E9E4D5] font-serif text-lg text-[#A66C4E]">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8BC83] bg-[#E9DFCC] font-serif text-lg text-[#76551F]">
                   02
                 </span>
               </div>
 
-              <div className="relative mt-7 flex items-end justify-between border-y border-[#E1D8C6] py-5">
+              <div className="relative mt-7 flex items-end justify-between border-y border-[#E2D5BF] py-5">
                 <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A806C]">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A7658]">
                     Preis pro Paket
                   </p>
-                  <p className="mt-1 font-serif text-4xl text-[#354B38]">
+                  <p className="mt-1 font-serif text-4xl text-[#46331F]">
                     €130
                   </p>
                 </div>
 
-                <span className="rounded-full border border-[#D8C9A7] bg-[#E9E4D5] px-4 py-2 text-xs font-semibold text-[#596B55]">
+                <span className="rounded-full border border-[#D8BC83] bg-[#E9DFCC] px-4 py-2 text-xs font-semibold text-[#665033]">
                   90 Minuten
                 </span>
               </div>
 
               <div className="relative mt-7">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   WAS SIE ERWARTET
                 </p>
 
-                <p className="mt-3 text-sm leading-7 text-[#6B705C]">
+                <p className="mt-3 text-sm leading-7 text-[#76664F]">
                   Eine Kombination aus persönlicher Beratung und
                   Konstitutionstest, ergänzt durch einen individuellen
                   Behandlungsplan und gezielte Therapien, die auf Ihren
@@ -436,11 +437,11 @@ export default function SteinbergAmSeePage() {
               </div>
 
               <div className="relative mt-6">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   SO LÄUFT DAS PAKET AB
                 </p>
 
-                <p className="mt-3 text-sm leading-7 text-[#6B705C]">
+                <p className="mt-3 text-sm leading-7 text-[#76664F]">
                   Im Anschluss an die Beratung erstellen wir einen individuellen
                   Plan, der auf Ihre persönlichen Anliegen abgestimmt ist.
                   Danach beginnen wir direkt mit geeigneten Behandlungen und
@@ -448,8 +449,8 @@ export default function SteinbergAmSeePage() {
                 </p>
               </div>
 
-              <div className="relative mt-6 rounded-2xl border border-[#E1D8C6] bg-[#E9E4D5] p-5">
-                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+              <div className="relative mt-6 rounded-2xl border border-[#E2D5BF] bg-[#E9DFCC] p-5">
+                <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                   VORTEILE AUS AYURVEDISCHER SICHT
                 </p>
 
@@ -461,21 +462,19 @@ export default function SteinbergAmSeePage() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="flex gap-3 text-sm leading-6 text-[#596B55]"
+                      className="flex gap-3 text-sm leading-6 text-[#665033]"
                     >
-                      <span className="font-bold text-[#8A9A71]">✓</span>
+                      <span className="font-bold text-[#76551F]">✓</span>
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
 
-             
-
               <div className="relative mt-auto pt-8">
                 <a
                   href="/contact?package=Ayurveda-Spezialpaket"
-                  className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#3F6048] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                  className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#46331F] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
                 >
                   Spezialpaket anfragen
                   <ArrowIcon />
@@ -485,8 +484,8 @@ export default function SteinbergAmSeePage() {
           </div>
 
           {/* Medical notice */}
-          <div className="mt-8 flex gap-4 rounded-[22px] border border-[#E3D9C6] bg-[#F1EBDD] p-5 sm:p-6">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E2E7D9] text-[#3F6048]">
+          <div className="mt-8 flex gap-4 rounded-[22px] border border-[#E2D5BF] bg-[#EDE3D2] p-5 sm:p-6">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E9DFCC] text-[#46331F]">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -510,10 +509,10 @@ export default function SteinbergAmSeePage() {
             </span>
 
             <div>
-              <p className="text-sm font-semibold text-[#354B38]">
+              <p className="text-sm font-semibold text-[#46331F]">
                 Wichtiger Hinweis vor Ihrer Buchung
               </p>
-              <p className="mt-1 text-xs leading-6 text-[#6B705C] sm:text-sm">
+              <p className="mt-1 text-xs leading-6 text-[#76664F] sm:text-sm">
                 Bitte informieren Sie uns bei der Buchung über bestehende
                 gesundheitliche Beschwerden, Erkrankungen oder die Einnahme
                 von Medikamenten. So können wir Ihre Beratung und Behandlungen
@@ -523,18 +522,19 @@ export default function SteinbergAmSeePage() {
           </div>
         </div>
       </section>
+
       {/* AYURVEDA-RETREATS */}
       <section
         id="retreats"
-        className="relative scroll-mt-20 overflow-hidden bg-[#F7F3EA] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+        className="relative scroll-mt-20 overflow-hidden bg-[#F5F0E7] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full border border-[#C9B88F]/30"
+          className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full border border-[#D8BC83]/30"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-10 top-28 h-56 w-56 rounded-full border border-[#C9B88F]/25"
+          className="pointer-events-none absolute -right-10 top-28 h-56 w-56 rounded-full border border-[#D8BC83]/25"
         />
 
         <div className="relative mx-auto max-w-7xl">
@@ -546,14 +546,14 @@ export default function SteinbergAmSeePage() {
             />
 
             <div>
-              <p className="text-sm leading-7 text-[#6B705C] sm:text-base">
+              <p className="text-sm leading-7 text-[#76664F] sm:text-base">
                 Eine persönliche Ayurveda-Auszeit, verteilt auf mehrere
                 Termine. Genießen Sie individuelle Behandlungen, achtsame
                 Begleitung und praktische Routinen, die Sie zu Hause
                 fortsetzen können.
               </p>
 
-              <div className="mt-5 flex flex-wrap gap-4 text-xs font-medium text-[#68735D]">
+              <div className="mt-5 flex flex-wrap gap-4 text-xs font-medium text-[#76664F]">
                 <span>✳ Individuelle Betreuung</span>
                 <span>✳ Mehrere Termine</span>
                 <span>✳ Praktische Begleitung</span>
@@ -565,51 +565,51 @@ export default function SteinbergAmSeePage() {
             {retreatPackages.map((retreat, index) => (
               <article
                 key={retreat.title}
-                className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E3D9C6] bg-[#FBF9F2] p-6 shadow-[0_8px_30px_rgba(75,71,52,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#C7B58D] hover:shadow-xl sm:p-8 lg:p-9"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E2D5BF] bg-[#FAF7F0] p-6 shadow-[0_8px_30px_rgba(70,51,31,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#D8BC83] hover:shadow-xl sm:p-8 lg:p-9"
               >
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#A66C4E]/[0.07]"
+                  className="pointer-events-none absolute -right-2 -top-8 font-serif text-[150px] leading-none text-[#76551F]/[0.07]"
                 >
                   0{index + 1}
                 </span>
 
                 <div className="relative flex items-start justify-between gap-4">
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#A66C4E]">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#76551F]">
                       {retreat.visits}
                     </p>
-                    <h3 className="mt-3 font-serif text-2xl text-[#354B38] sm:text-3xl">
+                    <h3 className="mt-3 font-serif text-2xl text-[#46331F] sm:text-3xl">
                       {retreat.title}
                     </h3>
                   </div>
 
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8C9A7] bg-[#F2EBDD] font-serif text-lg text-[#A66C4E]">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#D8BC83] bg-[#EDE3D2] font-serif text-lg text-[#76551F]">
                     0{index + 1}
                   </span>
                 </div>
 
-                <div className="relative mt-8 border-t border-[#E8E0D1]">
+                <div className="relative mt-8 border-t border-[#E4D8C5]">
                   {retreat.steps.map((step, stepIndex) => (
                     <div
                       key={step.label}
-                      className="grid grid-cols-[36px_1fr] gap-3 border-b border-[#E8E0D1] py-4 sm:grid-cols-[42px_1fr] sm:gap-4"
+                      className="grid grid-cols-[36px_1fr] gap-3 border-b border-[#E4D8C5] py-4 sm:grid-cols-[42px_1fr] sm:gap-4"
                     >
                       <div className="relative flex justify-center">
-                        <span className="relative z-10 flex h-7 w-7 items-center justify-center rounded-full bg-[#E9E4D5] text-[10px] font-bold text-[#506A50]">
+                        <span className="relative z-10 flex h-7 w-7 items-center justify-center rounded-full bg-[#E9DFCC] text-[10px] font-bold text-[#665033]">
                           {stepIndex + 1}
                         </span>
 
                         {stepIndex !== retreat.steps.length - 1 && (
-                          <span className="absolute top-7 h-full w-px bg-[#D8C9A7]" />
+                          <span className="absolute top-7 h-full w-px bg-[#D8BC83]" />
                         )}
                       </div>
 
                       <div>
-                        <p className="text-xs font-bold text-[#A66C4E]">
+                        <p className="text-xs font-bold text-[#76551F]">
                           {step.label}
                         </p>
-                        <p className="mt-1.5 text-sm leading-6 text-[#6B705C]">
+                        <p className="mt-1.5 text-sm leading-6 text-[#76664F]">
                           {step.description}
                         </p>
                       </div>
@@ -618,8 +618,8 @@ export default function SteinbergAmSeePage() {
                 </div>
 
                 {retreat.features.length > 0 && (
-                  <div className="relative mt-5 rounded-2xl border border-[#E6DDCB] bg-[#F1EBDD] p-5">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                  <div className="relative mt-5 rounded-2xl border border-[#E2D5BF] bg-[#EDE3D2] p-5">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#76551F]">
                       In Ihrer Auszeit enthalten
                     </p>
 
@@ -627,9 +627,9 @@ export default function SteinbergAmSeePage() {
                       {retreat.features.map((feature) => (
                         <li
                           key={feature}
-                          className="flex gap-3 text-sm leading-5 text-[#596B55]"
+                          className="flex gap-3 text-sm leading-5 text-[#665033]"
                         >
-                          <span className="font-bold text-[#8A9A71]">✓</span>
+                          <span className="font-bold text-[#76551F]">✓</span>
                           {feature}
                         </li>
                       ))}
@@ -637,16 +637,16 @@ export default function SteinbergAmSeePage() {
                   </div>
                 )}
 
-                <div className="relative mt-auto mt-7 flex flex-wrap items-end justify-between gap-4 border-t border-[#E8E0D1] pt-7">
+                <div className="relative mt-auto mt-7 flex flex-wrap items-end justify-between gap-4 border-t border-[#E4D8C5] pt-7">
                   <div>
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A806C]">
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8A7658]">
                       Preis des Programms
                     </p>
                     <div className="mt-1 flex items-baseline gap-3">
-                      <span className="font-serif text-3xl text-[#354B38] sm:text-4xl">
+                      <span className="font-serif text-3xl text-[#46331F] sm:text-4xl">
                         {retreat.price}
                       </span>
-                      <span className="text-sm text-[#A49B88] line-through">
+                      <span className="text-sm text-[#A28F73] line-through">
                         {retreat.oldPrice}
                       </span>
                     </div>
@@ -654,7 +654,7 @@ export default function SteinbergAmSeePage() {
 
                   <a
                     href={`/contact?package=${encodeURIComponent(retreat.title)}`}
-                    className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#3F6048] px-5 py-3.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                    className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#46331F] px-5 py-3.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
                   >
                     Jetzt anfragen
                     <ArrowIcon />
@@ -664,12 +664,12 @@ export default function SteinbergAmSeePage() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col gap-4 rounded-[22px] border border-[#E3D9C6] bg-[#F1EBDD] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+          <div className="mt-8 flex flex-col gap-4 rounded-[22px] border border-[#E2D5BF] bg-[#EDE3D2] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div>
-              <p className="text-sm font-semibold text-[#354B38]">
+              <p className="text-sm font-semibold text-[#46331F]">
                 Eine Auszeit ganz nach Ihren Wünschen.
               </p>
-              <p className="mt-1 text-xs leading-5 text-[#777765]">
+              <p className="mt-1 text-xs leading-5 text-[#76664F]">
                 Kontaktieren Sie uns, um die Programmdetails zu besprechen
                 und das passende Angebot für Ihre Bedürfnisse zu finden.
               </p>
@@ -677,7 +677,7 @@ export default function SteinbergAmSeePage() {
 
             <a
               href="/contact"
-              className="group inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#3F6048] underline decoration-[#C7A96B] underline-offset-4 hover:text-[#A66C4E]"
+              className="group inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#46331F] underline decoration-[#D8BC83] underline-offset-4 hover:text-[#76551F]"
             >
               Sprechen Sie mit unserem Team
               <ArrowIcon />
@@ -687,47 +687,47 @@ export default function SteinbergAmSeePage() {
       </section>
 
       {/* CHALET-INFORMATIONEN */}
-      <section className="bg-[#F1EBDD] px-5 py-16 sm:px-8 sm:py-20">
+      <section className="bg-[#EDE3D2] px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="relative overflow-hidden rounded-[30px] border border-[#E1D7C4] bg-[#E9E4D5]">
+          <div className="relative overflow-hidden rounded-[30px] border border-[#E2D5BF] bg-[#E9DFCC]">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-20 -top-28 h-80 w-80 rounded-full border border-[#B99B61]/30"
+              className="pointer-events-none absolute -right-20 -top-28 h-80 w-80 rounded-full border border-[#D8BC83]/30"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-[#B99B61]/20"
+              className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-[#D8BC83]/20"
             />
 
             <div className="relative grid items-center gap-10 p-7 sm:p-10 lg:grid-cols-[1fr_auto] lg:p-14">
               <div className="max-w-2xl">
                 <Eyebrow>Erweitern Sie Ihr Ayurveda-Erlebnis</Eyebrow>
 
-                <h2 className="mt-4 font-serif text-3xl leading-tight text-[#354B38] sm:text-4xl lg:text-5xl">
+                <h2 className="mt-4 font-serif text-3xl leading-tight text-[#46331F] sm:text-4xl lg:text-5xl">
                   Entdecken Sie Ihren
-                  <span className="block italic text-[#A66C4E]">
+                  <span className="block italic text-[#76551F]">
                     Ort zum Entspannen.
                   </span>
                 </h2>
 
-                <p className="mt-5 max-w-xl text-sm leading-7 text-[#6B705C] sm:text-base">
+                <p className="mt-5 max-w-xl text-sm leading-7 text-[#76664F] sm:text-base">
                   Sie suchen einen ruhigen Ort für Ihren Aufenthalt während
                   Ihrer Ayurveda-Auszeit? Entdecken Sie unser Chalet, erfahren
                   Sie mehr über die Unterkunft und informieren Sie sich über
                   die Ausstattung und Ihren Aufenthalt.
                 </p>
 
-                <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-xs font-medium text-[#596B55] sm:text-sm">
+                <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-xs font-medium text-[#665033] sm:text-sm">
                   <span className="flex items-center gap-2">
-                    <span className="text-[#B18A4D]">✳</span>
+                    <span className="text-[#76551F]">✳</span>
                     Entspannung
                   </span>
                   <span className="flex items-center gap-2">
-                    <span className="text-[#B18A4D]">✳</span>
+                    <span className="text-[#76551F]">✳</span>
                     Komfortable Unterkunft
                   </span>
                   <span className="flex items-center gap-2">
-                    <span className="text-[#B18A4D]">✳</span>
+                    <span className="text-[#76551F]">✳</span>
                     Weitere Informationen zu Ihrem Aufenthalt
                   </span>
                 </div>
@@ -736,7 +736,7 @@ export default function SteinbergAmSeePage() {
               <div className="flex flex-col gap-3 sm:flex-row lg:min-w-52 lg:flex-col">
                 <a
                   href="/chalets"
-                  className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#3F6048] px-7 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                  className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#46331F] px-7 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
                 >
                   Chalet-Informationen ansehen
                   <ArrowIcon />
@@ -747,204 +747,200 @@ export default function SteinbergAmSeePage() {
         </div>
       </section>
 
-      
+      {/* PRIVATE MINI-RETREATS */}
+      <section
+        id="mini-retreats"
+        className="relative scroll-mt-20 overflow-hidden bg-[#F0E8DA] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-28 top-24 h-96 w-96 rounded-full border border-[#D8BC83]/30"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-10 top-48 h-52 w-52 rounded-full border border-[#D8BC83]/25"
+        />
 
-        {/* PRIVATE MINI-RETREATS */}
-        <section
-          id="mini-retreats"
-          className="relative scroll-mt-20 overflow-hidden bg-[#EFE9DC] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -left-28 top-24 h-96 w-96 rounded-full border border-[#C9B88F]/30"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -left-10 top-48 h-52 w-52 rounded-full border border-[#C9B88F]/25"
-          />
-
-          <div className="relative mx-auto max-w-7xl">
-            <div className="grid gap-8 lg:grid-cols-[1fr_0.7fr] lg:items-end">
-              <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#D8C9A7] bg-[#F8F5EC] px-4 py-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#A66C4E]" />
-                  <Eyebrow>Option 03 · Privates Retreat mit Übernachtung</Eyebrow>
-                </div>
-
-                <h2 className="mt-6 font-serif text-4xl leading-[1.12] text-[#354B38] sm:text-5xl lg:text-6xl">
-                  Lassen Sie den
-                  <span className="block italic text-[#A66C4E]">
-                    Alltag hinter sich.
-                  </span>
-                </h2>
+        <div className="relative mx-auto max-w-7xl">
+          <div className="grid gap-8 lg:grid-cols-[1fr_0.7fr] lg:items-end">
+            <div>
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#D8BC83] bg-[#F5F0E7] px-4 py-2">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
+                <Eyebrow>Option 03 · Privates Retreat mit Übernachtung</Eyebrow>
               </div>
 
-              <div>
-                <p className="text-sm leading-7 text-[#6B705C] sm:text-base">
-                  Wohnen Sie in Ihrem privaten Chalet in Steinberg am See.
-                  Nehmen Sie sich Zeit für wohltuende Behandlungen, optionales
-                  Yoga, entspannende Rituale und das schöne Gefühl, einmal
-                  nirgendwo anders sein zu müssen.
-                </p>
-
-                <a
-                  href="/chalets"
-                  className="group mt-5 inline-flex items-center gap-3 rounded-full border border-[#9EAD91] bg-[#F8F5EC]/70 px-5 py-3.5 text-sm font-semibold text-[#3F6048] transition-all hover:bg-white"
-                >
-                  Chalet Resort entdecken
-                  <ArrowIcon />
-                </a>
-              </div>
+              <h2 className="mt-6 font-serif text-4xl leading-[1.12] text-[#46331F] sm:text-5xl lg:text-6xl">
+                Lassen Sie den
+                <span className="block italic text-[#76551F]">
+                  Alltag hinter sich.
+                </span>
+              </h2>
             </div>
 
-            {/* Höhepunkte Ihres Aufenthalts */}
-            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
-              {[
-                {
-                  number: "01",
-                  title: "Privates Chalet",
-                  text: "Ihr persönlicher Rückzugsort",
-                },
-                {
-                  number: "02",
-                  title: "Ayurveda-Betreuung",
-                  text: "Individuelle Behandlungen",
-                },
-                {
-                  number: "03",
-                  title: "Sanfte Bewegung",
-                  text: "Optionales privates Yoga",
-                },
-                {
-                  number: "04",
-                  title: "Ruhige Momente",
-                  text: "Zeit zum Innehalten",
-                },
-              ].map((item) => (
-                <div
-                  key={item.number}
-                  className="rounded-2xl border border-[#E2D8C5] bg-[#F8F5EC] p-4 transition-transform hover:-translate-y-1 sm:p-5"
-                >
-                  <p className="font-serif text-2xl text-[#B18A4D]">
-                    {item.number}
-                  </p>
-                  <h3 className="mt-3 text-sm font-semibold text-[#455B45]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1 text-xs leading-5 text-[#777765]">
-                    {item.text}
-                  </p>
-                </div>
-              ))}
+            <div>
+              <p className="text-sm leading-7 text-[#76664F] sm:text-base">
+                Wohnen Sie in Ihrem privaten Chalet in Steinberg am See.
+                Nehmen Sie sich Zeit für wohltuende Behandlungen, optionales
+                Yoga, entspannende Rituale und das schöne Gefühl, einmal
+                nirgendwo anders sein zu müssen.
+              </p>
+
+              <a
+                href="/chalets"
+                className="group mt-5 inline-flex items-center gap-3 rounded-full border border-[#D8BC83] bg-[#F5F0E7]/70 px-5 py-3.5 text-sm font-semibold text-[#46331F] transition-all hover:bg-white"
+              >
+                Chalet Resort entdecken
+                <ArrowIcon />
+              </a>
             </div>
-
-            {/* Mini-Retreat-Karten */}
-            <div className="mt-9 grid gap-7 lg:grid-cols-2">
-              {miniRetreats.map((retreat, index) => (
-                <article
-                  key={retreat.title}
-                  className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E1D8C6] bg-[#FBF9F3] shadow-[0_8px_30px_rgba(75,71,52,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
-                >
-                  <div className="relative h-60 overflow-hidden bg-[#DCD5C1] sm:h-72">
-                    <img
-                      src={retreat.image}
-                      alt={`${retreat.title} – privates Ayurveda-Retreat`}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#26372B]/65 via-[#26372B]/5 to-transparent" />
-
-                    <div className="absolute left-5 top-5 rounded-full border border-white/50 bg-[#F8F5EC]/90 px-4 py-2 text-[9px] font-bold uppercase tracking-[0.16em] text-[#455B45] backdrop-blur-sm">
-                      {retreat.tag}
-                    </div>
-
-                    <div className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 font-serif text-sm text-white backdrop-blur-sm">
-                      0{index + 1}
-                    </div>
-
-                    <div className="absolute inset-x-5 bottom-6 sm:inset-x-7 sm:bottom-7">
-                      <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#F0D99D]">
-                        {retreat.duration}
-                      </p>
-                      <h3 className="mt-2 font-serif text-3xl text-white sm:text-4xl">
-                        {retreat.title}
-                      </h3>
-                      <p className="mt-1 text-sm text-white/90">
-                        {retreat.subtitle}
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Tagesablauf */}
-                  <div className="flex flex-1 flex-col p-5 sm:p-7">
-                    <div className="relative">
-                      {retreat.days.map((day, dayIndex) => (
-                        <div
-                          key={day.label}
-                          className={`grid grid-cols-[58px_1fr] gap-3 sm:grid-cols-[68px_1fr] sm:gap-4 ${
-                            dayIndex !== retreat.days.length - 1 ? "pb-7" : ""
-                          }`}
-                        >
-                          <div className="relative flex justify-center">
-                            {dayIndex !== retreat.days.length - 1 && (
-                              <span className="absolute top-8 h-full w-px bg-[#D8C9A7]" />
-                            )}
-
-                            <span
-                              className={`relative z-10 flex h-8 w-12 items-center justify-center rounded-full text-[9px] font-bold tracking-wide sm:w-14 ${
-                                dayIndex === 0
-                                  ? "bg-[#E5E9DD] text-[#3F6048]"
-                                  : "border border-[#DED4C1] bg-[#F3EEE3] text-[#8A806C]"
-                              }`}
-                            >
-                              {day.label}
-                            </span>
-                          </div>
-
-                          <div className="pt-1">
-                            <h4 className="text-sm font-semibold text-[#455B45]">
-                              {day.title}
-                            </h4>
-                            <p className="mt-2 text-sm leading-6 text-[#777765]">
-                              {day.description}
-                            </p>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-
-                    {/* Preis des Pakets */}
-                    <div className="mt-auto pt-6">
-                      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E6DDCB] bg-[#F1EBDD] p-4 sm:p-5">
-                      
-
-                        <a
-                          href={`/contact?package=${encodeURIComponent(`${retreat.title} – ${retreat.duration}`)}`}
-                          className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#3F6048] px-5 py-3.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
-                        >
-                          Aufenthalt anfragen
-                          <ArrowIcon />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </div>
-
-            <p className="mt-5 text-xs leading-5 text-[#85816F]">
-              Bitte informieren Sie sich vor Beginn der Buchungen über die
-              bestätigten Retreat-Preise, enthaltenen Unterkunftsleistungen,
-              Verfügbarkeiten und optionalen Aktivitäten.
-            </p>
           </div>
-        </section>
+
+          {/* Höhepunkte Ihres Aufenthalts */}
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {[
+              {
+                number: "01",
+                title: "Privates Chalet",
+                text: "Ihr persönlicher Rückzugsort",
+              },
+              {
+                number: "02",
+                title: "Ayurveda-Betreuung",
+                text: "Individuelle Behandlungen",
+              },
+              {
+                number: "03",
+                title: "Sanfte Bewegung",
+                text: "Optionales privates Yoga",
+              },
+              {
+                number: "04",
+                title: "Ruhige Momente",
+                text: "Zeit zum Innehalten",
+              },
+            ].map((item) => (
+              <div
+                key={item.number}
+                className="rounded-2xl border border-[#E2D5BF] bg-[#F5F0E7] p-4 transition-transform hover:-translate-y-1 sm:p-5"
+              >
+                <p className="font-serif text-2xl text-[#76551F]">
+                  {item.number}
+                </p>
+                <h3 className="mt-3 text-sm font-semibold text-[#46331F]">
+                  {item.title}
+                </h3>
+                <p className="mt-1 text-xs leading-5 text-[#76664F]">
+                  {item.text}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Mini-Retreat-Karten */}
+          <div className="mt-9 grid gap-7 lg:grid-cols-2">
+            {miniRetreats.map((retreat, index) => (
+              <article
+                key={retreat.title}
+                className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-[#E2D5BF] bg-[#FAF7F0] shadow-[0_8px_30px_rgba(70,51,31,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className="relative h-60 overflow-hidden bg-[#D8CBB5] sm:h-72">
+                  <img
+                    src={retreat.image}
+                    alt={`${retreat.title} – privates Ayurveda-Retreat`}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#46331F]/65 via-[#46331F]/5 to-transparent" />
+
+                  <div className="absolute left-5 top-5 rounded-full border border-white/50 bg-[#F5F0E7]/90 px-4 py-2 text-[9px] font-bold uppercase tracking-[0.16em] text-[#46331F] backdrop-blur-sm">
+                    {retreat.tag}
+                  </div>
+
+                  <div className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/20 font-serif text-sm text-white backdrop-blur-sm">
+                    0{index + 1}
+                  </div>
+
+                  <div className="absolute inset-x-5 bottom-6 sm:inset-x-7 sm:bottom-7">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#E6D1A5]">
+                      {retreat.duration}
+                    </p>
+                    <h3 className="mt-2 font-serif text-3xl text-white sm:text-4xl">
+                      {retreat.title}
+                    </h3>
+                    <p className="mt-1 text-sm text-white/90">
+                      {retreat.subtitle}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Tagesablauf */}
+                <div className="flex flex-1 flex-col p-5 sm:p-7">
+                  <div className="relative">
+                    {retreat.days.map((day, dayIndex) => (
+                      <div
+                        key={day.label}
+                        className={`grid grid-cols-[58px_1fr] gap-3 sm:grid-cols-[68px_1fr] sm:gap-4 ${
+                          dayIndex !== retreat.days.length - 1 ? "pb-7" : ""
+                        }`}
+                      >
+                        <div className="relative flex justify-center">
+                          {dayIndex !== retreat.days.length - 1 && (
+                            <span className="absolute top-8 h-full w-px bg-[#D8BC83]" />
+                          )}
+
+                          <span
+                            className={`relative z-10 flex h-8 w-12 items-center justify-center rounded-full text-[9px] font-bold tracking-wide sm:w-14 ${
+                              dayIndex === 0
+                                ? "bg-[#E9DFCC] text-[#46331F]"
+                                : "border border-[#E2D5BF] bg-[#F0E8DA] text-[#8A7658]"
+                            }`}
+                          >
+                            {day.label}
+                          </span>
+                        </div>
+
+                        <div className="pt-1">
+                          <h4 className="text-sm font-semibold text-[#46331F]">
+                            {day.title}
+                          </h4>
+                          <p className="mt-2 text-sm leading-6 text-[#76664F]">
+                            {day.description}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Preis des Pakets */}
+                  <div className="mt-auto pt-6">
+                    <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2D5BF] bg-[#EDE3D2] p-4 sm:p-5">
+                      <a
+                        href={`/contact?package=${encodeURIComponent(`${retreat.title} – ${retreat.duration}`)}`}
+                        className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#46331F] px-5 py-3.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
+                      >
+                        Aufenthalt anfragen
+                        <ArrowIcon />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <p className="mt-5 text-xs leading-5 text-[#8A7658]">
+            Bitte informieren Sie sich vor Beginn der Buchungen über die
+            bestätigten Retreat-Preise, enthaltenen Unterkunftsleistungen,
+            Verfügbarkeiten und optionalen Aktivitäten.
+          </p>
+        </div>
+      </section>
 
       {/* AYURVEDA ONLINE */}
       <section
         id="online-at-home"
-        className="scroll-mt-20 bg-[#F7F3EA] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+        className="scroll-mt-20 bg-[#F5F0E7] px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
       >
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-[1fr_0.7fr] lg:items-end">
@@ -955,7 +951,7 @@ export default function SteinbergAmSeePage() {
             />
 
             <div>
-              <p className="text-sm leading-7 text-[#6B705C] sm:text-base">
+              <p className="text-sm leading-7 text-[#76664F] sm:text-base">
                 Entdecken Sie Ayurveda auch von zu Hause aus – mit Online-
                 Beratungen und begleiteten Programmen, die sich flexibel in
                 Ihren Alltag integrieren lassen.
@@ -963,7 +959,7 @@ export default function SteinbergAmSeePage() {
 
               <a
                 href="/online"
-                className="group mt-5 inline-flex items-center gap-3 rounded-full bg-[#3F6048] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                className="group mt-5 inline-flex items-center gap-3 rounded-full bg-[#46331F] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
               >
                 Online-Angebote entdecken
                 <ArrowIcon />
@@ -976,26 +972,26 @@ export default function SteinbergAmSeePage() {
               <a
                 key={offer.title}
                 href={offer.href}
-                className="group flex min-h-[220px] flex-col rounded-[24px] border border-[#E4DCCB] bg-[#FBF9F3] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#B8C4AC] hover:shadow-lg sm:p-6"
+                className="group flex min-h-[220px] flex-col rounded-[24px] border border-[#E2D5BF] bg-[#FAF7F0] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D8BC83] hover:shadow-lg sm:p-6"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-[9px] font-bold uppercase tracking-[0.16em] text-[#8A806C]">
+                  <span className="text-[9px] font-bold uppercase tracking-[0.16em] text-[#8A7658]">
                     {offer.label}
                   </span>
-                  <span className="font-serif text-xl text-[#B18A4D]">
+                  <span className="font-serif text-xl text-[#76551F]">
                     {offer.number}
                   </span>
                 </div>
 
-                <h3 className="mt-6 font-serif text-2xl text-[#455B45]">
+                <h3 className="mt-6 font-serif text-2xl text-[#46331F]">
                   {offer.title}
                 </h3>
 
-                <p className="mt-3 flex-1 text-sm leading-6 text-[#777765]">
+                <p className="mt-3 flex-1 text-sm leading-6 text-[#76664F]">
                   {offer.description}
                 </p>
 
-                <span className="mt-6 inline-flex items-center gap-2 text-xs font-bold text-[#3F6048]">
+                <span className="mt-6 inline-flex items-center gap-2 text-xs font-bold text-[#46331F]">
                   Mehr entdecken
                   <span className="transition-transform group-hover:translate-x-1">
                     →
@@ -1005,7 +1001,7 @@ export default function SteinbergAmSeePage() {
             ))}
           </div>
 
-          <p className="mt-5 text-xs leading-5 text-[#85816F]">
+          <p className="mt-5 text-xs leading-5 text-[#8A7658]">
             Ermäßigungen für Mitglieder sind möglicherweise verfügbar.
             Bitte informieren Sie sich über die aktuellen
             Mitgliedschaftsbedingungen und Programmdetails.
@@ -1014,39 +1010,38 @@ export default function SteinbergAmSeePage() {
       </section>
 
       {/* STANDORT UND KONTAKT */}
-      
 
       {/* ABSCHLIESSENDER CALL-TO-ACTION */}
-      <section className="bg-[#F7F3EA] px-5 pb-20 sm:px-8 sm:pb-24">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[30px] border border-[#E2D8C5] bg-[#E9E4D5] px-6 py-12 text-center sm:px-10 sm:py-16">
+      <section className="bg-[#F5F0E7] px-5 pb-20 sm:px-8 sm:pb-24">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[30px] border border-[#E2D5BF] bg-[#E9DFCC] px-6 py-12 text-center sm:px-10 sm:py-16">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -left-24 -top-32 h-72 w-72 rounded-full border border-[#C7B58D]/40"
+            className="pointer-events-none absolute -left-24 -top-32 h-72 w-72 rounded-full border border-[#D8BC83]/40"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -bottom-36 h-96 w-96 rounded-full border border-[#C7B58D]/40"
+            className="pointer-events-none absolute -right-24 -bottom-36 h-96 w-96 rounded-full border border-[#D8BC83]/40"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#F8F5EC]/70 blur-3xl"
+            className="pointer-events-none absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#F5F0E7]/70 blur-3xl"
           />
 
           <div className="relative">
             <div className="flex items-center justify-center gap-3">
-              <span className="h-px w-7 bg-[#C14C38]" />
+              <span className="h-px w-7 bg-[#76551F]" />
               <Eyebrow>Ihr Ayurveda-Erlebnis beginnt hier</Eyebrow>
-              <span className="h-px w-7 bg-[#C14C38]" />
+              <span className="h-px w-7 bg-[#76551F]" />
             </div>
 
-            <h2 className="mx-auto mt-5 max-w-3xl font-serif text-3xl leading-tight text-[#354B38] sm:text-4xl lg:text-5xl">
+            <h2 className="mx-auto mt-5 max-w-3xl font-serif text-3xl leading-tight text-[#46331F] sm:text-4xl lg:text-5xl">
               Schaffen Sie Raum für
-              <span className="block italic text-[#A66C4E]">
+              <span className="block italic text-[#76551F]">
                 ein wenig mehr Balance.
               </span>
             </h2>
 
-            <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-[#6B705C] sm:text-base">
+            <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-[#76664F] sm:text-base">
               Entdecken Sie unsere Behandlungen und Retreats oder kontaktieren
               Sie uns, um das passende Erlebnis für Ihren Aufenthalt in
               Steinberg am See zu finden.
@@ -1055,7 +1050,7 @@ export default function SteinbergAmSeePage() {
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <a
                 href="#individual-treatments"
-                className="group inline-flex items-center gap-3 rounded-full bg-[#3F6048] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#526F57]"
+                className="group inline-flex items-center gap-3 rounded-full bg-[#46331F] px-6 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#76551F]"
               >
                 Behandlungen entdecken
                 <ArrowIcon />
@@ -1063,7 +1058,7 @@ export default function SteinbergAmSeePage() {
 
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full border border-[#9EAD91] bg-[#F8F5EC]/70 px-6 py-4 text-sm font-semibold text-[#455B45] transition-colors hover:bg-white"
+                className="inline-flex items-center gap-2 rounded-full border border-[#D8BC83] bg-[#F5F0E7]/70 px-6 py-4 text-sm font-semibold text-[#46331F] transition-colors hover:bg-white"
               >
                 Kontakt aufnehmen
               </a>

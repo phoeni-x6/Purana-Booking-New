@@ -7,8 +7,9 @@ const practitioners = [
       "Zertifizierte Ayurveda-Ernährungsberaterin mit Wurzeln in der traditionellen Ayurveda-Lehre ihrer srilankischen Familie. Sprachen: Deutsch und Englisch.",
     price: "€45",
     button: "Termin mit Lakshani buchen",
-    image: "https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/founder.webp",
-    photoColor: "bg-[#D8E1D2]",
+    image:
+      "https://okdasvnzxootmbzyicrq.supabase.co/storage/v1/object/public/Booking-Images/IMages/founder.webp",
+    photoColor: "bg-[#EDE3D2]",
     featured: true,
     language: "Deutsch und Englisch",
   },
@@ -24,45 +25,45 @@ export default function ConsultationSection() {
   return (
     <section
       id="consultation"
-      className="relative isolate overflow-hidden bg-[#f5f0e7] text-[#263A2B]"
+      className="relative isolate overflow-hidden bg-[#F5F0E7] text-[#46331F]"
     >
       {/* Dekorativer Hintergrund */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full border border-[#2F5D39]/10"
+        className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full border border-[#76551F]/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-28 h-[360px] w-[360px] rounded-full border border-dashed border-[#DFC24D]/25"
+        className="pointer-events-none absolute -right-24 top-28 h-[360px] w-[360px] rounded-full border border-dashed border-[#D8BC83]/30"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-32 bottom-20 h-[400px] w-[400px] rounded-full bg-[#EFE9C5]/60 blur-3xl"
+        className="pointer-events-none absolute -left-32 bottom-20 h-[400px] w-[400px] rounded-full bg-[#EDE3D2]/60 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
         {/* Abschnittsüberschrift */}
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-16">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-3 rounded-full border border-[#2F5D39]/15 bg-[#F8F5E8]/75 px-4 py-2 backdrop-blur-sm">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C14C38]" />
-              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#2F5D39] sm:text-xs">
+            <div className="inline-flex items-center gap-3 rounded-full border border-[#76551F]/15 bg-[#FAF7F0]/80 px-4 py-2 backdrop-blur-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
+              <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#76551F] sm:text-xs">
                 Persönliche Online-Beratungen
               </span>
             </div>
 
-            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#9A8050]">
+            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#8A7658]">
               Traditionelles Wissen · Individuelle Betreuung · Wohlbefinden im Alltag
             </p>
 
-            <h2 className="mt-4 font-serif text-4xl leading-[1.12] tracking-tight text-[#21452B] sm:text-5xl lg:text-6xl">
+            <h2 className="mt-4 font-serif text-4xl leading-[1.12] tracking-tight text-[#46331F] sm:text-5xl lg:text-6xl">
               Verstehen Sie, was Ihr Körper braucht.
-              <span className="mt-2 block italic text-[#9A8050]">
+              <span className="mt-2 block italic text-[#76551F]">
                 Beginnen Sie mit einem Gespräch.
               </span>
             </h2>
 
-            <p className="mt-7 max-w-2xl text-sm leading-8 text-[#533E23]/85 sm:text-base">
+            <p className="mt-7 max-w-2xl text-sm leading-8 text-[#76664F] sm:text-base">
               Entdecken Sie einen vom Ayurveda inspirierten Weg zu mehr
               Wohlbefinden. In einer persönlichen Videoberatung erfahren
               Sie mehr über Ihre Konstitution, Ihre Ernährung und Ihre
@@ -75,9 +76,9 @@ export default function ConsultationSection() {
               {topics.map((item) => (
                 <span
                   key={item}
-                  className="inline-flex items-center gap-2 rounded-full border border-[#D8D0A9] bg-[#F8F5E8]/80 px-4 py-2.5 text-xs font-medium text-[#21452B] shadow-sm sm:text-sm"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#D8BC83]/60 bg-[#FAF7F0]/85 px-4 py-2.5 text-xs font-medium text-[#46331F] shadow-sm sm:text-sm"
                 >
-                  <span className="text-[#C14C38]">✳</span>
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
                   {item}
                 </span>
               ))}
@@ -85,36 +86,36 @@ export default function ConsultationSection() {
           </div>
 
           {/* Informationsbereich zur Beratung */}
-          <div className="relative overflow-hidden rounded-[26px] border border-[#D8D0A9] bg-[#EFE9C5]/55 p-6 sm:p-8">
+          <div className="relative overflow-hidden rounded-[26px] border border-[#D8BC83]/60 bg-[#EDE3D2]/65 p-6 sm:p-8">
             <div
               aria-hidden="true"
-              className="absolute -right-12 -top-16 h-48 w-48 rounded-full border border-[#2F5D39]/10"
+              className="absolute -right-12 -top-16 h-48 w-48 rounded-full border border-[#76551F]/10"
             />
             <div
               aria-hidden="true"
-              className="absolute -right-4 -top-8 h-32 w-32 rounded-full border border-dashed border-[#DFC24D]/30"
+              className="absolute -right-4 -top-8 h-32 w-32 rounded-full border border-dashed border-[#D8BC83]/40"
             />
 
             <div className="relative">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#21452B] text-lg text-[#DFC24D]">
-                  ✳
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#46331F] text-lg text-[#D8BC83]">
+                  <span className="h-2 w-2 rounded-full bg-[#D8BC83]" />
                 </div>
                 <div>
-                  <p className="font-serif text-xl text-[#21452B]">
+                  <p className="font-serif text-xl text-[#46331F]">
                     Individuell auf Sie abgestimmt
                   </p>
-                  <p className="mt-1 text-xs text-[#6B705C]">
+                  <p className="mt-1 text-xs text-[#76664F]">
                     Unterstützung, die zu Ihrem Alltag passt.
                   </p>
                 </div>
               </div>
 
-              <div className="my-6 h-px bg-[#D8D0A9]" />
+              <div className="my-6 h-px bg-[#D8BC83]/60" />
 
               <div className="space-y-4">
                 <div className="flex items-center gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F8F5E8] text-[#9A8050]">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FAF7F0] text-[#76551F]">
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -127,17 +128,17 @@ export default function ConsultationSection() {
                     </svg>
                   </span>
                   <div>
-                    <p className="text-sm font-semibold text-[#21452B]">
+                    <p className="text-sm font-semibold text-[#46331F]">
                       45-minütige Beratung
                     </p>
-                    <p className="text-xs text-[#6B705C]">
+                    <p className="text-xs text-[#76664F]">
                       Ausreichend Zeit, um Ihre Anliegen zu besprechen.
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F8F5E8] text-[#9A8050]">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FAF7F0] text-[#76551F]">
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -150,17 +151,17 @@ export default function ConsultationSection() {
                     </svg>
                   </span>
                   <div>
-                    <p className="text-sm font-semibold text-[#21452B]">
+                    <p className="text-sm font-semibold text-[#46331F]">
                       Online-Videogespräch
                     </p>
-                    <p className="text-xs text-[#6B705C]">
+                    <p className="text-xs text-[#76664F]">
                       Nehmen Sie von überall aus teil.
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F8F5E8] text-[#9A8050]">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FAF7F0] text-[#76551F]">
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -173,10 +174,10 @@ export default function ConsultationSection() {
                     </svg>
                   </span>
                   <div>
-                    <p className="text-sm font-semibold text-[#21452B]">
+                    <p className="text-sm font-semibold text-[#46331F]">
                       Persönliche Begleitung
                     </p>
-                    <p className="text-xs text-[#6B705C]">
+                    <p className="text-xs text-[#76664F]">
                       Praktische Empfehlungen für Ihren Alltag.
                     </p>
                   </div>
@@ -189,19 +190,19 @@ export default function ConsultationSection() {
         {/* Vorstellung der Berater */}
         <div className="mb-8 mt-20 flex flex-col justify-between gap-4 sm:flex-row sm:items-end lg:mt-24">
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C14C38]">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#76551F]">
               Lernen Sie unsere Berater kennen
             </p>
-            <h3 className="mt-3 font-serif text-3xl text-[#21452B] sm:text-4xl">
+            <h3 className="mt-3 font-serif text-3xl text-[#46331F] sm:text-4xl">
               Persönliche Beratung mit Herz und Erfahrung.
             </h3>
-            <p className="mt-3 max-w-xl text-sm leading-7 text-[#6B705C]">
+            <p className="mt-3 max-w-xl text-sm leading-7 text-[#76664F]">
               Wählen Sie die Fachperson und die Beratungssprache,
               mit denen Sie sich am wohlsten fühlen.
             </p>
           </div>
 
-          <span className="hidden font-serif text-5xl italic text-[#DFC24D]/70 md:block">
+          <span className="hidden font-serif text-5xl italic text-[#D8BC83]/70 md:block">
             Purana
           </span>
         </div>
@@ -216,18 +217,18 @@ export default function ConsultationSection() {
             return (
               <article
                 key={person.name}
-                className={`group relative flex flex-col overflow-hidden rounded-[28px] border bg-[#F8F5E8] shadow-[0_12px_40px_rgba(38,58,43,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(38,58,43,0.12)] ${
+                className={`group relative flex flex-col overflow-hidden rounded-[28px] border bg-[#FAF7F0] shadow-[0_12px_40px_rgba(70,51,31,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(70,51,31,0.12)] ${
                   person.featured
-                    ? "border-[#2F5D39]/40"
-                    : "border-[#D8D0A9]"
+                    ? "border-[#76551F]/40"
+                    : "border-[#D8BC83]/60"
                 }`}
               >
                 {/* Oberer Akzent */}
                 <div
                   className={`h-1.5 w-full ${
                     person.featured
-                      ? "bg-gradient-to-r from-[#21452B] via-[#2F5D39] to-[#DFC24D]"
-                      : "bg-gradient-to-r from-[#D8D0A9] via-[#DFC24D] to-[#C14C38]"
+                      ? "bg-gradient-to-r from-[#46331F] via-[#76551F] to-[#D8BC83]"
+                      : "bg-gradient-to-r from-[#D8BC83] via-[#E9DFCC] to-[#76551F]"
                   }`}
                 />
 
@@ -235,17 +236,17 @@ export default function ConsultationSection() {
                 <div
                   className={`relative overflow-hidden p-6 sm:p-8 ${
                     person.featured
-                      ? "bg-[#EFE9C5]/55"
-                      : "bg-[#E9E3D1]/65"
+                      ? "bg-[#EDE3D2]/65"
+                      : "bg-[#E9DFCC]/65"
                   }`}
                 >
                   <div
                     aria-hidden="true"
-                    className="absolute -right-12 -top-16 h-48 w-48 rounded-full border border-[#2F5D39]/10"
+                    className="absolute -right-12 -top-16 h-48 w-48 rounded-full border border-[#76551F]/10"
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute -right-3 -top-7 h-32 w-32 rounded-full border border-dashed border-[#DFC24D]/30"
+                    className="absolute -right-3 -top-7 h-32 w-32 rounded-full border border-dashed border-[#D8BC83]/40"
                   />
 
                   <div className="relative flex items-center gap-5">
@@ -262,27 +263,27 @@ export default function ConsultationSection() {
 
                       <div className="pointer-events-none absolute inset-2 rounded-[18px] border border-white/60" />
 
-                      <span className="absolute bottom-3 right-3 h-3 w-3 rounded-full border-2 border-white bg-[#2F5D39]" />
+                      <span className="absolute bottom-3 right-3 h-3 w-3 rounded-full border-2 border-white bg-[#76551F]" />
                     </div>
 
                     <div className="min-w-0 flex-1">
                       {person.featured ? (
-                        <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-[#DFC24D]/20 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.15em] text-[#80621A]">
-                          <span className="h-1.5 w-1.5 rounded-full bg-[#DFC24D]" />
+                        <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-[#D8BC83]/30 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.15em] text-[#76551F]">
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
                           Gründerin & Beraterin
                         </span>
                       ) : (
-                        <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-[#2F5D39]/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.15em] text-[#2F5D39]">
-                          <span className="h-1.5 w-1.5 rounded-full bg-[#2F5D39]" />
+                        <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-[#76551F]/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.15em] text-[#76551F]">
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#76551F]" />
                           Ayurveda-Fachperson
                         </span>
                       )}
 
-                      <h4 className="font-serif text-xl leading-tight text-[#21452B] sm:text-2xl">
+                      <h4 className="font-serif text-xl leading-tight text-[#46331F] sm:text-2xl">
                         {person.name}
                       </h4>
 
-                      <p className="mt-2 text-xs leading-5 text-[#6B705C]">
+                      <p className="mt-2 text-xs leading-5 text-[#76664F]">
                         {person.role}
                       </p>
                     </div>
@@ -291,26 +292,26 @@ export default function ConsultationSection() {
 
                 {/* Karteninhalt */}
                 <div className="flex flex-1 flex-col p-6 sm:p-8">
-                  <p className="text-sm leading-7 text-[#52634F]">
+                  <p className="text-sm leading-7 text-[#76664F]">
                     {person.description}
                   </p>
 
                   {/* Beratungssprache */}
-                  <div className="mt-6 flex flex-wrap items-center gap-2 rounded-xl border border-[#D8D0A9]/70 bg-white/50 px-4 py-3">
+                  <div className="mt-6 flex flex-wrap items-center gap-2 rounded-xl border border-[#D8BC83]/50 bg-white/50 px-4 py-3">
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
-                      className="h-4 w-4 shrink-0 text-[#9A8050]"
+                      className="h-4 w-4 shrink-0 text-[#76551F]"
                       stroke="currentColor"
                       strokeWidth="1.6"
                     >
                       <circle cx="12" cy="12" r="9" />
                       <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
                     </svg>
-                    <span className="text-xs text-[#6B705C]">
+                    <span className="text-xs text-[#76664F]">
                       Beratungssprache:
                     </span>
-                    <span className="text-xs font-semibold text-[#21452B]">
+                    <span className="text-xs font-semibold text-[#46331F]">
                       {person.language}
                     </span>
                   </div>
@@ -319,14 +320,14 @@ export default function ConsultationSection() {
                   <div className="mt-auto pt-8">
                     <div className="mb-5 flex items-end justify-between gap-3">
                       <div>
-                        <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8A8C73]">
+                        <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8A7658]">
                           Ihre Beratung
                         </p>
                         <div className="mt-1 flex items-baseline gap-2">
-                          <span className="font-serif text-4xl text-[#21452B]">
+                          <span className="font-serif text-4xl text-[#46331F]">
                             {person.price}
                           </span>
-                          <span className="text-xs text-[#6B705C]">
+                          <span className="text-xs text-[#76664F]">
                             / 45 Min.
                           </span>
                         </div>
@@ -334,7 +335,7 @@ export default function ConsultationSection() {
 
                       <a
                         href={contactUrl}
-                        className="mb-1 text-xs font-semibold text-[#533E23] underline decoration-[#DFC24D] underline-offset-4 transition hover:text-[#C14C38]"
+                        className="mb-1 text-xs font-semibold text-[#76551F] underline decoration-[#D8BC83] underline-offset-4 transition hover:text-[#46331F]"
                       >
                         Profil ansehen
                       </a>
@@ -344,8 +345,8 @@ export default function ConsultationSection() {
                       href={contactUrl}
                       className={`group/button flex w-full items-center justify-center gap-3 rounded-full px-5 py-4 text-center text-sm font-semibold transition duration-300 ${
                         person.featured
-                          ? "bg-[#21452B] text-[#F8F5E8] hover:bg-[#2F5D39]"
-                          : "border border-[#21452B]/30 bg-transparent text-[#21452B] hover:border-[#21452B] hover:bg-[#EFE9C5]/60"
+                          ? "bg-[#46331F] text-[#FAF7F0] hover:bg-[#76551F]"
+                          : "border border-[#76551F]/40 bg-transparent text-[#46331F] hover:border-[#76551F] hover:bg-[#EDE3D2]/70"
                       }`}
                     >
                       {person.button}
@@ -367,14 +368,14 @@ export default function ConsultationSection() {
         </div>
 
         {/* Rechtlicher Hinweis */}
-        <div className="relative mt-10 overflow-hidden rounded-[24px] border border-[#D8D0A9] bg-[#EFE9C5]/50 p-6 sm:p-7">
+        <div className="relative mt-10 overflow-hidden rounded-[24px] border border-[#D8BC83]/60 bg-[#EDE3D2]/65 p-6 sm:p-7">
           <div
             aria-hidden="true"
-            className="absolute -right-10 -top-16 h-40 w-40 rounded-full border border-[#2F5D39]/10"
+            className="absolute -right-10 -top-16 h-40 w-40 rounded-full border border-[#76551F]/10"
           />
 
           <div className="relative flex items-start gap-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#21452B] text-[#DFC24D]">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#46331F] text-[#D8BC83]">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -388,10 +389,10 @@ export default function ConsultationSection() {
             </div>
 
             <div>
-              <h4 className="text-sm font-semibold text-[#21452B]">
+              <h4 className="text-sm font-semibold text-[#46331F]">
                 Ein wichtiger Hinweis zu Ihrer Beratung
               </h4>
-              <p className="mt-2 max-w-4xl text-xs leading-7 text-[#6B705C] sm:text-sm">
+              <p className="mt-2 max-w-4xl text-xs leading-7 text-[#76664F] sm:text-sm">
                 Diese Beratungen bieten ayurvedische Empfehlungen zu
                 Gesundheitsvorsorge, Ernährung und täglichen Routinen.
                 Sie stellen keine medizinische Diagnose oder Behandlung
@@ -404,7 +405,7 @@ export default function ConsultationSection() {
       </div>
 
       {/* Dekorativer Markenabschluss */}
-      <div className="relative h-1.5 bg-gradient-to-r from-[#533E23] via-[#DFC24D] to-[#C14C38]" />
+      <div className="relative h-1.5 bg-gradient-to-r from-[#46331F] via-[#D8BC83] to-[#76551F]" />
     </section>
   );
 }

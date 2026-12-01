@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -427,7 +428,6 @@ function classify(scores: Scores, firstAnswer?: Dosha) {
   if (highest - scores[second] <= 1) {
     const tied = [first, second];
 
-    // Use question 1 as the tie-breaker if it belongs to the tied pair.
     const primary =
       firstAnswer && tied.includes(firstAnswer) ? firstAnswer : first;
     const secondary = tied.find((dosha) => dosha !== primary)!;
@@ -454,11 +454,6 @@ function trackQuizEvent(
 ) {
   if (typeof window === "undefined") return;
 
-  /*
-   * Connect this consent check to your actual cookie banner.
-   * This example only sends events when the site sets
-   * the cookie "analytics_consent=true".
-   */
   const analyticsAccepted = document.cookie
     .split("; ")
     .some((cookie) => cookie === "analytics_consent=true");
@@ -550,7 +545,6 @@ export default function DoshaQuiz() {
       question_number: currentQuestion.id,
     });
 
-    // Move forward after the answer is selected.
     window.setTimeout(() => {
       setQuestionIndex((previous) => {
         const next = previous + 1;
@@ -594,7 +588,7 @@ export default function DoshaQuiz() {
   const goalUrl = "/online/gentle-reset";
 
   return (
-    <section className="min-h-[70vh] bg-[var(--cream)] px-4 py-12 text-[var(--text)] sm:px-6 sm:py-16">
+    <section className="min-h-[70vh] bg-[#F5F0E7] px-4 py-12 text-[#46331F] sm:px-6 sm:py-16">
       <div className="mx-auto w-full max-w-[720px]">
         {/* Language selection */}
         <div className="mb-7 flex justify-end gap-2">
@@ -606,8 +600,8 @@ export default function DoshaQuiz() {
               aria-pressed={lang === language}
               className={`rounded-full border px-4 py-2 text-xs font-semibold transition ${
                 lang === language
-                  ? "border-[var(--forest)] bg-[var(--forest)] text-white"
-                  : "border-[var(--border)] bg-[var(--surface)] text-[var(--forest-dark)] hover:border-[var(--forest)]"
+                  ? "border-[#46331F] bg-[#46331F] text-[#FAF7F0]"
+                  : "border-[#D8BC83] bg-[#FAF7F0] text-[#46331F] hover:border-[#76551F] hover:bg-[#EDE3D2]"
               }`}
             >
               {language.toUpperCase()}
@@ -615,32 +609,33 @@ export default function DoshaQuiz() {
           ))}
         </div>
 
-        <div className="overflow-hidden rounded-[var(--radius-xl)] border border-[var(--border)] bg-[var(--surface)] shadow-xl shadow-[var(--forest-dark)]/[0.06]">
+        <div className="overflow-hidden rounded-[28px] border border-[#D8BC83]/70 bg-[#FAF7F0] shadow-xl shadow-[#46331F]/[0.08]">
           {/* START */}
           {screen === "start" && (
             <div className="relative overflow-hidden px-6 py-10 sm:px-12 sm:py-14">
-              <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-[var(--gold)]/40" />
-              <div className="pointer-events-none absolute -right-5 -top-5 h-36 w-36 rounded-full border border-[var(--forest)]/15" />
+              <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-[#76551F]/30" />
+              <div className="pointer-events-none absolute -right-5 -top-5 h-36 w-36 rounded-full border border-[#D8BC83]/60" />
+              <div className="pointer-events-none absolute -bottom-20 -left-20 h-48 w-48 rounded-full border border-[#D8BC83]/40" />
 
               <div className="relative">
-                <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[var(--brown)]">
+                <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[#76551F]">
                   {t.eyebrow}
                 </p>
 
-                <h1 className="max-w-xl font-[var(--font-heading)] text-4xl font-normal leading-tight text-[var(--forest-dark)] sm:text-5xl">
+                <h1 className="max-w-xl font-[var(--font-heading)] text-4xl font-normal leading-tight text-[#46331F] sm:text-5xl">
                   {t.title}
                 </h1>
 
-                <p className="mt-6 max-w-xl text-base leading-8 text-[var(--text-muted)]">
+                <p className="mt-6 max-w-xl text-base leading-8 text-[#76664F]">
                   {t.intro}
                 </p>
 
-                <p className="mt-6 inline-flex rounded-full border border-[var(--border)] bg-[var(--cream)] px-4 py-2 text-[10px] font-bold tracking-[0.13em] text-[var(--forest-dark)]">
+                <p className="mt-6 inline-flex rounded-full border border-[#D8BC83] bg-[#F5F0E7] px-4 py-2 text-[10px] font-bold tracking-[0.13em] text-[#46331F]">
                   {t.free}
                 </p>
 
-                <div className="mt-8 rounded-[var(--radius-md)] border-l-4 border-[var(--gold)] bg-[var(--cream)] px-5 py-4">
-                  <p className="text-sm leading-7 text-[var(--text-muted)]">
+                <div className="mt-8 rounded-xl border-l-4 border-[#76551F] bg-[#F5F0E7] px-5 py-4">
+                  <p className="text-sm leading-7 text-[#76664F]">
                     {t.hint}
                   </p>
                 </div>
@@ -648,7 +643,7 @@ export default function DoshaQuiz() {
                 <button
                   type="button"
                   onClick={startQuiz}
-                  className="mt-8 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[var(--forest-dark)] px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[var(--forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--gold)] focus-visible:ring-offset-2 sm:w-auto"
+                  className="mt-8 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[#46331F] px-7 py-4 text-base font-semibold text-[#FAF7F0] transition hover:-translate-y-0.5 hover:bg-[#76551F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D8BC83] focus-visible:ring-offset-2 sm:w-auto"
                 >
                   {t.start}
                   <span aria-hidden="true">→</span>
@@ -661,7 +656,7 @@ export default function DoshaQuiz() {
           {screen === "questions" && currentQuestion && (
             <div className="px-5 py-7 sm:px-10 sm:py-10">
               <div className="mb-8">
-                <div className="mb-3 flex items-center justify-between gap-3 text-xs font-semibold text-[var(--text-muted)]">
+                <div className="mb-3 flex items-center justify-between gap-3 text-xs font-semibold text-[#76664F]">
                   <span>
                     {t.question} {questionIndex + 1} {t.of}{" "}
                     {orderedQuestions.length}
@@ -680,10 +675,10 @@ export default function DoshaQuiz() {
                   aria-valuemin={0}
                   aria-valuemax={orderedQuestions.length}
                   aria-valuenow={questionIndex + 1}
-                  className="h-2 overflow-hidden rounded-full bg-[var(--surface-dark)]"
+                  className="h-2 overflow-hidden rounded-full bg-[#E9DFCC]"
                 >
                   <div
-                    className="h-full rounded-full bg-[var(--forest)] transition-all duration-300"
+                    className="h-full rounded-full bg-[#76551F] transition-all duration-300"
                     style={{
                       width: `${((questionIndex + 1) / orderedQuestions.length) * 100}%`,
                     }}
@@ -691,11 +686,11 @@ export default function DoshaQuiz() {
                 </div>
               </div>
 
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brown)]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#76551F]">
                 {t.eyebrow}
               </p>
 
-              <h2 className="mt-4 font-[var(--font-heading)] text-3xl font-normal leading-tight text-[var(--forest-dark)] sm:text-4xl">
+              <h2 className="mt-4 font-[var(--font-heading)] text-3xl font-normal leading-tight text-[#46331F] sm:text-4xl">
                 {currentQuestion.title[lang]}
               </h2>
 
@@ -709,17 +704,17 @@ export default function DoshaQuiz() {
                       type="button"
                       onClick={() => selectAnswer(answer)}
                       aria-pressed={isSelected}
-                      className={`flex min-h-14 w-full items-center gap-4 rounded-[var(--radius-md)] border px-4 py-4 text-left text-sm leading-6 transition sm:px-5 sm:text-base ${
+                      className={`flex min-h-14 w-full items-center gap-4 rounded-xl border px-4 py-4 text-left text-sm leading-6 transition sm:px-5 sm:text-base ${
                         isSelected
-                          ? "border-[var(--forest)] bg-[var(--surface-dark)] text-[var(--forest-dark)]"
-                          : "border-[var(--border)] bg-white text-[var(--text)] hover:border-[var(--forest)] hover:bg-[var(--cream)]"
+                          ? "border-[#76551F] bg-[#EDE3D2] text-[#46331F]"
+                          : "border-[#E9DFCC] bg-white text-[#46331F] hover:border-[#76551F] hover:bg-[#F5F0E7]"
                       }`}
                     >
                       <span
                         className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ${
                           isSelected
-                            ? "border-[var(--forest)] bg-[var(--forest)] text-white"
-                            : "border-[var(--border)] bg-transparent"
+                            ? "border-[#76551F] bg-[#76551F] text-[#FAF7F0]"
+                            : "border-[#D8BC83] bg-transparent"
                         }`}
                       >
                         {isSelected && <span className="text-xs">✓</span>}
@@ -731,22 +726,22 @@ export default function DoshaQuiz() {
               </div>
 
               {notice && (
-                <p role="status" className="mt-4 text-sm text-[var(--terracotta)]">
+                <p role="status" className="mt-4 text-sm text-[#76551F]">
                   {notice}
                 </p>
               )}
 
-              <div className="mt-7 flex items-center justify-between border-t border-[var(--border)] pt-5">
+              <div className="mt-7 flex items-center justify-between border-t border-[#E9DFCC] pt-5">
                 <button
                   type="button"
                   onClick={goBack}
                   disabled={questionIndex === 0}
-                  className="rounded-full px-4 py-3 text-sm font-semibold text-[var(--forest)] transition hover:bg-[var(--cream)] disabled:cursor-not-allowed disabled:opacity-40"
+                  className="rounded-full px-4 py-3 text-sm font-semibold text-[#46331F] transition hover:bg-[#F5F0E7] disabled:cursor-not-allowed disabled:opacity-40"
                 >
                   ← {t.back}
                 </button>
 
-                <span className="text-xs text-[var(--text-muted)]">
+                <span className="text-xs text-[#76664F]">
                   {questionIndex + 1} / {orderedQuestions.length}
                 </span>
               </div>
@@ -756,15 +751,15 @@ export default function DoshaQuiz() {
           {/* UN-SCORED GOAL QUESTION */}
           {screen === "goal" && (
             <div className="px-5 py-8 sm:px-10 sm:py-10">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brown)]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#76551F]">
                 {t.eyebrow}
               </p>
 
-              <h2 className="mt-4 font-[var(--font-heading)] text-3xl font-normal leading-tight text-[var(--forest-dark)] sm:text-4xl">
+              <h2 className="mt-4 font-[var(--font-heading)] text-3xl font-normal leading-tight text-[#46331F] sm:text-4xl">
                 {t.goalTitle}
               </h2>
 
-              <p className="mt-4 text-sm leading-7 text-[var(--text-muted)]">
+              <p className="mt-4 text-sm leading-7 text-[#76664F]">
                 {t.goalIntro}
               </p>
 
@@ -775,17 +770,17 @@ export default function DoshaQuiz() {
                     type="button"
                     onClick={() => setGoal(index)}
                     aria-pressed={goal === index}
-                    className={`flex min-h-14 w-full items-center gap-4 rounded-[var(--radius-md)] border px-4 py-4 text-left text-sm transition sm:text-base ${
+                    className={`flex min-h-14 w-full items-center gap-4 rounded-xl border px-4 py-4 text-left text-sm transition sm:text-base ${
                       goal === index
-                        ? "border-[var(--forest)] bg-[var(--surface-dark)] text-[var(--forest-dark)]"
-                        : "border-[var(--border)] bg-white hover:border-[var(--forest)]"
+                        ? "border-[#76551F] bg-[#EDE3D2] text-[#46331F]"
+                        : "border-[#E9DFCC] bg-white text-[#46331F] hover:border-[#76551F] hover:bg-[#F5F0E7]"
                     }`}
                   >
                     <span
                       className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ${
                         goal === index
-                          ? "border-[var(--forest)] bg-[var(--forest)] text-white"
-                          : "border-[var(--border)]"
+                          ? "border-[#76551F] bg-[#76551F] text-[#FAF7F0]"
+                          : "border-[#D8BC83]"
                       }`}
                     >
                       {goal === index && "✓"}
@@ -795,11 +790,11 @@ export default function DoshaQuiz() {
                 ))}
               </div>
 
-              <div className="mt-8 flex flex-col-reverse justify-between gap-3 border-t border-[var(--border)] pt-5 sm:flex-row">
+              <div className="mt-8 flex flex-col-reverse justify-between gap-3 border-t border-[#E9DFCC] pt-5 sm:flex-row">
                 <button
                   type="button"
                   onClick={goBack}
-                  className="rounded-full px-5 py-3 text-sm font-semibold text-[var(--forest)] hover:bg-[var(--cream)]"
+                  className="rounded-full px-5 py-3 text-sm font-semibold text-[#46331F] transition hover:bg-[#F5F0E7]"
                 >
                   ← {t.back}
                 </button>
@@ -807,7 +802,7 @@ export default function DoshaQuiz() {
                 <button
                   type="button"
                   onClick={showResult}
-                  className="rounded-full bg-[var(--forest-dark)] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[var(--forest)]"
+                  className="rounded-full bg-[#46331F] px-7 py-4 text-sm font-semibold text-[#FAF7F0] transition hover:bg-[#76551F]"
                 >
                   {t.next} →
                 </button>
@@ -818,26 +813,31 @@ export default function DoshaQuiz() {
           {/* RESULT */}
           {screen === "result" && (
             <div className="px-5 py-8 sm:px-10 sm:py-12">
-              <div className="rounded-[var(--radius-lg)] bg-[var(--forest-dark)] px-6 py-8 text-[var(--cream)] sm:px-9 sm:py-10">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--gold)]">
-                  {t.resultEyebrow}
-                </p>
+              <div className="relative overflow-hidden rounded-2xl bg-[#46331F] px-6 py-8 text-[#F5F0E7] sm:px-9 sm:py-10">
+                <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full border border-[#D8BC83]/25" />
+                <div className="pointer-events-none absolute -right-5 -top-9 h-36 w-36 rounded-full border border-[#D8BC83]/20" />
 
-                <h2
-                  ref={resultHeading}
-                  tabIndex={-1}
-                  className="mt-4 font-[var(--font-heading)] text-4xl font-normal leading-tight text-[var(--cream)] outline-none sm:text-5xl"
-                >
-                  {resultTitle}
-                </h2>
+                <div className="relative">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D8BC83]">
+                    {t.resultEyebrow}
+                  </p>
 
-                <p className="mt-5 text-sm leading-7 text-[var(--cream)]/85">
-                  {resultDescription}
-                </p>
+                  <h2
+                    ref={resultHeading}
+                    tabIndex={-1}
+                    className="mt-4 font-[var(--font-heading)] text-4xl font-normal leading-tight text-[#F5F0E7] outline-none sm:text-5xl"
+                  >
+                    {resultTitle}
+                  </h2>
+
+                  <p className="mt-5 text-sm leading-7 text-[#F5F0E7]/85">
+                    {resultDescription}
+                  </p>
+                </div>
               </div>
 
-              <div className="mt-7 rounded-[var(--radius-md)] border border-[var(--border)] bg-white p-5">
-                <p className="text-sm font-semibold text-[var(--forest-dark)]">
+              <div className="mt-7 rounded-xl border border-[#E9DFCC] bg-white p-5">
+                <p className="text-sm font-semibold text-[#46331F]">
                   {t.qualities}
                 </p>
 
@@ -845,16 +845,16 @@ export default function DoshaQuiz() {
                   {doshas.map((dosha) => (
                     <div key={dosha}>
                       <div className="mb-1 flex justify-between text-xs">
-                        <span className="font-semibold text-[var(--forest-dark)]">
+                        <span className="font-semibold text-[#46331F]">
                           {t[dosha]}
                         </span>
-                        <span className="text-[var(--text-muted)]">
+                        <span className="text-[#76664F]">
                           {scores[dosha]} / 7
                         </span>
                       </div>
-                      <div className="h-2 overflow-hidden rounded-full bg-[var(--surface-dark)]">
+                      <div className="h-2 overflow-hidden rounded-full bg-[#E9DFCC]">
                         <div
-                          className="h-full rounded-full bg-[var(--forest)]"
+                          className="h-full rounded-full bg-[#76551F]"
                           style={{
                             width: `${(scores[dosha] / 7) * 100}%`,
                           }}
@@ -865,32 +865,32 @@ export default function DoshaQuiz() {
                 </div>
               </div>
 
-              <p className="mt-5 text-sm leading-7 text-[var(--text-muted)]">
+              <p className="mt-5 text-sm leading-7 text-[#76664F]">
                 {t.resultNote}
               </p>
 
               {goal !== null && (
-                <div className="mt-4 rounded-[var(--radius-md)] bg-[var(--cream)] p-4">
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--brown)]">
+                <div className="mt-4 rounded-xl border border-[#E9DFCC] bg-[#F5F0E7] p-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#76551F]">
                     {t.goalSelected}
                   </p>
-                  <p className="mt-1 text-sm text-[var(--forest-dark)]">
+                  <p className="mt-1 text-sm text-[#46331F]">
                     {t.goals[goal]}
                   </p>
                 </div>
               )}
 
               {/* Main conversion */}
-              <div className="mt-7 rounded-[var(--radius-lg)] border border-[var(--border)] bg-[var(--cream)] p-6 sm:p-7">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--brown)]">
+              <div className="mt-7 rounded-2xl border border-[#D8BC83] bg-[#F5F0E7] p-6 sm:p-7">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#76551F]">
                   {t.consultationPrice}
                 </p>
 
-                <h3 className="mt-3 font-[var(--font-heading)] text-2xl text-[var(--forest-dark)] sm:text-3xl">
+                <h3 className="mt-3 font-[var(--font-heading)] text-2xl text-[#46331F] sm:text-3xl">
                   {t.consultationTitle}
                 </h3>
 
-                <p className="mt-3 text-sm leading-7 text-[var(--text-muted)]">
+                <p className="mt-3 text-sm leading-7 text-[#76664F]">
                   {t.consultationText}
                 </p>
 
@@ -901,7 +901,7 @@ export default function DoshaQuiz() {
                       result_key: result.key,
                     })
                   }
-                  className="mt-6 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[var(--forest-dark)] px-6 py-4 text-center text-sm font-semibold text-white transition hover:bg-[var(--forest)] sm:w-auto"
+                  className="mt-6 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[#46331F] px-6 py-4 text-center text-sm font-semibold text-[#FAF7F0] transition hover:bg-[#76551F] sm:w-auto"
                 >
                   {t.book}
                   <span aria-hidden="true">→</span>
@@ -909,12 +909,12 @@ export default function DoshaQuiz() {
               </div>
 
               {/* Secondary CTA */}
-              <div className="mt-4 rounded-[var(--radius-lg)] border border-[var(--border)] p-6">
-                <h3 className="font-[var(--font-heading)] text-xl text-[var(--forest-dark)]">
+              <div className="mt-4 rounded-2xl border border-[#E9DFCC] bg-[#FAF7F0] p-6">
+                <h3 className="font-[var(--font-heading)] text-xl text-[#46331F]">
                   {t.resetTitle}
                 </h3>
 
-                <p className="mt-2 text-sm leading-7 text-[var(--text-muted)]">
+                <p className="mt-2 text-sm leading-7 text-[#76664F]">
                   {t.resetText}
                 </p>
 
@@ -925,7 +925,7 @@ export default function DoshaQuiz() {
                       result_key: result.key,
                     })
                   }
-                  className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[var(--forest)] hover:text-[var(--brown)]"
+                  className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#76551F] transition hover:text-[#46331F]"
                 >
                   {t.resetLink}
                   <span aria-hidden="true">→</span>
@@ -935,12 +935,12 @@ export default function DoshaQuiz() {
               <button
                 type="button"
                 onClick={startQuiz}
-                className="mt-7 w-full rounded-full border border-[var(--forest)] px-6 py-4 text-sm font-semibold text-[var(--forest)] transition hover:bg-[var(--cream)]"
+                className="mt-7 w-full rounded-full border border-[#76551F] px-6 py-4 text-sm font-semibold text-[#46331F] transition hover:bg-[#F5F0E7]"
               >
                 {t.restart}
               </button>
 
-              <p className="mt-6 text-center text-xs leading-6 text-[var(--text-muted)]">
+              <p className="mt-6 text-center text-xs leading-6 text-[#76664F]">
                 {t.disclaimer}
               </p>
             </div>

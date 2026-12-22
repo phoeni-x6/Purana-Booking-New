@@ -36,14 +36,6 @@ const services = [
   },
   {
     number: "05",
-    title: "Regelmäßige Gesundheitsvorsorge",
-    text: "Ayurveda setzt auf Vorbeugung: Gesundheit zu erhalten und das Wohlbefinden langfristig zu stärken.",
-    href: "/packages-series",
-    image:
-      "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    number: "06",
     title: "Kostenlos Ayurveda entdecken",
     text: "Erfahren Sie mehr über Doshas, ayurvedische Rituale, Podcasts und inspirierende Beiträge.",
     href: "/online/ebooks",

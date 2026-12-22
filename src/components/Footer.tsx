@@ -27,6 +27,7 @@ const footerGroups = [
     title: "Informationen",
     links: [
       ["Über Purana", "/about"],
+      ["Impressum", "/impressum"],
       ["Datenschutzerklärung", "/privacy"],
       ["Allgemeine Geschäftsbedingungen", "/terms"],
     ],

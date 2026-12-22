@@ -42,18 +42,35 @@ export default async function ContactPage({
               <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
                 E-MAIL
               </p>
-              <p className="mt-2 text-sm text-[#596B55]">
-                [Ihre Kontakt-E-Mail-Adresse]
-              </p>
+              <a
+                href="mailto:info@purana-ayurveda.de"
+                className="mt-2 inline-block text-sm text-[#596B55] transition hover:text-[#C14C38]"
+              >
+                info@purana-ayurveda.de
+              </a>
             </div>
 
             <div>
               <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
-                STANDORT
+                TELEFON
               </p>
-              <p className="mt-2 text-sm text-[#596B55]">
-                Steinberg am See, Deutschland
+              <a
+                href="tel:+491759479619"
+                className="mt-2 inline-block text-sm text-[#596B55] transition hover:text-[#C14C38]"
+              >
+                +49 175 9479619
+              </a>
+            </div>
+
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#A66C4E]">
+                ADRESSE
               </p>
+              <address className="mt-2 text-sm not-italic leading-7 text-[#596B55]">
+                92449 Steinberg am See
+                <br />
+                Deutschland
+              </address>
             </div>
           </div>
         </div>

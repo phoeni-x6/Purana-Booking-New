@@ -67,6 +67,8 @@ export default async function ContactPage({
                 ADRESSE
               </p>
               <address className="mt-2 text-sm not-italic leading-7 text-[#596B55]">
+                In der Oder 15
+                <br />
                 92449 Steinberg am See
                 <br />
                 Deutschland
